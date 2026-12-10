@@ -1,0 +1,168 @@
+{
+ "unit": "bb_F2_well",
+ "regions": {
+  "X": {
+   "decisions": {
+    "CR": {
+     "0.01": {
+      "dlaw": [
+       0.0,
+       0.0
+      ],
+      "own_return": true
+     },
+     "0.02": {
+      "dlaw": [
+       0.0,
+       0.0
+      ],
+      "own_return": true
+     },
+     "0.05": {
+      "dlaw": [
+       0.0,
+       0.0
+      ],
+      "own_return": true
+     },
+     "0.1": {
+      "dlaw": [
+       0.0,
+       0.0
+      ],
+      "own_return": true
+     },
+     "0.2": {
+      "dlaw": [
+       0.0,
+       0.0
+      ],
+      "own_return": true
+     }
+    },
+    "CR2": {
+     "0.01": {
+      "dlaw": [
+       0.0,
+       0.0
+      ],
+      "own_return": true
+     },
+     "0.02": {
+      "dlaw": [
+       0.0,
+       0.0
+      ],
+      "own_return": true
+     },
+     "0.05": {
+      "dlaw": [
+       0.0,
+       0.0
+      ],
+      "own_return": true
+     },
+     "0.1": {
+      "dlaw": [
+       0.0,
+       0.0
+      ],
+      "own_return": true
+     },
+     "0.2": {
+      "dlaw": [
+       0.0,
+       0.0
+      ],
+      "own_return": true
+     }
+    }
+   },
+   "stored": [
+    {
+     "eps": 0.01,
+     "why": [
+      "admitted"
+     ],
+     "admitted": true,
+     "dlaw": [
+      0.0,
+      0.0
+     ],
+     "delta": null,
+     "band": [
+      0.5840864133057045,
+      5.4492785625452616
+     ]
+    },
+    {
+     "eps": 0.02,
+     "why": [
+      "admitted"
+     ],
+     "admitted": true,
+     "dlaw": [
+      0.0,
+      0.0
+     ],
+     "delta": null,
+     "band": [
+      0.5840864133057045,
+      11.153886705898442
+     ]
+    },
+    {
+     "eps": 0.05,
+     "why": [
+      "admitted"
+     ],
+     "admitted": true,
+     "dlaw": [
+      0.0,
+      0.0
+     ],
+     "delta": null,
+     "band": [
+      0.5840864133057045,
+      29.994250721813955
+     ]
+    },
+    {
+     "eps": 0.1,
+     "why": [
+      "admitted"
+     ],
+     "admitted": true,
+     "dlaw": [
+      0.0,
+      0.0
+     ],
+     "delta": null,
+     "band": [
+      0.5840864133057045,
+      68.79412746407404
+     ]
+    },
+    {
+     "eps": 0.2,
+     "why": [
+      "admitted"
+     ],
+     "admitted": true,
+     "dlaw": [
+      0.0,
+      0.0
+     ],
+     "delta": null,
+     "band": [
+      0.5840864133057045,
+      195.42406398277043
+     ]
+    }
+   ]
+  }
+ },
+ "provenance": {
+  "sec": 17
+ }
+}

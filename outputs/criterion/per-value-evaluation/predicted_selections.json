@@ -1,0 +1,281 @@
+{
+ "selections": {
+  "redund:int.single": {
+   "CR2": {
+    "0.01": [],
+    "0.02": [],
+    "0.05": [
+     "X+U1"
+    ],
+    "0.1": [
+     "X+U1"
+    ]
+   },
+   "redundancy": true
+  },
+  "redund:int.single2": {
+   "CR2": {
+    "0.01": [],
+    "0.02": [],
+    "0.05": [
+     "X+U1"
+    ],
+    "0.1": [
+     "X+U1"
+    ]
+   },
+   "redundancy": true
+  },
+  "redund:int.decoupled": {
+   "CR2": {
+    "0.01": [],
+    "0.02": [],
+    "0.05": [
+     "X+U1"
+    ],
+    "0.1": [
+     "X+U1"
+    ]
+   },
+   "redundancy": true
+  },
+  "redund:int.dup": {
+   "CR2": {
+    "0.01": [],
+    "0.02": [],
+    "0.05": [],
+    "0.1": []
+   },
+   "redundancy": true
+  },
+  "redund:int.asym": {
+   "CR2": {
+    "0.01": [],
+    "0.02": [],
+    "0.05": [],
+    "0.1": []
+   },
+   "redundancy": true
+  },
+  "redund:leak.single": {
+   "CR2": {
+    "0.01": [],
+    "0.02": [],
+    "0.05": [
+     "X+U1"
+    ],
+    "0.1": [
+     "X+U1"
+    ]
+   },
+   "redundancy": true
+  },
+  "redund:leak.single2": {
+   "CR2": {
+    "0.01": [],
+    "0.02": [
+     "X+U1"
+    ],
+    "0.05": [
+     "X+U1"
+    ],
+    "0.1": [
+     "X+U1"
+    ]
+   },
+   "redundancy": true
+  },
+  "redund:leak.decoupled": {
+   "CR2": {
+    "0.01": [],
+    "0.02": [],
+    "0.05": [
+     "X+U1"
+    ],
+    "0.1": [
+     "X+U1"
+    ]
+   },
+   "redundancy": true
+  },
+  "redund:leak.dup": {
+   "CR2": {
+    "0.01": [],
+    "0.02": [],
+    "0.05": [
+     "X+U1+U2"
+    ],
+    "0.1": [
+     "X+U1+U2"
+    ]
+   },
+   "redundancy": true
+  },
+  "redund:leak.asym": {
+   "CR2": {
+    "0.01": [],
+    "0.02": [],
+    "0.05": [
+     "X+U1+U2"
+    ],
+    "0.1": [
+     "X+U1+U2"
+    ]
+   },
+   "redundancy": true
+  },
+  "two:both_reg": {
+   "CR2": {
+    "0.01": [],
+    "0.05": [
+     "B+R+Y+Sg+Sg2"
+    ],
+    "0.1": [
+     "B+R+Y+Sg+Sg2"
+    ]
+   },
+   "redundancy": true
+  },
+  "two:reg_rev": {
+   "CR2": {
+    "0.01": [],
+    "0.05": [],
+    "0.1": []
+   },
+   "redundancy": true
+  },
+  "regulator:design": {
+   "CR2": {
+    "0.01": [
+     "B+R+Y+Sg"
+    ],
+    "0.05": [
+     "B+R+Y+Sg"
+    ],
+    "0.1": [
+     "B+R+Y+Sg"
+    ]
+   },
+   "redundancy": false
+  },
+  "regulator:err_lo": {
+   "CR2": {
+    "0.01": [
+     "B+R+Y"
+    ],
+    "0.05": [
+     "B+R+Y"
+    ],
+    "0.1": [
+     "B+R+Y"
+    ]
+   },
+   "redundancy": false
+  },
+  "regulator:oracle": {
+   "CR2": {
+    "0.01": [
+     "B+R+Y"
+    ],
+    "0.05": [
+     "B+R+Y"
+    ],
+    "0.1": [
+     "B+R+Y"
+    ]
+   },
+   "redundancy": false
+  },
+  "loopv2:design_noisy": {
+   "CR2": {
+    "0.01": [],
+    "0.05": [
+     "B+R+Y+Sg"
+    ],
+    "0.1": [
+     "B+R+Y+Sg"
+    ]
+   },
+   "redundancy": false
+  },
+  "loopv2:design_clear": {
+   "CR2": {
+    "0.01": [
+     "B+R+Y"
+    ],
+    "0.05": [],
+    "0.1": []
+   },
+   "redundancy": false
+  },
+  "ports:sh": {
+   "CR2": {
+    "0.01": [],
+    "0.05": [
+     "B+R+Y"
+    ],
+    "0.1": [
+     "B+R+Y"
+    ]
+   },
+   "redundancy": false
+  },
+  "ports:rb": {
+   "CR2": {
+    "0.01": [],
+    "0.05": [],
+    "0.1": [
+     "B+R+Y"
+    ]
+   },
+   "redundancy": false
+  },
+  "ports:aif": {
+   "CR2": {
+    "0.01": [],
+    "0.05": [],
+    "0.1": [
+     "B+R+Y"
+    ]
+   },
+   "redundancy": false
+  },
+  "ports:bog": {
+   "CR2": {
+    "0.01": [],
+    "0.05": [],
+    "0.1": []
+   },
+   "redundancy": false
+  },
+  "ports:bog_yblind": {
+   "CR2": {
+    "0.01": [],
+    "0.05": [
+     "B+R+Y"
+    ],
+    "0.1": [
+     "B+R+Y"
+    ]
+   },
+   "redundancy": false
+  },
+  "ports:hgf": {
+   "CR2": {
+    "0.01": [],
+    "0.05": [],
+    "0.1": []
+   },
+   "redundancy": false
+  },
+  "ports:pd": {
+   "CR2": {
+    "0.01": [],
+    "0.05": [],
+    "0.1": []
+   },
+   "redundancy": false
+  }
+ },
+ "note": "Registered expectations (PREREG.md section 3), from DESIGN.md section 3. Selections over the evaluated regions of each family; regulator families include the regfull rows that hold the disturbance."
+}

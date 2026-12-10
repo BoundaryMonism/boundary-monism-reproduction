@@ -1,0 +1,17 @@
+{
+ "monotone_and_symmetric": true,
+ "redund:leak.dup:X+U1": true,
+ "redund:leak.dup:X+U1+U2": true,
+ "redund:leak.dup:X+D+U1+U2": true,
+ "redund:int.dup:X+U1+U2": true,
+ "loopv2:design:B": true,
+ "toy:toy:B+R": {
+  "max_abs_diff": 0.0,
+  "pass_": true
+ },
+ "bb:M:ballcoh": {
+  "max_abs_diff": 0.0,
+  "compared": 5,
+  "pass_": true
+ }
+}

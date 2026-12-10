@@ -1,0 +1,6 @@
+noisy working 0.2896
+noisy held 7.07 0.968
+noisy held 0.01 0.3171
+clear working 0.0432
+clear held 7.07 0.0328
+clear held 0.01 0.8547

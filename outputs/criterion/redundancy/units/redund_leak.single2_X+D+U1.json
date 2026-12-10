@@ -1,0 +1,529 @@
+{
+ "rows": {
+  "CR": [
+   {
+    "eps": 0.01,
+    "tau_hi": 5.058598246132953,
+    "t0": 9.529976331915194,
+    "nondeg": true,
+    "floor": true,
+    "TV_empty": 0.0,
+    "admitted": false,
+    "why": "tau_hi < t0"
+   },
+   {
+    "eps": 0.02,
+    "tau_hi": 10.180504081532865,
+    "t0": 9.529976331915194,
+    "nondeg": true,
+    "floor": true,
+    "TV_empty": 0.0,
+    "top_gaps": {
+     "-": 0.0,
+     "U2": 0.0
+    },
+    "plateau_from": 9.529976331915194,
+    "tau_lo_by": {
+     "L:-": 9.529976331915194
+    },
+    "band": [
+     9.529976331915194,
+     10.180504081532865
+    ],
+    "placement": "b",
+    "F": "-",
+    "conditions": [],
+    "n_band": 5,
+    "held": false,
+    "dlaw": [
+     0.0,
+     0.0
+    ],
+    "own_return": true,
+    "delta": [
+     0.0076064850729022915,
+     0.007725444856564678
+    ],
+    "interaction": false,
+    "weakest_split": "X|D+U1",
+    "admitted": false,
+    "why": "interaction"
+   },
+   {
+    "eps": 0.05,
+    "tau_hi": 25.922896806176784,
+    "t0": 9.529976331915194,
+    "nondeg": true,
+    "floor": true,
+    "TV_empty": 0.0,
+    "top_gaps": {
+     "-": 0.0,
+     "U2": 0.0
+    },
+    "plateau_from": 9.529976331915194,
+    "tau_lo_by": {
+     "L:-": 9.529976331915194
+    },
+    "band": [
+     9.529976331915194,
+     25.922896806176784
+    ],
+    "placement": "b",
+    "F": "-",
+    "conditions": [],
+    "n_band": 22,
+    "held": false,
+    "dlaw": [
+     0.0,
+     0.0
+    ],
+    "own_return": true,
+    "delta": [
+     0.0076064850729022915,
+     0.01043797111568523
+    ],
+    "interaction": false,
+    "weakest_split": "X|D+U1",
+    "admitted": false,
+    "why": "interaction"
+   },
+   {
+    "eps": 0.1,
+    "tau_hi": 53.528935425393314,
+    "t0": 9.529976331915194,
+    "nondeg": true,
+    "floor": true,
+    "TV_empty": 0.0,
+    "top_gaps": {
+     "-": 0.0,
+     "U2": 0.0
+    },
+    "plateau_from": 9.529976331915194,
+    "tau_lo_by": {
+     "L:-": 9.529976331915194
+    },
+    "band": [
+     9.529976331915194,
+     53.528935425393314
+    ],
+    "placement": "b",
+    "F": "-",
+    "conditions": [],
+    "n_band": 20,
+    "held": false,
+    "dlaw": [
+     0.0,
+     0.0
+    ],
+    "own_return": true,
+    "delta": [
+     0.006448826763594706,
+     0.010702738932031775
+    ],
+    "interaction": false,
+    "weakest_split": "X+U1|D",
+    "admitted": false,
+    "why": "interaction"
+   }
+  ],
+  "CR2": [
+   {
+    "eps": 0.01,
+    "tau_hi": 5.058598246132953,
+    "t0": 9.529976331915194,
+    "nondeg": true,
+    "floor": true,
+    "TV_empty": 0.0,
+    "admitted": false,
+    "why": "tau_hi < t0"
+   },
+   {
+    "eps": 0.02,
+    "tau_hi": 10.180504081532865,
+    "t0": 9.529976331915194,
+    "nondeg": true,
+    "floor": true,
+    "TV_empty": 0.0,
+    "top_gaps": {
+     "-": 0.0,
+     "U2": 0.0
+    },
+    "plateau_from": 9.529976331915194,
+    "tau_lo_by": {
+     "L:-": 9.529976331915194
+    },
+    "band": [
+     9.529976331915194,
+     10.180504081532865
+    ],
+    "placement": "b",
+    "F": "-",
+    "conditions": [],
+    "n_band": 5,
+    "held": false,
+    "dlaw": [
+     0.0,
+     0.0
+    ],
+    "own_return": true,
+    "delta": [
+     0.0076064850729022915,
+     0.007725444856564678
+    ],
+    "interaction": false,
+    "weakest_split": "X|D+U1",
+    "admitted": false,
+    "why": "interaction"
+   },
+   {
+    "eps": 0.05,
+    "tau_hi": 25.922896806176784,
+    "t0": 9.529976331915194,
+    "nondeg": true,
+    "floor": true,
+    "TV_empty": 0.0,
+    "top_gaps": {
+     "-": 0.0,
+     "U2": 0.0
+    },
+    "plateau_from": 9.529976331915194,
+    "tau_lo_by": {
+     "L:-": 9.529976331915194
+    },
+    "band": [
+     9.529976331915194,
+     25.922896806176784
+    ],
+    "placement": "b",
+    "F": "-",
+    "conditions": [],
+    "n_band": 22,
+    "held": false,
+    "dlaw": [
+     0.0,
+     0.0
+    ],
+    "own_return": true,
+    "delta": [
+     0.0076064850729022915,
+     0.01043797111568523
+    ],
+    "interaction": false,
+    "weakest_split": "X|D+U1",
+    "admitted": false,
+    "why": "interaction"
+   },
+   {
+    "eps": 0.1,
+    "tau_hi": 53.528935425393314,
+    "t0": 9.529976331915194,
+    "nondeg": true,
+    "floor": true,
+    "TV_empty": 0.0,
+    "top_gaps": {
+     "-": 0.0,
+     "U2": 0.0
+    },
+    "plateau_from": 9.529976331915194,
+    "tau_lo_by": {
+     "L:-": 9.529976331915194
+    },
+    "band": [
+     9.529976331915194,
+     53.528935425393314
+    ],
+    "placement": "b",
+    "F": "-",
+    "conditions": [],
+    "n_band": 20,
+    "held": false,
+    "dlaw": [
+     0.0,
+     0.0
+    ],
+    "own_return": true,
+    "delta": [
+     0.0076064850729022915,
+     0.015143976952158411
+    ],
+    "interaction": false,
+    "weakest_split": "X|D+U1",
+    "admitted": false,
+    "why": "interaction"
+   }
+  ]
+ },
+ "info": {
+  "region": [
+   "X",
+   "D",
+   "U1"
+  ],
+  "edge": {
+   "t_mix": 9.529976331915194,
+   "eps_star": 0.01877158138517921,
+   "per_value": [
+    {
+     "a": 0,
+     "n": 729,
+     "l1": 0.00036464388302427653,
+     "l2": 0.10529669881909723,
+     "t_mix": 9.529976331915194,
+     "eps_star": 0.0034224711633999037
+    },
+    {
+     "a": 1,
+     "n": 81,
+     "l1": 0.002000000000000346,
+     "l2": 0.10854403371574226,
+     "t_mix": 9.38579069258807,
+     "eps_star": 0.01877158138517921
+    }
+   ],
+   "D_k": 3.8127319066667886,
+   "t_L": 424.93185879867724,
+   "t_f": 9.385790692585354,
+   "mass_pi_min": 0.1550929883662966
+  },
+  "parents": [],
+  "P_e": 0.15509298836629593,
+  "mass_pir_min": 0.1550929883662958,
+  "pir_residual": {
+   "residual": 4.054843464915852e-13,
+   "rel_residual": 6.741592991990443e-16
+  },
+  "TV": {
+   "-": 0.0,
+   "U2": 0.0
+  },
+  "accuracy_D5a": {
+   "0.02": {
+    "spans": [
+     9.529976331915194,
+     10.180504081532865
+    ],
+    "eta": 1.2022827178270745e-10,
+    "eta_in_ln1e": 6.071329323352037e-09,
+    "eta_per_value": 6.160423282608463e-10,
+    "eta_per_value_in_ln1e": 3.110912097909814e-08
+   },
+   "0.05": {
+    "spans": [
+     9.529976331915194,
+     25.922896806176784
+    ],
+    "eta": 1.2022827178270745e-10,
+    "eta_in_ln1e": 2.4641907611787196e-09,
+    "eta_per_value": 6.160423282608463e-10,
+    "eta_per_value_in_ln1e": 1.262636309485526e-08
+   },
+   "0.1": {
+    "spans": [
+     9.529976331915194,
+     53.528935425393314
+    ],
+    "eta": 1.2022827178270745e-10,
+    "eta_in_ln1e": 1.2614420834116588e-09,
+    "eta_per_value": 6.543374730938467e-10,
+    "eta_per_value_in_ln1e": 6.865347168972128e-09
+   }
+  },
+  "sec": 16
+ },
+ "pv": {
+  "leaks_t0_thi": {
+   "0.02": {
+    "Q": [
+     [
+      0.0034392921031904944,
+      0.003671243965186033
+     ],
+     [
+      0.018736385463990146,
+      0.02000000000016311
+     ]
+    ],
+    "Qr": [
+     [
+      0.0034392921031904944,
+      0.003671243965186033
+     ],
+     [
+      0.018736385463990146,
+      0.02000000000016311
+     ]
+    ]
+   },
+   "0.05": {
+    "Q": [
+     [
+      0.0034392921031904944,
+      0.009178109912544086
+     ],
+     [
+      0.018736385463990146,
+      0.050000000000415046
+     ]
+    ],
+    "Qr": [
+     [
+      0.0034392921031904944,
+      0.009178109912544086
+     ],
+     [
+      0.018736385463990146,
+      0.050000000000415046
+     ]
+    ]
+   },
+   "0.1": {
+    "Q": [
+     [
+      0.0034392921031904944,
+      0.018356219824560704
+     ],
+     [
+      0.018736385463990146,
+      0.1000000000004182
+     ]
+    ],
+    "Qr": [
+     [
+      0.0034392921031904944,
+      0.018356219824560704
+     ],
+     [
+      0.018736385463990146,
+      0.1000000000004182
+     ]
+    ]
+   }
+  }
+ },
+ "regression_CR_vs_stored": {
+  "verdicts_equal": true,
+  "max_rel_diff": 7.59170504238682e-12,
+  "mismatches": [],
+  "pass_": true
+ },
+ "stored_rows": [
+  {
+   "eps": 0.01,
+   "tau_hi": 5.058598246132953,
+   "t0": 9.52997633189523,
+   "nondeg": true,
+   "floor": true,
+   "TV_empty": 0.0,
+   "admitted": false,
+   "why": "tau_hi < t0"
+  },
+  {
+   "eps": 0.02,
+   "tau_hi": 10.180504081532865,
+   "t0": 9.52997633189523,
+   "nondeg": true,
+   "floor": true,
+   "TV_empty": 0.0,
+   "dlaw": [
+    0.0,
+    2.1183055309847987e-13
+   ],
+   "own_return": true,
+   "plateau_from": 9.52997633189523,
+   "band": [
+    9.52997633189523,
+    10.180504081532865
+   ],
+   "placement": "b",
+   "F": "-",
+   "conditions": [],
+   "n_band": 5,
+   "delta": [
+    0.0076064850804939965,
+    0.007725444863994291
+   ],
+   "interaction": false,
+   "held": false,
+   "admitted": false,
+   "why": "interaction"
+  },
+  {
+   "eps": 0.05,
+   "tau_hi": 25.922896806176784,
+   "t0": 9.52997633189523,
+   "nondeg": true,
+   "floor": true,
+   "TV_empty": 0.0,
+   "dlaw": [
+    -2.0650148258027912e-13,
+    2.0250467969162855e-13
+   ],
+   "own_return": true,
+   "plateau_from": 9.52997633189523,
+   "band": [
+    9.52997633189523,
+    25.922896806176784
+   ],
+   "placement": "b",
+   "F": "-",
+   "conditions": [],
+   "n_band": 22,
+   "delta": [
+    0.0076064850804939965,
+    0.010437971118256062
+   ],
+   "interaction": false,
+   "held": false,
+   "admitted": false,
+   "why": "interaction"
+  },
+  {
+   "eps": 0.1,
+   "tau_hi": 53.528935425393314,
+   "t0": 9.52997633189523,
+   "nondeg": true,
+   "floor": true,
+   "TV_empty": 0.0,
+   "dlaw": [
+    -1.9806378759312793e-13,
+    2.2248869413488137e-13
+   ],
+   "own_return": true,
+   "plateau_from": 9.52997633189523,
+   "band": [
+    9.52997633189523,
+    53.528935425393314
+   ],
+   "placement": "b",
+   "F": "-",
+   "conditions": [],
+   "n_band": 20,
+   "delta": [
+    0.006448826764503757,
+    0.010702738934439182
+   ],
+   "interaction": false,
+   "held": false,
+   "admitted": false,
+   "why": "interaction"
+  }
+ ],
+ "unit": "redund_leak.single2_X+D+U1",
+ "P_broken": 0.1550929883662966,
+ "N": 810,
+ "provenance": {
+  "code": {
+   "crit_r.py": "d13f3363357f9a30bc5dead10a51edc25c6d48194ba014571db60fb3c4b9c700",
+   "linalg.py": "196afff5b545b216862e19408bb3d7ad720f6457816ff693853843b323704588",
+   "kry.py": "4beccc49036c5cc0e304538a21f02ab3cd58ff7db0cfb6803b21344776741844",
+   "mr.py": "cf263e5ebeeae03f0b1b55c62c1c1bc2866b13d97fa08c14bbab131729a0d62b",
+   "run2.py": "0359d0c331a021d85ecc1bd1dcffb83218e542a28335d20266919cc89404e916",
+   "cr2engine.py": "20d5690fff5a9bdbc6fc8d1073d80ce269738e69ebcf0268b519527d72e1d73a",
+   "units.py": "167aa72d885e1cb9fa0091f748aafb3802840f32b506c3faa49c9b6a5a44ef43"
+  },
+  "cr2": "7a85ec349e630e529f599d2de538aac92772269cd333a0bf72af3b352bc53b34",
+  "python": "3.12.16",
+  "numpy": "2.5.3",
+  "sec": 17
+ }
+}

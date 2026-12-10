@@ -1,0 +1,10358 @@
+{
+ "unit": "err_lo.blanket",
+ "arm": "err_lo",
+ "mode": "blanket",
+ "law": {
+  "N": 48600,
+  "P_broken": 0.6280554477132441,
+  "stationary": {
+   "residual": 6.601228339904077e-14,
+   "rel_residual": 7.933603429715136e-17,
+   "gmres_info": 0,
+   "pivot": 21877,
+   "S2_l1_diff": 4.572948010249626e-12,
+   "S2_rel_residual": 3.399068502600191e-17
+  }
+ },
+ "tau_hi": {
+  "0.01": 3.0463511190077894,
+  "resid_0.01": 8.79296635503124e-14,
+  "0.05": 16.3434445170316,
+  "resid_0.05": 3.455014052633487e-13,
+  "0.1": 34.91311633154561,
+  "resid_0.1": -9.547918011776346e-14
+ },
+ "provenance": {
+  "unit": "err_lo.blanket",
+  "code_sha256": {
+   "crit.py": "9bd2a2ee495279ac5f3f0c7fd6cb62123a13484f250ff8109f4d16a381a14636",
+   "kry.py": "4beccc49036c5cc0e304538a21f02ab3cd58ff7db0cfb6803b21344776741844",
+   "linalg.py": "196afff5b545b216862e19408bb3d7ad720f6457816ff693853843b323704588",
+   "loop.py": "ee3ec8031463031e48baf54dc0bfbb7932556489d83a35be003dfa950b3acd9b",
+   "model.py": "56b3760d1739bbc995046c68daf9494a83982734f5ac67193bf86b4aa649d043",
+   "design.json": "f520732cc4b9151a2cb8516bab51f3b633654ce5475047430d771443a79cc705",
+   "regfull/regfull.py": "195bc1ba5f40f214b82b7b353da486808a54621fbf13b8b2f5792560a8d1dcbb"
+  },
+  "inputs_sha256": "9f39e87ace20ac312b606ee32c46134a547b6fc5f2889fdc229a3840d18ba052",
+  "smoke": null,
+  "numpy": "2.5.3",
+  "scipy": "1.18.1",
+  "python": "3.12.16",
+  "started": "2026-12-08T00:54:43Z",
+  "threads": {
+   "OMP_NUM_THREADS": "1",
+   "OPENBLAS_NUM_THREADS": "1",
+   "MKL_NUM_THREADS": "1"
+  }
+ },
+ "blanket": {
+  "graphs": {
+   "T1": {
+    "B": [
+     "D",
+     "R"
+    ],
+    "R": [
+     "B",
+     "Sg",
+     "Y"
+    ],
+    "Y": [
+     "B",
+     "C"
+    ],
+    "Sg": [
+     "B",
+     "C",
+     "I"
+    ],
+    "I": [
+     "B"
+    ],
+    "D": [
+     "C"
+    ],
+    "C": []
+   },
+   "T2": {
+    "B": [
+     "D",
+     "R"
+    ],
+    "R": [
+     "B",
+     "Sg",
+     "Y"
+    ],
+    "Y": [
+     "B",
+     "C",
+     "Sg"
+    ],
+    "Sg": [
+     "B",
+     "C",
+     "I",
+     "Y"
+    ],
+    "I": [
+     "B"
+    ],
+    "D": [
+     "C"
+    ],
+    "C": []
+   },
+   "T3": {
+    "B": [
+     "D",
+     "R"
+    ],
+    "R": [
+     "B",
+     "YSg"
+    ],
+    "I": [
+     "B"
+    ],
+    "D": [
+     "C"
+    ],
+    "C": [],
+    "YSg": [
+     "B",
+     "C",
+     "I"
+    ]
+   }
+  },
+  "joint_moves": [
+   [
+    "Y",
+    "Sg"
+   ]
+  ],
+  "T1_matches_hand": true,
+  "T1": {
+   "n": 138,
+   "selected": [
+    "B",
+    "R",
+    "Y"
+   ],
+   "partitions": [
+    {
+     "roles": {
+      "B": "s",
+      "C": "s",
+      "D": "e",
+      "I": "e",
+      "R": "a",
+      "Sg": "s",
+      "Y": "m"
+     },
+     "internal": [
+      "Y"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "R",
+      "Sg"
+     ],
+     "external": [
+      "D",
+      "I"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.006153845972410643,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "s",
+      "C": "s",
+      "D": "e",
+      "I": "s",
+      "R": "a",
+      "Sg": "s",
+      "Y": "m"
+     },
+     "internal": [
+      "Y"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "I",
+      "R",
+      "Sg"
+     ],
+     "external": [
+      "D"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "I",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.00033422452207165776,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "s",
+      "C": "s",
+      "D": "e",
+      "I": "s",
+      "R": "a",
+      "Sg": "a",
+      "Y": "m"
+     },
+     "internal": [
+      "Y"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "I",
+      "R",
+      "Sg"
+     ],
+     "external": [
+      "D"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "I",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.00033422452207165776,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "s",
+      "C": "s",
+      "D": "e",
+      "I": "s",
+      "R": "a",
+      "Sg": "m",
+      "Y": "s"
+     },
+     "internal": [
+      "Sg"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "I",
+      "R",
+      "Y"
+     ],
+     "external": [
+      "D"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "I",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.0016376796761177204,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "s",
+      "C": "s",
+      "D": "e",
+      "I": "s",
+      "R": "a",
+      "Sg": "m",
+      "Y": "a"
+     },
+     "internal": [
+      "Sg"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "I",
+      "R",
+      "Y"
+     ],
+     "external": [
+      "D"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "I",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.0016376796761177204,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "s",
+      "C": "s",
+      "D": "e",
+      "I": "s",
+      "R": "a",
+      "Sg": "m",
+      "Y": "m"
+     },
+     "internal": [
+      "Sg",
+      "Y"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "I",
+      "R"
+     ],
+     "external": [
+      "D"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "I",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.0019487035133778363,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "s",
+      "C": "s",
+      "D": "e",
+      "I": "a",
+      "R": "a",
+      "Sg": "s",
+      "Y": "m"
+     },
+     "internal": [
+      "Y"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "I",
+      "R",
+      "Sg"
+     ],
+     "external": [
+      "D"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "I",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.00033422452207165776,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "s",
+      "C": "s",
+      "D": "e",
+      "I": "a",
+      "R": "a",
+      "Sg": "a",
+      "Y": "m"
+     },
+     "internal": [
+      "Y"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "I",
+      "R",
+      "Sg"
+     ],
+     "external": [
+      "D"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "I",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.00033422452207165776,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "s",
+      "C": "s",
+      "D": "e",
+      "I": "a",
+      "R": "a",
+      "Sg": "m",
+      "Y": "s"
+     },
+     "internal": [
+      "Sg"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "I",
+      "R",
+      "Y"
+     ],
+     "external": [
+      "D"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "I",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.0016376796761177204,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "s",
+      "C": "s",
+      "D": "e",
+      "I": "a",
+      "R": "a",
+      "Sg": "m",
+      "Y": "a"
+     },
+     "internal": [
+      "Sg"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "I",
+      "R",
+      "Y"
+     ],
+     "external": [
+      "D"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "I",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.0016376796761177204,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "s",
+      "C": "s",
+      "D": "e",
+      "I": "a",
+      "R": "a",
+      "Sg": "m",
+      "Y": "m"
+     },
+     "internal": [
+      "Sg",
+      "Y"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "I",
+      "R"
+     ],
+     "external": [
+      "D"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "I",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.0019487035133778363,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "s",
+      "C": "s",
+      "D": "e",
+      "I": "m",
+      "R": "e",
+      "Sg": "a",
+      "Y": "e"
+     },
+     "internal": [
+      "I"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "Sg"
+     ],
+     "external": [
+      "D",
+      "R",
+      "Y"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "I",
+      "Sg"
+     ],
+     "cmi": 0.00915368441828246,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "s",
+      "C": "s",
+      "D": "e",
+      "I": "m",
+      "R": "e",
+      "Sg": "a",
+      "Y": "s"
+     },
+     "internal": [
+      "I"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "Sg",
+      "Y"
+     ],
+     "external": [
+      "D",
+      "R"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "I",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.0032589428325531244,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "s",
+      "C": "s",
+      "D": "e",
+      "I": "m",
+      "R": "e",
+      "Sg": "a",
+      "Y": "a"
+     },
+     "internal": [
+      "I"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "Sg",
+      "Y"
+     ],
+     "external": [
+      "D",
+      "R"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "I",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.0032589428325531244,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "s",
+      "C": "s",
+      "D": "e",
+      "I": "m",
+      "R": "s",
+      "Sg": "a",
+      "Y": "e"
+     },
+     "internal": [
+      "I"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "R",
+      "Sg"
+     ],
+     "external": [
+      "D",
+      "Y"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "I",
+      "R",
+      "Sg"
+     ],
+     "cmi": 0.006255120577504769,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "s",
+      "C": "s",
+      "D": "e",
+      "I": "m",
+      "R": "s",
+      "Sg": "a",
+      "Y": "s"
+     },
+     "internal": [
+      "I"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "external": [
+      "D"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "I",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.00043549912716578376,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "s",
+      "C": "s",
+      "D": "e",
+      "I": "m",
+      "R": "s",
+      "Sg": "a",
+      "Y": "a"
+     },
+     "internal": [
+      "I"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "external": [
+      "D"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "I",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.00043549912716578376,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "s",
+      "C": "s",
+      "D": "e",
+      "I": "m",
+      "R": "a",
+      "Sg": "a",
+      "Y": "s"
+     },
+     "internal": [
+      "I"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "external": [
+      "D"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "I",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.00043549912716578376,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "s",
+      "C": "s",
+      "D": "e",
+      "I": "m",
+      "R": "a",
+      "Sg": "a",
+      "Y": "a"
+     },
+     "internal": [
+      "I"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "external": [
+      "D"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "I",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.00043549912716578376,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "s",
+      "C": "s",
+      "D": "e",
+      "I": "m",
+      "R": "a",
+      "Sg": "a",
+      "Y": "m"
+     },
+     "internal": [
+      "I",
+      "Y"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "R",
+      "Sg"
+     ],
+     "external": [
+      "D"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "I",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.0008129978424458173,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "s",
+      "C": "s",
+      "D": "e",
+      "I": "m",
+      "R": "a",
+      "Sg": "m",
+      "Y": "s"
+     },
+     "internal": [
+      "I",
+      "Sg"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "R",
+      "Y"
+     ],
+     "external": [
+      "D"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "I",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.0023731590823405924,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "s",
+      "C": "s",
+      "D": "e",
+      "I": "m",
+      "R": "a",
+      "Sg": "m",
+      "Y": "a"
+     },
+     "internal": [
+      "I",
+      "Sg"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "R",
+      "Y"
+     ],
+     "external": [
+      "D"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "I",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.0023731590823405924,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "s",
+      "C": "s",
+      "D": "e",
+      "I": "m",
+      "R": "a",
+      "Sg": "m",
+      "Y": "m"
+     },
+     "internal": [
+      "I",
+      "Sg",
+      "Y"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "R"
+     ],
+     "external": [
+      "D"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "I",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.0026765861770332577,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "s",
+      "C": "s",
+      "D": "s",
+      "I": "e",
+      "R": "a",
+      "Sg": "s",
+      "Y": "m"
+     },
+     "internal": [
+      "Y"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "D",
+      "R",
+      "Sg"
+     ],
+     "external": [
+      "I"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.005776347257132386,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "s",
+      "C": "s",
+      "D": "s",
+      "I": "m",
+      "R": "e",
+      "Sg": "a",
+      "Y": "e"
+     },
+     "internal": [
+      "I"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "D",
+      "Sg"
+     ],
+     "external": [
+      "R",
+      "Y"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "I",
+      "Sg"
+     ],
+     "cmi": 0.006824026918895498,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "s",
+      "C": "s",
+      "D": "s",
+      "I": "m",
+      "R": "e",
+      "Sg": "a",
+      "Y": "s"
+     },
+     "internal": [
+      "I"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "D",
+      "Sg",
+      "Y"
+     ],
+     "external": [
+      "R"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "I",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.0010048139416092283,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "s",
+      "C": "s",
+      "D": "s",
+      "I": "m",
+      "R": "e",
+      "Sg": "a",
+      "Y": "a"
+     },
+     "internal": [
+      "I"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "D",
+      "Sg",
+      "Y"
+     ],
+     "external": [
+      "R"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "I",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.0010048139416092283,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "s",
+      "C": "s",
+      "D": "s",
+      "I": "m",
+      "R": "s",
+      "Sg": "a",
+      "Y": "e"
+     },
+     "internal": [
+      "I"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "D",
+      "R",
+      "Sg"
+     ],
+     "external": [
+      "Y"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "I",
+      "R",
+      "Sg"
+     ],
+     "cmi": 0.005776347257132386,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "s",
+      "C": "s",
+      "D": "a",
+      "I": "e",
+      "R": "a",
+      "Sg": "s",
+      "Y": "m"
+     },
+     "internal": [
+      "Y"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "D",
+      "R",
+      "Sg"
+     ],
+     "external": [
+      "I"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.005776347257132386,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "s",
+      "C": "s",
+      "D": "a",
+      "I": "m",
+      "R": "e",
+      "Sg": "a",
+      "Y": "e"
+     },
+     "internal": [
+      "I"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "D",
+      "Sg"
+     ],
+     "external": [
+      "R",
+      "Y"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "I",
+      "Sg"
+     ],
+     "cmi": 0.006824026918895498,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "s",
+      "C": "s",
+      "D": "a",
+      "I": "m",
+      "R": "e",
+      "Sg": "a",
+      "Y": "s"
+     },
+     "internal": [
+      "I"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "D",
+      "Sg",
+      "Y"
+     ],
+     "external": [
+      "R"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "I",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.0010048139416092283,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "s",
+      "C": "s",
+      "D": "a",
+      "I": "m",
+      "R": "e",
+      "Sg": "a",
+      "Y": "a"
+     },
+     "internal": [
+      "I"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "D",
+      "Sg",
+      "Y"
+     ],
+     "external": [
+      "R"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "I",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.0010048139416092283,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "s",
+      "C": "s",
+      "D": "a",
+      "I": "m",
+      "R": "s",
+      "Sg": "a",
+      "Y": "e"
+     },
+     "internal": [
+      "I"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "D",
+      "R",
+      "Sg"
+     ],
+     "external": [
+      "Y"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "I",
+      "R",
+      "Sg"
+     ],
+     "cmi": 0.005776347257132386,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "s",
+      "C": "a",
+      "D": "e",
+      "I": "e",
+      "R": "a",
+      "Sg": "s",
+      "Y": "m"
+     },
+     "internal": [
+      "Y"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "R",
+      "Sg"
+     ],
+     "external": [
+      "D",
+      "I"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.006153845972410643,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "s",
+      "C": "a",
+      "D": "e",
+      "I": "s",
+      "R": "a",
+      "Sg": "s",
+      "Y": "m"
+     },
+     "internal": [
+      "Y"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "I",
+      "R",
+      "Sg"
+     ],
+     "external": [
+      "D"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "I",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.00033422452207165776,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "s",
+      "C": "a",
+      "D": "e",
+      "I": "s",
+      "R": "a",
+      "Sg": "a",
+      "Y": "m"
+     },
+     "internal": [
+      "Y"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "I",
+      "R",
+      "Sg"
+     ],
+     "external": [
+      "D"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "I",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.00033422452207165776,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "s",
+      "C": "a",
+      "D": "e",
+      "I": "s",
+      "R": "a",
+      "Sg": "m",
+      "Y": "s"
+     },
+     "internal": [
+      "Sg"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "I",
+      "R",
+      "Y"
+     ],
+     "external": [
+      "D"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "I",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.0016376796761177204,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "s",
+      "C": "a",
+      "D": "e",
+      "I": "s",
+      "R": "a",
+      "Sg": "m",
+      "Y": "a"
+     },
+     "internal": [
+      "Sg"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "I",
+      "R",
+      "Y"
+     ],
+     "external": [
+      "D"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "I",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.0016376796761177204,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "s",
+      "C": "a",
+      "D": "e",
+      "I": "s",
+      "R": "a",
+      "Sg": "m",
+      "Y": "m"
+     },
+     "internal": [
+      "Sg",
+      "Y"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "I",
+      "R"
+     ],
+     "external": [
+      "D"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "I",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.0019487035133778363,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "s",
+      "C": "a",
+      "D": "e",
+      "I": "a",
+      "R": "a",
+      "Sg": "s",
+      "Y": "m"
+     },
+     "internal": [
+      "Y"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "I",
+      "R",
+      "Sg"
+     ],
+     "external": [
+      "D"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "I",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.00033422452207165776,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "s",
+      "C": "a",
+      "D": "e",
+      "I": "a",
+      "R": "a",
+      "Sg": "a",
+      "Y": "m"
+     },
+     "internal": [
+      "Y"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "I",
+      "R",
+      "Sg"
+     ],
+     "external": [
+      "D"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "I",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.00033422452207165776,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "s",
+      "C": "a",
+      "D": "e",
+      "I": "a",
+      "R": "a",
+      "Sg": "m",
+      "Y": "s"
+     },
+     "internal": [
+      "Sg"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "I",
+      "R",
+      "Y"
+     ],
+     "external": [
+      "D"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "I",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.0016376796761177204,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "s",
+      "C": "a",
+      "D": "e",
+      "I": "a",
+      "R": "a",
+      "Sg": "m",
+      "Y": "a"
+     },
+     "internal": [
+      "Sg"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "I",
+      "R",
+      "Y"
+     ],
+     "external": [
+      "D"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "I",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.0016376796761177204,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "s",
+      "C": "a",
+      "D": "e",
+      "I": "a",
+      "R": "a",
+      "Sg": "m",
+      "Y": "m"
+     },
+     "internal": [
+      "Sg",
+      "Y"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "I",
+      "R"
+     ],
+     "external": [
+      "D"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "I",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.0019487035133778363,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "s",
+      "C": "a",
+      "D": "e",
+      "I": "m",
+      "R": "e",
+      "Sg": "a",
+      "Y": "e"
+     },
+     "internal": [
+      "I"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "Sg"
+     ],
+     "external": [
+      "D",
+      "R",
+      "Y"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "I",
+      "Sg"
+     ],
+     "cmi": 0.00915368441828246,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "s",
+      "C": "a",
+      "D": "e",
+      "I": "m",
+      "R": "e",
+      "Sg": "a",
+      "Y": "s"
+     },
+     "internal": [
+      "I"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "Sg",
+      "Y"
+     ],
+     "external": [
+      "D",
+      "R"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "I",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.0032589428325531244,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "s",
+      "C": "a",
+      "D": "e",
+      "I": "m",
+      "R": "e",
+      "Sg": "a",
+      "Y": "a"
+     },
+     "internal": [
+      "I"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "Sg",
+      "Y"
+     ],
+     "external": [
+      "D",
+      "R"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "I",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.0032589428325531244,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "s",
+      "C": "a",
+      "D": "e",
+      "I": "m",
+      "R": "s",
+      "Sg": "a",
+      "Y": "e"
+     },
+     "internal": [
+      "I"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "R",
+      "Sg"
+     ],
+     "external": [
+      "D",
+      "Y"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "I",
+      "R",
+      "Sg"
+     ],
+     "cmi": 0.006255120577504769,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "s",
+      "C": "a",
+      "D": "e",
+      "I": "m",
+      "R": "s",
+      "Sg": "a",
+      "Y": "s"
+     },
+     "internal": [
+      "I"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "external": [
+      "D"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "I",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.00043549912716578376,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "s",
+      "C": "a",
+      "D": "e",
+      "I": "m",
+      "R": "s",
+      "Sg": "a",
+      "Y": "a"
+     },
+     "internal": [
+      "I"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "external": [
+      "D"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "I",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.00043549912716578376,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "s",
+      "C": "a",
+      "D": "e",
+      "I": "m",
+      "R": "a",
+      "Sg": "a",
+      "Y": "s"
+     },
+     "internal": [
+      "I"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "external": [
+      "D"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "I",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.00043549912716578376,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "s",
+      "C": "a",
+      "D": "e",
+      "I": "m",
+      "R": "a",
+      "Sg": "a",
+      "Y": "a"
+     },
+     "internal": [
+      "I"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "external": [
+      "D"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "I",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.00043549912716578376,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "s",
+      "C": "a",
+      "D": "e",
+      "I": "m",
+      "R": "a",
+      "Sg": "a",
+      "Y": "m"
+     },
+     "internal": [
+      "I",
+      "Y"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "R",
+      "Sg"
+     ],
+     "external": [
+      "D"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "I",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.0008129978424458173,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "s",
+      "C": "a",
+      "D": "e",
+      "I": "m",
+      "R": "a",
+      "Sg": "m",
+      "Y": "s"
+     },
+     "internal": [
+      "I",
+      "Sg"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "R",
+      "Y"
+     ],
+     "external": [
+      "D"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "I",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.0023731590823405924,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "s",
+      "C": "a",
+      "D": "e",
+      "I": "m",
+      "R": "a",
+      "Sg": "m",
+      "Y": "a"
+     },
+     "internal": [
+      "I",
+      "Sg"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "R",
+      "Y"
+     ],
+     "external": [
+      "D"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "I",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.0023731590823405924,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "s",
+      "C": "a",
+      "D": "e",
+      "I": "m",
+      "R": "a",
+      "Sg": "m",
+      "Y": "m"
+     },
+     "internal": [
+      "I",
+      "Sg",
+      "Y"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "R"
+     ],
+     "external": [
+      "D"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "I",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.0026765861770332577,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "s",
+      "C": "a",
+      "D": "s",
+      "I": "e",
+      "R": "a",
+      "Sg": "s",
+      "Y": "m"
+     },
+     "internal": [
+      "Y"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "D",
+      "R",
+      "Sg"
+     ],
+     "external": [
+      "I"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.005776347257132386,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "s",
+      "C": "a",
+      "D": "s",
+      "I": "m",
+      "R": "e",
+      "Sg": "a",
+      "Y": "e"
+     },
+     "internal": [
+      "I"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "D",
+      "Sg"
+     ],
+     "external": [
+      "R",
+      "Y"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "I",
+      "Sg"
+     ],
+     "cmi": 0.006824026918895498,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "s",
+      "C": "a",
+      "D": "s",
+      "I": "m",
+      "R": "e",
+      "Sg": "a",
+      "Y": "s"
+     },
+     "internal": [
+      "I"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "D",
+      "Sg",
+      "Y"
+     ],
+     "external": [
+      "R"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "I",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.0010048139416092283,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "s",
+      "C": "a",
+      "D": "s",
+      "I": "m",
+      "R": "e",
+      "Sg": "a",
+      "Y": "a"
+     },
+     "internal": [
+      "I"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "D",
+      "Sg",
+      "Y"
+     ],
+     "external": [
+      "R"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "I",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.0010048139416092283,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "s",
+      "C": "a",
+      "D": "s",
+      "I": "m",
+      "R": "s",
+      "Sg": "a",
+      "Y": "e"
+     },
+     "internal": [
+      "I"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "D",
+      "R",
+      "Sg"
+     ],
+     "external": [
+      "Y"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "I",
+      "R",
+      "Sg"
+     ],
+     "cmi": 0.005776347257132386,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "s",
+      "C": "a",
+      "D": "a",
+      "I": "e",
+      "R": "a",
+      "Sg": "s",
+      "Y": "m"
+     },
+     "internal": [
+      "Y"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "D",
+      "R",
+      "Sg"
+     ],
+     "external": [
+      "I"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.005776347257132386,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "s",
+      "C": "a",
+      "D": "a",
+      "I": "m",
+      "R": "e",
+      "Sg": "a",
+      "Y": "e"
+     },
+     "internal": [
+      "I"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "D",
+      "Sg"
+     ],
+     "external": [
+      "R",
+      "Y"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "I",
+      "Sg"
+     ],
+     "cmi": 0.006824026918895498,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "s",
+      "C": "a",
+      "D": "a",
+      "I": "m",
+      "R": "e",
+      "Sg": "a",
+      "Y": "s"
+     },
+     "internal": [
+      "I"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "D",
+      "Sg",
+      "Y"
+     ],
+     "external": [
+      "R"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "I",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.0010048139416092283,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "s",
+      "C": "a",
+      "D": "a",
+      "I": "m",
+      "R": "e",
+      "Sg": "a",
+      "Y": "a"
+     },
+     "internal": [
+      "I"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "D",
+      "Sg",
+      "Y"
+     ],
+     "external": [
+      "R"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "I",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.0010048139416092283,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "s",
+      "C": "a",
+      "D": "a",
+      "I": "m",
+      "R": "s",
+      "Sg": "a",
+      "Y": "e"
+     },
+     "internal": [
+      "I"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "D",
+      "R",
+      "Sg"
+     ],
+     "external": [
+      "Y"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "I",
+      "R",
+      "Sg"
+     ],
+     "cmi": 0.005776347257132386,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "s",
+      "C": "m",
+      "D": "a",
+      "I": "s",
+      "R": "e",
+      "Sg": "a",
+      "Y": "a"
+     },
+     "internal": [
+      "C"
+     ],
+     "blanket": [
+      "B",
+      "D",
+      "I",
+      "Sg",
+      "Y"
+     ],
+     "external": [
+      "R"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "I",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.0007752809603545074,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "s",
+      "C": "m",
+      "D": "a",
+      "I": "a",
+      "R": "e",
+      "Sg": "a",
+      "Y": "a"
+     },
+     "internal": [
+      "C"
+     ],
+     "blanket": [
+      "B",
+      "D",
+      "I",
+      "Sg",
+      "Y"
+     ],
+     "external": [
+      "R"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "I",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.0007752809603545074,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "s",
+      "C": "m",
+      "D": "a",
+      "I": "m",
+      "R": "e",
+      "Sg": "a",
+      "Y": "a"
+     },
+     "internal": [
+      "C",
+      "I"
+     ],
+     "blanket": [
+      "B",
+      "D",
+      "Sg",
+      "Y"
+     ],
+     "external": [
+      "R"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "I",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.0014986142056319096,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "a",
+      "C": "e",
+      "D": "s",
+      "I": "e",
+      "R": "m",
+      "Sg": "s",
+      "Y": "s"
+     },
+     "internal": [
+      "R"
+     ],
+     "blanket": [
+      "B",
+      "D",
+      "Sg",
+      "Y"
+     ],
+     "external": [
+      "C",
+      "I"
+     ],
+     "particle": [
+      "B",
+      "D",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.0014986142056319096,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "a",
+      "C": "e",
+      "D": "s",
+      "I": "s",
+      "R": "m",
+      "Sg": "s",
+      "Y": "s"
+     },
+     "internal": [
+      "R"
+     ],
+     "blanket": [
+      "B",
+      "D",
+      "I",
+      "Sg",
+      "Y"
+     ],
+     "external": [
+      "C"
+     ],
+     "particle": [
+      "B",
+      "D",
+      "I",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.0007752809603553956,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "a",
+      "C": "e",
+      "D": "s",
+      "I": "a",
+      "R": "m",
+      "Sg": "s",
+      "Y": "s"
+     },
+     "internal": [
+      "R"
+     ],
+     "blanket": [
+      "B",
+      "D",
+      "I",
+      "Sg",
+      "Y"
+     ],
+     "external": [
+      "C"
+     ],
+     "particle": [
+      "B",
+      "D",
+      "I",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.0007752809603553956,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "a",
+      "C": "s",
+      "D": "s",
+      "I": "e",
+      "R": "a",
+      "Sg": "s",
+      "Y": "m"
+     },
+     "internal": [
+      "Y"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "D",
+      "R",
+      "Sg"
+     ],
+     "external": [
+      "I"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.005776347257132386,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "a",
+      "C": "s",
+      "D": "s",
+      "I": "e",
+      "R": "m",
+      "Sg": "s",
+      "Y": "s"
+     },
+     "internal": [
+      "R"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "D",
+      "Sg",
+      "Y"
+     ],
+     "external": [
+      "I"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.0010048139416092283,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "a",
+      "C": "s",
+      "D": "s",
+      "I": "e",
+      "R": "m",
+      "Sg": "s",
+      "Y": "a"
+     },
+     "internal": [
+      "R"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "D",
+      "Sg",
+      "Y"
+     ],
+     "external": [
+      "I"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.0010048139416092283,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "a",
+      "C": "s",
+      "D": "s",
+      "I": "e",
+      "R": "m",
+      "Sg": "s",
+      "Y": "m"
+     },
+     "internal": [
+      "R",
+      "Y"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "D",
+      "Sg"
+     ],
+     "external": [
+      "I"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.006824026918895498,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "a",
+      "C": "s",
+      "D": "s",
+      "I": "m",
+      "R": "s",
+      "Sg": "a",
+      "Y": "e"
+     },
+     "internal": [
+      "I"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "D",
+      "R",
+      "Sg"
+     ],
+     "external": [
+      "Y"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "I",
+      "R",
+      "Sg"
+     ],
+     "cmi": 0.005776347257132386,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "a",
+      "C": "s",
+      "D": "a",
+      "I": "e",
+      "R": "a",
+      "Sg": "s",
+      "Y": "m"
+     },
+     "internal": [
+      "Y"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "D",
+      "R",
+      "Sg"
+     ],
+     "external": [
+      "I"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.005776347257132386,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "a",
+      "C": "s",
+      "D": "a",
+      "I": "e",
+      "R": "m",
+      "Sg": "s",
+      "Y": "s"
+     },
+     "internal": [
+      "R"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "D",
+      "Sg",
+      "Y"
+     ],
+     "external": [
+      "I"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.0010048139416092283,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "a",
+      "C": "s",
+      "D": "a",
+      "I": "e",
+      "R": "m",
+      "Sg": "s",
+      "Y": "a"
+     },
+     "internal": [
+      "R"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "D",
+      "Sg",
+      "Y"
+     ],
+     "external": [
+      "I"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.0010048139416092283,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "a",
+      "C": "s",
+      "D": "a",
+      "I": "e",
+      "R": "m",
+      "Sg": "s",
+      "Y": "m"
+     },
+     "internal": [
+      "R",
+      "Y"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "D",
+      "Sg"
+     ],
+     "external": [
+      "I"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.006824026918895498,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "a",
+      "C": "s",
+      "D": "a",
+      "I": "m",
+      "R": "s",
+      "Sg": "a",
+      "Y": "e"
+     },
+     "internal": [
+      "I"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "D",
+      "R",
+      "Sg"
+     ],
+     "external": [
+      "Y"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "I",
+      "R",
+      "Sg"
+     ],
+     "cmi": 0.005776347257132386,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "a",
+      "C": "s",
+      "D": "m",
+      "I": "e",
+      "R": "s",
+      "Sg": "e",
+      "Y": "e"
+     },
+     "internal": [
+      "D"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "R"
+     ],
+     "external": [
+      "I",
+      "Sg",
+      "Y"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "R"
+     ],
+     "cmi": 0.002676586177034146,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "a",
+      "C": "s",
+      "D": "m",
+      "I": "e",
+      "R": "s",
+      "Sg": "e",
+      "Y": "s"
+     },
+     "internal": [
+      "D"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "R",
+      "Y"
+     ],
+     "external": [
+      "I",
+      "Sg"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "R",
+      "Y"
+     ],
+     "cmi": 0.0023731590823405924,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "a",
+      "C": "s",
+      "D": "m",
+      "I": "e",
+      "R": "s",
+      "Sg": "e",
+      "Y": "a"
+     },
+     "internal": [
+      "D"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "R",
+      "Y"
+     ],
+     "external": [
+      "I",
+      "Sg"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "R",
+      "Y"
+     ],
+     "cmi": 0.0023731590823405924,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "a",
+      "C": "s",
+      "D": "m",
+      "I": "e",
+      "R": "s",
+      "Sg": "s",
+      "Y": "e"
+     },
+     "internal": [
+      "D"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "R",
+      "Sg"
+     ],
+     "external": [
+      "I",
+      "Y"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "R",
+      "Sg"
+     ],
+     "cmi": 0.0008129978424458173,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "a",
+      "C": "s",
+      "D": "m",
+      "I": "e",
+      "R": "s",
+      "Sg": "s",
+      "Y": "s"
+     },
+     "internal": [
+      "D"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "external": [
+      "I"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.00043549912716667194,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "a",
+      "C": "s",
+      "D": "m",
+      "I": "e",
+      "R": "s",
+      "Sg": "s",
+      "Y": "a"
+     },
+     "internal": [
+      "D"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "external": [
+      "I"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.00043549912716667194,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "a",
+      "C": "s",
+      "D": "m",
+      "I": "e",
+      "R": "a",
+      "Sg": "s",
+      "Y": "s"
+     },
+     "internal": [
+      "D"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "external": [
+      "I"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.00043549912716667194,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "a",
+      "C": "s",
+      "D": "m",
+      "I": "e",
+      "R": "a",
+      "Sg": "s",
+      "Y": "a"
+     },
+     "internal": [
+      "D"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "external": [
+      "I"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.00043549912716667194,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "a",
+      "C": "s",
+      "D": "m",
+      "I": "e",
+      "R": "a",
+      "Sg": "s",
+      "Y": "m"
+     },
+     "internal": [
+      "D",
+      "Y"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "R",
+      "Sg"
+     ],
+     "external": [
+      "I"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.006255120577503881,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "a",
+      "C": "s",
+      "D": "m",
+      "I": "e",
+      "R": "m",
+      "Sg": "s",
+      "Y": "s"
+     },
+     "internal": [
+      "D",
+      "R"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "Sg",
+      "Y"
+     ],
+     "external": [
+      "I"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.0032589428325522363,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "a",
+      "C": "s",
+      "D": "m",
+      "I": "e",
+      "R": "m",
+      "Sg": "s",
+      "Y": "a"
+     },
+     "internal": [
+      "D",
+      "R"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "Sg",
+      "Y"
+     ],
+     "external": [
+      "I"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.0032589428325522363,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "a",
+      "C": "s",
+      "D": "m",
+      "I": "e",
+      "R": "m",
+      "Sg": "s",
+      "Y": "m"
+     },
+     "internal": [
+      "D",
+      "R",
+      "Y"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "Sg"
+     ],
+     "external": [
+      "I"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.00915368441828246,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "a",
+      "C": "s",
+      "D": "m",
+      "I": "s",
+      "R": "s",
+      "Sg": "e",
+      "Y": "e"
+     },
+     "internal": [
+      "D"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "I",
+      "R"
+     ],
+     "external": [
+      "Sg",
+      "Y"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "I",
+      "R"
+     ],
+     "cmi": 0.0019487035133778363,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "a",
+      "C": "s",
+      "D": "m",
+      "I": "s",
+      "R": "s",
+      "Sg": "e",
+      "Y": "s"
+     },
+     "internal": [
+      "D"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "I",
+      "R",
+      "Y"
+     ],
+     "external": [
+      "Sg"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "I",
+      "R",
+      "Y"
+     ],
+     "cmi": 0.0016376796761177204,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "a",
+      "C": "s",
+      "D": "m",
+      "I": "s",
+      "R": "s",
+      "Sg": "e",
+      "Y": "a"
+     },
+     "internal": [
+      "D"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "I",
+      "R",
+      "Y"
+     ],
+     "external": [
+      "Sg"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "I",
+      "R",
+      "Y"
+     ],
+     "cmi": 0.0016376796761177204,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "a",
+      "C": "s",
+      "D": "m",
+      "I": "s",
+      "R": "s",
+      "Sg": "s",
+      "Y": "e"
+     },
+     "internal": [
+      "D"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "I",
+      "R",
+      "Sg"
+     ],
+     "external": [
+      "Y"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "I",
+      "R",
+      "Sg"
+     ],
+     "cmi": 0.00033422452207165776,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "a",
+      "C": "s",
+      "D": "m",
+      "I": "s",
+      "R": "s",
+      "Sg": "a",
+      "Y": "e"
+     },
+     "internal": [
+      "D"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "I",
+      "R",
+      "Sg"
+     ],
+     "external": [
+      "Y"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "I",
+      "R",
+      "Sg"
+     ],
+     "cmi": 0.00033422452207165776,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "a",
+      "C": "s",
+      "D": "m",
+      "I": "a",
+      "R": "s",
+      "Sg": "e",
+      "Y": "e"
+     },
+     "internal": [
+      "D"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "I",
+      "R"
+     ],
+     "external": [
+      "Sg",
+      "Y"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "I",
+      "R"
+     ],
+     "cmi": 0.0019487035133778363,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "a",
+      "C": "s",
+      "D": "m",
+      "I": "a",
+      "R": "s",
+      "Sg": "e",
+      "Y": "s"
+     },
+     "internal": [
+      "D"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "I",
+      "R",
+      "Y"
+     ],
+     "external": [
+      "Sg"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "I",
+      "R",
+      "Y"
+     ],
+     "cmi": 0.0016376796761177204,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "a",
+      "C": "s",
+      "D": "m",
+      "I": "a",
+      "R": "s",
+      "Sg": "e",
+      "Y": "a"
+     },
+     "internal": [
+      "D"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "I",
+      "R",
+      "Y"
+     ],
+     "external": [
+      "Sg"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "I",
+      "R",
+      "Y"
+     ],
+     "cmi": 0.0016376796761177204,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "a",
+      "C": "s",
+      "D": "m",
+      "I": "a",
+      "R": "s",
+      "Sg": "s",
+      "Y": "e"
+     },
+     "internal": [
+      "D"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "I",
+      "R",
+      "Sg"
+     ],
+     "external": [
+      "Y"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "I",
+      "R",
+      "Sg"
+     ],
+     "cmi": 0.00033422452207165776,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "a",
+      "C": "s",
+      "D": "m",
+      "I": "a",
+      "R": "s",
+      "Sg": "a",
+      "Y": "e"
+     },
+     "internal": [
+      "D"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "I",
+      "R",
+      "Sg"
+     ],
+     "external": [
+      "Y"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "I",
+      "R",
+      "Sg"
+     ],
+     "cmi": 0.00033422452207165776,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "a",
+      "C": "s",
+      "D": "m",
+      "I": "m",
+      "R": "s",
+      "Sg": "a",
+      "Y": "e"
+     },
+     "internal": [
+      "D",
+      "I"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "R",
+      "Sg"
+     ],
+     "external": [
+      "Y"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "I",
+      "R",
+      "Sg"
+     ],
+     "cmi": 0.006153845972410643,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "a",
+      "C": "a",
+      "D": "s",
+      "I": "e",
+      "R": "a",
+      "Sg": "s",
+      "Y": "m"
+     },
+     "internal": [
+      "Y"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "D",
+      "R",
+      "Sg"
+     ],
+     "external": [
+      "I"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.005776347257132386,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "a",
+      "C": "a",
+      "D": "s",
+      "I": "e",
+      "R": "m",
+      "Sg": "s",
+      "Y": "s"
+     },
+     "internal": [
+      "R"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "D",
+      "Sg",
+      "Y"
+     ],
+     "external": [
+      "I"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.0010048139416092283,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "a",
+      "C": "a",
+      "D": "s",
+      "I": "e",
+      "R": "m",
+      "Sg": "s",
+      "Y": "a"
+     },
+     "internal": [
+      "R"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "D",
+      "Sg",
+      "Y"
+     ],
+     "external": [
+      "I"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.0010048139416092283,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "a",
+      "C": "a",
+      "D": "s",
+      "I": "e",
+      "R": "m",
+      "Sg": "s",
+      "Y": "m"
+     },
+     "internal": [
+      "R",
+      "Y"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "D",
+      "Sg"
+     ],
+     "external": [
+      "I"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.006824026918895498,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "a",
+      "C": "a",
+      "D": "s",
+      "I": "m",
+      "R": "s",
+      "Sg": "a",
+      "Y": "e"
+     },
+     "internal": [
+      "I"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "D",
+      "R",
+      "Sg"
+     ],
+     "external": [
+      "Y"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "I",
+      "R",
+      "Sg"
+     ],
+     "cmi": 0.005776347257132386,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "a",
+      "C": "a",
+      "D": "a",
+      "I": "e",
+      "R": "a",
+      "Sg": "s",
+      "Y": "m"
+     },
+     "internal": [
+      "Y"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "D",
+      "R",
+      "Sg"
+     ],
+     "external": [
+      "I"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.005776347257132386,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "a",
+      "C": "a",
+      "D": "a",
+      "I": "e",
+      "R": "m",
+      "Sg": "s",
+      "Y": "s"
+     },
+     "internal": [
+      "R"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "D",
+      "Sg",
+      "Y"
+     ],
+     "external": [
+      "I"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.0010048139416092283,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "a",
+      "C": "a",
+      "D": "a",
+      "I": "e",
+      "R": "m",
+      "Sg": "s",
+      "Y": "a"
+     },
+     "internal": [
+      "R"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "D",
+      "Sg",
+      "Y"
+     ],
+     "external": [
+      "I"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.0010048139416092283,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "a",
+      "C": "a",
+      "D": "a",
+      "I": "e",
+      "R": "m",
+      "Sg": "s",
+      "Y": "m"
+     },
+     "internal": [
+      "R",
+      "Y"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "D",
+      "Sg"
+     ],
+     "external": [
+      "I"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.006824026918895498,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "a",
+      "C": "a",
+      "D": "a",
+      "I": "m",
+      "R": "s",
+      "Sg": "a",
+      "Y": "e"
+     },
+     "internal": [
+      "I"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "D",
+      "R",
+      "Sg"
+     ],
+     "external": [
+      "Y"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "I",
+      "R",
+      "Sg"
+     ],
+     "cmi": 0.005776347257132386,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "a",
+      "C": "a",
+      "D": "m",
+      "I": "e",
+      "R": "s",
+      "Sg": "e",
+      "Y": "e"
+     },
+     "internal": [
+      "D"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "R"
+     ],
+     "external": [
+      "I",
+      "Sg",
+      "Y"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "R"
+     ],
+     "cmi": 0.002676586177034146,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "a",
+      "C": "a",
+      "D": "m",
+      "I": "e",
+      "R": "s",
+      "Sg": "e",
+      "Y": "s"
+     },
+     "internal": [
+      "D"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "R",
+      "Y"
+     ],
+     "external": [
+      "I",
+      "Sg"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "R",
+      "Y"
+     ],
+     "cmi": 0.0023731590823405924,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "a",
+      "C": "a",
+      "D": "m",
+      "I": "e",
+      "R": "s",
+      "Sg": "e",
+      "Y": "a"
+     },
+     "internal": [
+      "D"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "R",
+      "Y"
+     ],
+     "external": [
+      "I",
+      "Sg"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "R",
+      "Y"
+     ],
+     "cmi": 0.0023731590823405924,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "a",
+      "C": "a",
+      "D": "m",
+      "I": "e",
+      "R": "s",
+      "Sg": "s",
+      "Y": "e"
+     },
+     "internal": [
+      "D"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "R",
+      "Sg"
+     ],
+     "external": [
+      "I",
+      "Y"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "R",
+      "Sg"
+     ],
+     "cmi": 0.0008129978424458173,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "a",
+      "C": "a",
+      "D": "m",
+      "I": "e",
+      "R": "s",
+      "Sg": "s",
+      "Y": "s"
+     },
+     "internal": [
+      "D"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "external": [
+      "I"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.00043549912716667194,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "a",
+      "C": "a",
+      "D": "m",
+      "I": "e",
+      "R": "s",
+      "Sg": "s",
+      "Y": "a"
+     },
+     "internal": [
+      "D"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "external": [
+      "I"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.00043549912716667194,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "a",
+      "C": "a",
+      "D": "m",
+      "I": "e",
+      "R": "a",
+      "Sg": "s",
+      "Y": "s"
+     },
+     "internal": [
+      "D"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "external": [
+      "I"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.00043549912716667194,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "a",
+      "C": "a",
+      "D": "m",
+      "I": "e",
+      "R": "a",
+      "Sg": "s",
+      "Y": "a"
+     },
+     "internal": [
+      "D"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "external": [
+      "I"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.00043549912716667194,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "a",
+      "C": "a",
+      "D": "m",
+      "I": "e",
+      "R": "a",
+      "Sg": "s",
+      "Y": "m"
+     },
+     "internal": [
+      "D",
+      "Y"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "R",
+      "Sg"
+     ],
+     "external": [
+      "I"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.006255120577503881,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "a",
+      "C": "a",
+      "D": "m",
+      "I": "e",
+      "R": "m",
+      "Sg": "s",
+      "Y": "s"
+     },
+     "internal": [
+      "D",
+      "R"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "Sg",
+      "Y"
+     ],
+     "external": [
+      "I"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.0032589428325522363,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "a",
+      "C": "a",
+      "D": "m",
+      "I": "e",
+      "R": "m",
+      "Sg": "s",
+      "Y": "a"
+     },
+     "internal": [
+      "D",
+      "R"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "Sg",
+      "Y"
+     ],
+     "external": [
+      "I"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.0032589428325522363,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "a",
+      "C": "a",
+      "D": "m",
+      "I": "e",
+      "R": "m",
+      "Sg": "s",
+      "Y": "m"
+     },
+     "internal": [
+      "D",
+      "R",
+      "Y"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "Sg"
+     ],
+     "external": [
+      "I"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.00915368441828246,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "a",
+      "C": "a",
+      "D": "m",
+      "I": "s",
+      "R": "s",
+      "Sg": "e",
+      "Y": "e"
+     },
+     "internal": [
+      "D"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "I",
+      "R"
+     ],
+     "external": [
+      "Sg",
+      "Y"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "I",
+      "R"
+     ],
+     "cmi": 0.0019487035133778363,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "a",
+      "C": "a",
+      "D": "m",
+      "I": "s",
+      "R": "s",
+      "Sg": "e",
+      "Y": "s"
+     },
+     "internal": [
+      "D"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "I",
+      "R",
+      "Y"
+     ],
+     "external": [
+      "Sg"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "I",
+      "R",
+      "Y"
+     ],
+     "cmi": 0.0016376796761177204,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "a",
+      "C": "a",
+      "D": "m",
+      "I": "s",
+      "R": "s",
+      "Sg": "e",
+      "Y": "a"
+     },
+     "internal": [
+      "D"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "I",
+      "R",
+      "Y"
+     ],
+     "external": [
+      "Sg"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "I",
+      "R",
+      "Y"
+     ],
+     "cmi": 0.0016376796761177204,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "a",
+      "C": "a",
+      "D": "m",
+      "I": "s",
+      "R": "s",
+      "Sg": "s",
+      "Y": "e"
+     },
+     "internal": [
+      "D"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "I",
+      "R",
+      "Sg"
+     ],
+     "external": [
+      "Y"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "I",
+      "R",
+      "Sg"
+     ],
+     "cmi": 0.00033422452207165776,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "a",
+      "C": "a",
+      "D": "m",
+      "I": "s",
+      "R": "s",
+      "Sg": "a",
+      "Y": "e"
+     },
+     "internal": [
+      "D"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "I",
+      "R",
+      "Sg"
+     ],
+     "external": [
+      "Y"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "I",
+      "R",
+      "Sg"
+     ],
+     "cmi": 0.00033422452207165776,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "a",
+      "C": "a",
+      "D": "m",
+      "I": "a",
+      "R": "s",
+      "Sg": "e",
+      "Y": "e"
+     },
+     "internal": [
+      "D"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "I",
+      "R"
+     ],
+     "external": [
+      "Sg",
+      "Y"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "I",
+      "R"
+     ],
+     "cmi": 0.0019487035133778363,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "a",
+      "C": "a",
+      "D": "m",
+      "I": "a",
+      "R": "s",
+      "Sg": "e",
+      "Y": "s"
+     },
+     "internal": [
+      "D"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "I",
+      "R",
+      "Y"
+     ],
+     "external": [
+      "Sg"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "I",
+      "R",
+      "Y"
+     ],
+     "cmi": 0.0016376796761177204,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "a",
+      "C": "a",
+      "D": "m",
+      "I": "a",
+      "R": "s",
+      "Sg": "e",
+      "Y": "a"
+     },
+     "internal": [
+      "D"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "I",
+      "R",
+      "Y"
+     ],
+     "external": [
+      "Sg"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "I",
+      "R",
+      "Y"
+     ],
+     "cmi": 0.0016376796761177204,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "a",
+      "C": "a",
+      "D": "m",
+      "I": "a",
+      "R": "s",
+      "Sg": "s",
+      "Y": "e"
+     },
+     "internal": [
+      "D"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "I",
+      "R",
+      "Sg"
+     ],
+     "external": [
+      "Y"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "I",
+      "R",
+      "Sg"
+     ],
+     "cmi": 0.00033422452207165776,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "a",
+      "C": "a",
+      "D": "m",
+      "I": "a",
+      "R": "s",
+      "Sg": "a",
+      "Y": "e"
+     },
+     "internal": [
+      "D"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "I",
+      "R",
+      "Sg"
+     ],
+     "external": [
+      "Y"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "I",
+      "R",
+      "Sg"
+     ],
+     "cmi": 0.00033422452207165776,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "a",
+      "C": "a",
+      "D": "m",
+      "I": "m",
+      "R": "s",
+      "Sg": "a",
+      "Y": "e"
+     },
+     "internal": [
+      "D",
+      "I"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "R",
+      "Sg"
+     ],
+     "external": [
+      "Y"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "I",
+      "R",
+      "Sg"
+     ],
+     "cmi": 0.006153845972410643,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    }
+   ],
+   "B_roles": [
+    "a",
+    "s"
+   ],
+   "any_internal_is_selected": false,
+   "any_particle_is_selected": false,
+   "n_ci": {
+    "0.01": 138,
+    "0.05": 138,
+    "0.1": 138
+   },
+   "min_cmi": 0.00033422452207165776
+  },
+  "T2": {
+   "n": 82,
+   "selected": [
+    "B",
+    "R",
+    "Y"
+   ],
+   "partitions": [
+    {
+     "roles": {
+      "B": "s",
+      "C": "s",
+      "D": "e",
+      "I": "s",
+      "R": "a",
+      "Sg": "a",
+      "Y": "m"
+     },
+     "internal": [
+      "Y"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "I",
+      "R",
+      "Sg"
+     ],
+     "external": [
+      "D"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "I",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.00033422452207165776,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "s",
+      "C": "s",
+      "D": "e",
+      "I": "s",
+      "R": "a",
+      "Sg": "m",
+      "Y": "a"
+     },
+     "internal": [
+      "Sg"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "I",
+      "R",
+      "Y"
+     ],
+     "external": [
+      "D"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "I",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.0016376796761177204,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "s",
+      "C": "s",
+      "D": "e",
+      "I": "s",
+      "R": "a",
+      "Sg": "m",
+      "Y": "m"
+     },
+     "internal": [
+      "Sg",
+      "Y"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "I",
+      "R"
+     ],
+     "external": [
+      "D"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "I",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.0019487035133778363,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "s",
+      "C": "s",
+      "D": "e",
+      "I": "a",
+      "R": "a",
+      "Sg": "a",
+      "Y": "m"
+     },
+     "internal": [
+      "Y"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "I",
+      "R",
+      "Sg"
+     ],
+     "external": [
+      "D"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "I",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.00033422452207165776,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "s",
+      "C": "s",
+      "D": "e",
+      "I": "a",
+      "R": "a",
+      "Sg": "m",
+      "Y": "a"
+     },
+     "internal": [
+      "Sg"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "I",
+      "R",
+      "Y"
+     ],
+     "external": [
+      "D"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "I",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.0016376796761177204,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "s",
+      "C": "s",
+      "D": "e",
+      "I": "a",
+      "R": "a",
+      "Sg": "m",
+      "Y": "m"
+     },
+     "internal": [
+      "Sg",
+      "Y"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "I",
+      "R"
+     ],
+     "external": [
+      "D"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "I",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.0019487035133778363,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "s",
+      "C": "s",
+      "D": "e",
+      "I": "m",
+      "R": "e",
+      "Sg": "a",
+      "Y": "s"
+     },
+     "internal": [
+      "I"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "Sg",
+      "Y"
+     ],
+     "external": [
+      "D",
+      "R"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "I",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.0032589428325531244,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "s",
+      "C": "s",
+      "D": "e",
+      "I": "m",
+      "R": "e",
+      "Sg": "a",
+      "Y": "a"
+     },
+     "internal": [
+      "I"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "Sg",
+      "Y"
+     ],
+     "external": [
+      "D",
+      "R"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "I",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.0032589428325531244,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "s",
+      "C": "s",
+      "D": "e",
+      "I": "m",
+      "R": "s",
+      "Sg": "a",
+      "Y": "s"
+     },
+     "internal": [
+      "I"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "external": [
+      "D"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "I",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.00043549912716578376,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "s",
+      "C": "s",
+      "D": "e",
+      "I": "m",
+      "R": "s",
+      "Sg": "a",
+      "Y": "a"
+     },
+     "internal": [
+      "I"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "external": [
+      "D"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "I",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.00043549912716578376,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "s",
+      "C": "s",
+      "D": "e",
+      "I": "m",
+      "R": "a",
+      "Sg": "a",
+      "Y": "s"
+     },
+     "internal": [
+      "I"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "external": [
+      "D"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "I",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.00043549912716578376,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "s",
+      "C": "s",
+      "D": "e",
+      "I": "m",
+      "R": "a",
+      "Sg": "a",
+      "Y": "a"
+     },
+     "internal": [
+      "I"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "external": [
+      "D"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "I",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.00043549912716578376,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "s",
+      "C": "s",
+      "D": "e",
+      "I": "m",
+      "R": "a",
+      "Sg": "a",
+      "Y": "m"
+     },
+     "internal": [
+      "I",
+      "Y"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "R",
+      "Sg"
+     ],
+     "external": [
+      "D"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "I",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.0008129978424458173,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "s",
+      "C": "s",
+      "D": "e",
+      "I": "m",
+      "R": "a",
+      "Sg": "m",
+      "Y": "a"
+     },
+     "internal": [
+      "I",
+      "Sg"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "R",
+      "Y"
+     ],
+     "external": [
+      "D"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "I",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.0023731590823405924,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "s",
+      "C": "s",
+      "D": "e",
+      "I": "m",
+      "R": "a",
+      "Sg": "m",
+      "Y": "m"
+     },
+     "internal": [
+      "I",
+      "Sg",
+      "Y"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "R"
+     ],
+     "external": [
+      "D"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "I",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.0026765861770332577,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "s",
+      "C": "s",
+      "D": "s",
+      "I": "m",
+      "R": "e",
+      "Sg": "a",
+      "Y": "s"
+     },
+     "internal": [
+      "I"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "D",
+      "Sg",
+      "Y"
+     ],
+     "external": [
+      "R"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "I",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.0010048139416092283,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "s",
+      "C": "s",
+      "D": "s",
+      "I": "m",
+      "R": "e",
+      "Sg": "a",
+      "Y": "a"
+     },
+     "internal": [
+      "I"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "D",
+      "Sg",
+      "Y"
+     ],
+     "external": [
+      "R"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "I",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.0010048139416092283,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "s",
+      "C": "s",
+      "D": "a",
+      "I": "m",
+      "R": "e",
+      "Sg": "a",
+      "Y": "s"
+     },
+     "internal": [
+      "I"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "D",
+      "Sg",
+      "Y"
+     ],
+     "external": [
+      "R"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "I",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.0010048139416092283,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "s",
+      "C": "s",
+      "D": "a",
+      "I": "m",
+      "R": "e",
+      "Sg": "a",
+      "Y": "a"
+     },
+     "internal": [
+      "I"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "D",
+      "Sg",
+      "Y"
+     ],
+     "external": [
+      "R"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "I",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.0010048139416092283,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "s",
+      "C": "a",
+      "D": "e",
+      "I": "s",
+      "R": "a",
+      "Sg": "a",
+      "Y": "m"
+     },
+     "internal": [
+      "Y"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "I",
+      "R",
+      "Sg"
+     ],
+     "external": [
+      "D"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "I",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.00033422452207165776,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "s",
+      "C": "a",
+      "D": "e",
+      "I": "s",
+      "R": "a",
+      "Sg": "m",
+      "Y": "a"
+     },
+     "internal": [
+      "Sg"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "I",
+      "R",
+      "Y"
+     ],
+     "external": [
+      "D"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "I",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.0016376796761177204,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "s",
+      "C": "a",
+      "D": "e",
+      "I": "s",
+      "R": "a",
+      "Sg": "m",
+      "Y": "m"
+     },
+     "internal": [
+      "Sg",
+      "Y"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "I",
+      "R"
+     ],
+     "external": [
+      "D"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "I",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.0019487035133778363,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "s",
+      "C": "a",
+      "D": "e",
+      "I": "a",
+      "R": "a",
+      "Sg": "a",
+      "Y": "m"
+     },
+     "internal": [
+      "Y"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "I",
+      "R",
+      "Sg"
+     ],
+     "external": [
+      "D"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "I",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.00033422452207165776,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "s",
+      "C": "a",
+      "D": "e",
+      "I": "a",
+      "R": "a",
+      "Sg": "m",
+      "Y": "a"
+     },
+     "internal": [
+      "Sg"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "I",
+      "R",
+      "Y"
+     ],
+     "external": [
+      "D"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "I",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.0016376796761177204,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "s",
+      "C": "a",
+      "D": "e",
+      "I": "a",
+      "R": "a",
+      "Sg": "m",
+      "Y": "m"
+     },
+     "internal": [
+      "Sg",
+      "Y"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "I",
+      "R"
+     ],
+     "external": [
+      "D"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "I",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.0019487035133778363,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "s",
+      "C": "a",
+      "D": "e",
+      "I": "m",
+      "R": "e",
+      "Sg": "a",
+      "Y": "s"
+     },
+     "internal": [
+      "I"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "Sg",
+      "Y"
+     ],
+     "external": [
+      "D",
+      "R"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "I",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.0032589428325531244,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "s",
+      "C": "a",
+      "D": "e",
+      "I": "m",
+      "R": "e",
+      "Sg": "a",
+      "Y": "a"
+     },
+     "internal": [
+      "I"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "Sg",
+      "Y"
+     ],
+     "external": [
+      "D",
+      "R"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "I",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.0032589428325531244,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "s",
+      "C": "a",
+      "D": "e",
+      "I": "m",
+      "R": "s",
+      "Sg": "a",
+      "Y": "s"
+     },
+     "internal": [
+      "I"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "external": [
+      "D"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "I",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.00043549912716578376,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "s",
+      "C": "a",
+      "D": "e",
+      "I": "m",
+      "R": "s",
+      "Sg": "a",
+      "Y": "a"
+     },
+     "internal": [
+      "I"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "external": [
+      "D"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "I",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.00043549912716578376,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "s",
+      "C": "a",
+      "D": "e",
+      "I": "m",
+      "R": "a",
+      "Sg": "a",
+      "Y": "s"
+     },
+     "internal": [
+      "I"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "external": [
+      "D"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "I",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.00043549912716578376,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "s",
+      "C": "a",
+      "D": "e",
+      "I": "m",
+      "R": "a",
+      "Sg": "a",
+      "Y": "a"
+     },
+     "internal": [
+      "I"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "external": [
+      "D"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "I",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.00043549912716578376,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "s",
+      "C": "a",
+      "D": "e",
+      "I": "m",
+      "R": "a",
+      "Sg": "a",
+      "Y": "m"
+     },
+     "internal": [
+      "I",
+      "Y"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "R",
+      "Sg"
+     ],
+     "external": [
+      "D"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "I",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.0008129978424458173,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "s",
+      "C": "a",
+      "D": "e",
+      "I": "m",
+      "R": "a",
+      "Sg": "m",
+      "Y": "a"
+     },
+     "internal": [
+      "I",
+      "Sg"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "R",
+      "Y"
+     ],
+     "external": [
+      "D"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "I",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.0023731590823405924,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "s",
+      "C": "a",
+      "D": "e",
+      "I": "m",
+      "R": "a",
+      "Sg": "m",
+      "Y": "m"
+     },
+     "internal": [
+      "I",
+      "Sg",
+      "Y"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "R"
+     ],
+     "external": [
+      "D"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "I",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.0026765861770332577,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "s",
+      "C": "a",
+      "D": "s",
+      "I": "m",
+      "R": "e",
+      "Sg": "a",
+      "Y": "s"
+     },
+     "internal": [
+      "I"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "D",
+      "Sg",
+      "Y"
+     ],
+     "external": [
+      "R"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "I",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.0010048139416092283,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "s",
+      "C": "a",
+      "D": "s",
+      "I": "m",
+      "R": "e",
+      "Sg": "a",
+      "Y": "a"
+     },
+     "internal": [
+      "I"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "D",
+      "Sg",
+      "Y"
+     ],
+     "external": [
+      "R"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "I",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.0010048139416092283,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "s",
+      "C": "a",
+      "D": "a",
+      "I": "m",
+      "R": "e",
+      "Sg": "a",
+      "Y": "s"
+     },
+     "internal": [
+      "I"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "D",
+      "Sg",
+      "Y"
+     ],
+     "external": [
+      "R"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "I",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.0010048139416092283,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "s",
+      "C": "a",
+      "D": "a",
+      "I": "m",
+      "R": "e",
+      "Sg": "a",
+      "Y": "a"
+     },
+     "internal": [
+      "I"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "D",
+      "Sg",
+      "Y"
+     ],
+     "external": [
+      "R"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "I",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.0010048139416092283,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "s",
+      "C": "m",
+      "D": "a",
+      "I": "s",
+      "R": "e",
+      "Sg": "a",
+      "Y": "a"
+     },
+     "internal": [
+      "C"
+     ],
+     "blanket": [
+      "B",
+      "D",
+      "I",
+      "Sg",
+      "Y"
+     ],
+     "external": [
+      "R"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "I",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.0007752809603545074,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "s",
+      "C": "m",
+      "D": "a",
+      "I": "a",
+      "R": "e",
+      "Sg": "a",
+      "Y": "a"
+     },
+     "internal": [
+      "C"
+     ],
+     "blanket": [
+      "B",
+      "D",
+      "I",
+      "Sg",
+      "Y"
+     ],
+     "external": [
+      "R"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "I",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.0007752809603545074,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "s",
+      "C": "m",
+      "D": "a",
+      "I": "m",
+      "R": "e",
+      "Sg": "a",
+      "Y": "a"
+     },
+     "internal": [
+      "C",
+      "I"
+     ],
+     "blanket": [
+      "B",
+      "D",
+      "Sg",
+      "Y"
+     ],
+     "external": [
+      "R"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "I",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.0014986142056319096,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "a",
+      "C": "e",
+      "D": "s",
+      "I": "e",
+      "R": "m",
+      "Sg": "s",
+      "Y": "s"
+     },
+     "internal": [
+      "R"
+     ],
+     "blanket": [
+      "B",
+      "D",
+      "Sg",
+      "Y"
+     ],
+     "external": [
+      "C",
+      "I"
+     ],
+     "particle": [
+      "B",
+      "D",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.0014986142056319096,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "a",
+      "C": "e",
+      "D": "s",
+      "I": "s",
+      "R": "m",
+      "Sg": "s",
+      "Y": "s"
+     },
+     "internal": [
+      "R"
+     ],
+     "blanket": [
+      "B",
+      "D",
+      "I",
+      "Sg",
+      "Y"
+     ],
+     "external": [
+      "C"
+     ],
+     "particle": [
+      "B",
+      "D",
+      "I",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.0007752809603553956,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "a",
+      "C": "e",
+      "D": "s",
+      "I": "a",
+      "R": "m",
+      "Sg": "s",
+      "Y": "s"
+     },
+     "internal": [
+      "R"
+     ],
+     "blanket": [
+      "B",
+      "D",
+      "I",
+      "Sg",
+      "Y"
+     ],
+     "external": [
+      "C"
+     ],
+     "particle": [
+      "B",
+      "D",
+      "I",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.0007752809603553956,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "a",
+      "C": "s",
+      "D": "s",
+      "I": "e",
+      "R": "m",
+      "Sg": "s",
+      "Y": "s"
+     },
+     "internal": [
+      "R"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "D",
+      "Sg",
+      "Y"
+     ],
+     "external": [
+      "I"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.0010048139416092283,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "a",
+      "C": "s",
+      "D": "s",
+      "I": "e",
+      "R": "m",
+      "Sg": "s",
+      "Y": "a"
+     },
+     "internal": [
+      "R"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "D",
+      "Sg",
+      "Y"
+     ],
+     "external": [
+      "I"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.0010048139416092283,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "a",
+      "C": "s",
+      "D": "a",
+      "I": "e",
+      "R": "m",
+      "Sg": "s",
+      "Y": "s"
+     },
+     "internal": [
+      "R"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "D",
+      "Sg",
+      "Y"
+     ],
+     "external": [
+      "I"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.0010048139416092283,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "a",
+      "C": "s",
+      "D": "a",
+      "I": "e",
+      "R": "m",
+      "Sg": "s",
+      "Y": "a"
+     },
+     "internal": [
+      "R"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "D",
+      "Sg",
+      "Y"
+     ],
+     "external": [
+      "I"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.0010048139416092283,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "a",
+      "C": "s",
+      "D": "m",
+      "I": "e",
+      "R": "s",
+      "Sg": "e",
+      "Y": "e"
+     },
+     "internal": [
+      "D"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "R"
+     ],
+     "external": [
+      "I",
+      "Sg",
+      "Y"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "R"
+     ],
+     "cmi": 0.002676586177034146,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "a",
+      "C": "s",
+      "D": "m",
+      "I": "e",
+      "R": "s",
+      "Sg": "e",
+      "Y": "s"
+     },
+     "internal": [
+      "D"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "R",
+      "Y"
+     ],
+     "external": [
+      "I",
+      "Sg"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "R",
+      "Y"
+     ],
+     "cmi": 0.0023731590823405924,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "a",
+      "C": "s",
+      "D": "m",
+      "I": "e",
+      "R": "s",
+      "Sg": "s",
+      "Y": "e"
+     },
+     "internal": [
+      "D"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "R",
+      "Sg"
+     ],
+     "external": [
+      "I",
+      "Y"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "R",
+      "Sg"
+     ],
+     "cmi": 0.0008129978424458173,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "a",
+      "C": "s",
+      "D": "m",
+      "I": "e",
+      "R": "s",
+      "Sg": "s",
+      "Y": "s"
+     },
+     "internal": [
+      "D"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "external": [
+      "I"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.00043549912716667194,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "a",
+      "C": "s",
+      "D": "m",
+      "I": "e",
+      "R": "s",
+      "Sg": "s",
+      "Y": "a"
+     },
+     "internal": [
+      "D"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "external": [
+      "I"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.00043549912716667194,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "a",
+      "C": "s",
+      "D": "m",
+      "I": "e",
+      "R": "a",
+      "Sg": "s",
+      "Y": "s"
+     },
+     "internal": [
+      "D"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "external": [
+      "I"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.00043549912716667194,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "a",
+      "C": "s",
+      "D": "m",
+      "I": "e",
+      "R": "a",
+      "Sg": "s",
+      "Y": "a"
+     },
+     "internal": [
+      "D"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "external": [
+      "I"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.00043549912716667194,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "a",
+      "C": "s",
+      "D": "m",
+      "I": "e",
+      "R": "m",
+      "Sg": "s",
+      "Y": "s"
+     },
+     "internal": [
+      "D",
+      "R"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "Sg",
+      "Y"
+     ],
+     "external": [
+      "I"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.0032589428325522363,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "a",
+      "C": "s",
+      "D": "m",
+      "I": "e",
+      "R": "m",
+      "Sg": "s",
+      "Y": "a"
+     },
+     "internal": [
+      "D",
+      "R"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "Sg",
+      "Y"
+     ],
+     "external": [
+      "I"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.0032589428325522363,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "a",
+      "C": "s",
+      "D": "m",
+      "I": "s",
+      "R": "s",
+      "Sg": "e",
+      "Y": "e"
+     },
+     "internal": [
+      "D"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "I",
+      "R"
+     ],
+     "external": [
+      "Sg",
+      "Y"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "I",
+      "R"
+     ],
+     "cmi": 0.0019487035133778363,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "a",
+      "C": "s",
+      "D": "m",
+      "I": "s",
+      "R": "s",
+      "Sg": "e",
+      "Y": "s"
+     },
+     "internal": [
+      "D"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "I",
+      "R",
+      "Y"
+     ],
+     "external": [
+      "Sg"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "I",
+      "R",
+      "Y"
+     ],
+     "cmi": 0.0016376796761177204,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "a",
+      "C": "s",
+      "D": "m",
+      "I": "s",
+      "R": "s",
+      "Sg": "s",
+      "Y": "e"
+     },
+     "internal": [
+      "D"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "I",
+      "R",
+      "Sg"
+     ],
+     "external": [
+      "Y"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "I",
+      "R",
+      "Sg"
+     ],
+     "cmi": 0.00033422452207165776,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "a",
+      "C": "s",
+      "D": "m",
+      "I": "a",
+      "R": "s",
+      "Sg": "e",
+      "Y": "e"
+     },
+     "internal": [
+      "D"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "I",
+      "R"
+     ],
+     "external": [
+      "Sg",
+      "Y"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "I",
+      "R"
+     ],
+     "cmi": 0.0019487035133778363,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "a",
+      "C": "s",
+      "D": "m",
+      "I": "a",
+      "R": "s",
+      "Sg": "e",
+      "Y": "s"
+     },
+     "internal": [
+      "D"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "I",
+      "R",
+      "Y"
+     ],
+     "external": [
+      "Sg"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "I",
+      "R",
+      "Y"
+     ],
+     "cmi": 0.0016376796761177204,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "a",
+      "C": "s",
+      "D": "m",
+      "I": "a",
+      "R": "s",
+      "Sg": "s",
+      "Y": "e"
+     },
+     "internal": [
+      "D"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "I",
+      "R",
+      "Sg"
+     ],
+     "external": [
+      "Y"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "I",
+      "R",
+      "Sg"
+     ],
+     "cmi": 0.00033422452207165776,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "a",
+      "C": "a",
+      "D": "s",
+      "I": "e",
+      "R": "m",
+      "Sg": "s",
+      "Y": "s"
+     },
+     "internal": [
+      "R"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "D",
+      "Sg",
+      "Y"
+     ],
+     "external": [
+      "I"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.0010048139416092283,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "a",
+      "C": "a",
+      "D": "s",
+      "I": "e",
+      "R": "m",
+      "Sg": "s",
+      "Y": "a"
+     },
+     "internal": [
+      "R"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "D",
+      "Sg",
+      "Y"
+     ],
+     "external": [
+      "I"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.0010048139416092283,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "a",
+      "C": "a",
+      "D": "a",
+      "I": "e",
+      "R": "m",
+      "Sg": "s",
+      "Y": "s"
+     },
+     "internal": [
+      "R"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "D",
+      "Sg",
+      "Y"
+     ],
+     "external": [
+      "I"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.0010048139416092283,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "a",
+      "C": "a",
+      "D": "a",
+      "I": "e",
+      "R": "m",
+      "Sg": "s",
+      "Y": "a"
+     },
+     "internal": [
+      "R"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "D",
+      "Sg",
+      "Y"
+     ],
+     "external": [
+      "I"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.0010048139416092283,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "a",
+      "C": "a",
+      "D": "m",
+      "I": "e",
+      "R": "s",
+      "Sg": "e",
+      "Y": "e"
+     },
+     "internal": [
+      "D"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "R"
+     ],
+     "external": [
+      "I",
+      "Sg",
+      "Y"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "R"
+     ],
+     "cmi": 0.002676586177034146,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "a",
+      "C": "a",
+      "D": "m",
+      "I": "e",
+      "R": "s",
+      "Sg": "e",
+      "Y": "s"
+     },
+     "internal": [
+      "D"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "R",
+      "Y"
+     ],
+     "external": [
+      "I",
+      "Sg"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "R",
+      "Y"
+     ],
+     "cmi": 0.0023731590823405924,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "a",
+      "C": "a",
+      "D": "m",
+      "I": "e",
+      "R": "s",
+      "Sg": "s",
+      "Y": "e"
+     },
+     "internal": [
+      "D"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "R",
+      "Sg"
+     ],
+     "external": [
+      "I",
+      "Y"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "R",
+      "Sg"
+     ],
+     "cmi": 0.0008129978424458173,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "a",
+      "C": "a",
+      "D": "m",
+      "I": "e",
+      "R": "s",
+      "Sg": "s",
+      "Y": "s"
+     },
+     "internal": [
+      "D"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "external": [
+      "I"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.00043549912716667194,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "a",
+      "C": "a",
+      "D": "m",
+      "I": "e",
+      "R": "s",
+      "Sg": "s",
+      "Y": "a"
+     },
+     "internal": [
+      "D"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "external": [
+      "I"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.00043549912716667194,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "a",
+      "C": "a",
+      "D": "m",
+      "I": "e",
+      "R": "a",
+      "Sg": "s",
+      "Y": "s"
+     },
+     "internal": [
+      "D"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "external": [
+      "I"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.00043549912716667194,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "a",
+      "C": "a",
+      "D": "m",
+      "I": "e",
+      "R": "a",
+      "Sg": "s",
+      "Y": "a"
+     },
+     "internal": [
+      "D"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "external": [
+      "I"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.00043549912716667194,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "a",
+      "C": "a",
+      "D": "m",
+      "I": "e",
+      "R": "m",
+      "Sg": "s",
+      "Y": "s"
+     },
+     "internal": [
+      "D",
+      "R"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "Sg",
+      "Y"
+     ],
+     "external": [
+      "I"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.0032589428325522363,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "a",
+      "C": "a",
+      "D": "m",
+      "I": "e",
+      "R": "m",
+      "Sg": "s",
+      "Y": "a"
+     },
+     "internal": [
+      "D",
+      "R"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "Sg",
+      "Y"
+     ],
+     "external": [
+      "I"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "R",
+      "Sg",
+      "Y"
+     ],
+     "cmi": 0.0032589428325522363,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "a",
+      "C": "a",
+      "D": "m",
+      "I": "s",
+      "R": "s",
+      "Sg": "e",
+      "Y": "e"
+     },
+     "internal": [
+      "D"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "I",
+      "R"
+     ],
+     "external": [
+      "Sg",
+      "Y"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "I",
+      "R"
+     ],
+     "cmi": 0.0019487035133778363,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "a",
+      "C": "a",
+      "D": "m",
+      "I": "s",
+      "R": "s",
+      "Sg": "e",
+      "Y": "s"
+     },
+     "internal": [
+      "D"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "I",
+      "R",
+      "Y"
+     ],
+     "external": [
+      "Sg"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "I",
+      "R",
+      "Y"
+     ],
+     "cmi": 0.0016376796761177204,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "a",
+      "C": "a",
+      "D": "m",
+      "I": "s",
+      "R": "s",
+      "Sg": "s",
+      "Y": "e"
+     },
+     "internal": [
+      "D"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "I",
+      "R",
+      "Sg"
+     ],
+     "external": [
+      "Y"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "I",
+      "R",
+      "Sg"
+     ],
+     "cmi": 0.00033422452207165776,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "a",
+      "C": "a",
+      "D": "m",
+      "I": "a",
+      "R": "s",
+      "Sg": "e",
+      "Y": "e"
+     },
+     "internal": [
+      "D"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "I",
+      "R"
+     ],
+     "external": [
+      "Sg",
+      "Y"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "I",
+      "R"
+     ],
+     "cmi": 0.0019487035133778363,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "a",
+      "C": "a",
+      "D": "m",
+      "I": "a",
+      "R": "s",
+      "Sg": "e",
+      "Y": "s"
+     },
+     "internal": [
+      "D"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "I",
+      "R",
+      "Y"
+     ],
+     "external": [
+      "Sg"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "I",
+      "R",
+      "Y"
+     ],
+     "cmi": 0.0016376796761177204,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "a",
+      "C": "a",
+      "D": "m",
+      "I": "a",
+      "R": "s",
+      "Sg": "s",
+      "Y": "e"
+     },
+     "internal": [
+      "D"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "I",
+      "R",
+      "Sg"
+     ],
+     "external": [
+      "Y"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "I",
+      "R",
+      "Sg"
+     ],
+     "cmi": 0.00033422452207165776,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    }
+   ],
+   "B_roles": [
+    "a",
+    "s"
+   ],
+   "any_internal_is_selected": false,
+   "any_particle_is_selected": false,
+   "n_ci": {
+    "0.01": 82,
+    "0.05": 82,
+    "0.1": 82
+   },
+   "min_cmi": 0.00033422452207165776
+  },
+  "T3": {
+   "n": 38,
+   "selected": [
+    "B",
+    "R",
+    "YSg"
+   ],
+   "partitions": [
+    {
+     "roles": {
+      "B": "s",
+      "C": "s",
+      "D": "e",
+      "I": "s",
+      "R": "a",
+      "YSg": "m"
+     },
+     "internal": [
+      "YSg"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "I",
+      "R"
+     ],
+     "external": [
+      "D"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "I",
+      "R",
+      "YSg"
+     ],
+     "cmi": 0.0019487035133778363,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "s",
+      "C": "s",
+      "D": "e",
+      "I": "a",
+      "R": "a",
+      "YSg": "m"
+     },
+     "internal": [
+      "YSg"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "I",
+      "R"
+     ],
+     "external": [
+      "D"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "I",
+      "R",
+      "YSg"
+     ],
+     "cmi": 0.0019487035133778363,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "s",
+      "C": "s",
+      "D": "e",
+      "I": "m",
+      "R": "e",
+      "YSg": "a"
+     },
+     "internal": [
+      "I"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "YSg"
+     ],
+     "external": [
+      "D",
+      "R"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "I",
+      "YSg"
+     ],
+     "cmi": 0.0032589428325522363,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "s",
+      "C": "s",
+      "D": "e",
+      "I": "m",
+      "R": "s",
+      "YSg": "a"
+     },
+     "internal": [
+      "I"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "R",
+      "YSg"
+     ],
+     "external": [
+      "D"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "I",
+      "R",
+      "YSg"
+     ],
+     "cmi": 0.00043549912716667194,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "s",
+      "C": "s",
+      "D": "e",
+      "I": "m",
+      "R": "a",
+      "YSg": "a"
+     },
+     "internal": [
+      "I"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "R",
+      "YSg"
+     ],
+     "external": [
+      "D"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "I",
+      "R",
+      "YSg"
+     ],
+     "cmi": 0.00043549912716667194,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "s",
+      "C": "s",
+      "D": "e",
+      "I": "m",
+      "R": "a",
+      "YSg": "m"
+     },
+     "internal": [
+      "I",
+      "YSg"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "R"
+     ],
+     "external": [
+      "D"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "I",
+      "R",
+      "YSg"
+     ],
+     "cmi": 0.0026765861770332577,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "s",
+      "C": "s",
+      "D": "s",
+      "I": "m",
+      "R": "e",
+      "YSg": "a"
+     },
+     "internal": [
+      "I"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "D",
+      "YSg"
+     ],
+     "external": [
+      "R"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "I",
+      "YSg"
+     ],
+     "cmi": 0.0010048139416110047,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "s",
+      "C": "s",
+      "D": "a",
+      "I": "m",
+      "R": "e",
+      "YSg": "a"
+     },
+     "internal": [
+      "I"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "D",
+      "YSg"
+     ],
+     "external": [
+      "R"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "I",
+      "YSg"
+     ],
+     "cmi": 0.0010048139416110047,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "s",
+      "C": "a",
+      "D": "e",
+      "I": "s",
+      "R": "a",
+      "YSg": "m"
+     },
+     "internal": [
+      "YSg"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "I",
+      "R"
+     ],
+     "external": [
+      "D"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "I",
+      "R",
+      "YSg"
+     ],
+     "cmi": 0.0019487035133778363,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "s",
+      "C": "a",
+      "D": "e",
+      "I": "a",
+      "R": "a",
+      "YSg": "m"
+     },
+     "internal": [
+      "YSg"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "I",
+      "R"
+     ],
+     "external": [
+      "D"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "I",
+      "R",
+      "YSg"
+     ],
+     "cmi": 0.0019487035133778363,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "s",
+      "C": "a",
+      "D": "e",
+      "I": "m",
+      "R": "e",
+      "YSg": "a"
+     },
+     "internal": [
+      "I"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "YSg"
+     ],
+     "external": [
+      "D",
+      "R"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "I",
+      "YSg"
+     ],
+     "cmi": 0.0032589428325522363,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "s",
+      "C": "a",
+      "D": "e",
+      "I": "m",
+      "R": "s",
+      "YSg": "a"
+     },
+     "internal": [
+      "I"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "R",
+      "YSg"
+     ],
+     "external": [
+      "D"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "I",
+      "R",
+      "YSg"
+     ],
+     "cmi": 0.00043549912716667194,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "s",
+      "C": "a",
+      "D": "e",
+      "I": "m",
+      "R": "a",
+      "YSg": "a"
+     },
+     "internal": [
+      "I"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "R",
+      "YSg"
+     ],
+     "external": [
+      "D"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "I",
+      "R",
+      "YSg"
+     ],
+     "cmi": 0.00043549912716667194,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "s",
+      "C": "a",
+      "D": "e",
+      "I": "m",
+      "R": "a",
+      "YSg": "m"
+     },
+     "internal": [
+      "I",
+      "YSg"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "R"
+     ],
+     "external": [
+      "D"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "I",
+      "R",
+      "YSg"
+     ],
+     "cmi": 0.0026765861770332577,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "s",
+      "C": "a",
+      "D": "s",
+      "I": "m",
+      "R": "e",
+      "YSg": "a"
+     },
+     "internal": [
+      "I"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "D",
+      "YSg"
+     ],
+     "external": [
+      "R"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "I",
+      "YSg"
+     ],
+     "cmi": 0.0010048139416110047,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "s",
+      "C": "a",
+      "D": "a",
+      "I": "m",
+      "R": "e",
+      "YSg": "a"
+     },
+     "internal": [
+      "I"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "D",
+      "YSg"
+     ],
+     "external": [
+      "R"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "I",
+      "YSg"
+     ],
+     "cmi": 0.0010048139416110047,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "s",
+      "C": "m",
+      "D": "a",
+      "I": "s",
+      "R": "e",
+      "YSg": "a"
+     },
+     "internal": [
+      "C"
+     ],
+     "blanket": [
+      "B",
+      "D",
+      "I",
+      "YSg"
+     ],
+     "external": [
+      "R"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "I",
+      "YSg"
+     ],
+     "cmi": 0.0007752809603553956,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "s",
+      "C": "m",
+      "D": "a",
+      "I": "a",
+      "R": "e",
+      "YSg": "a"
+     },
+     "internal": [
+      "C"
+     ],
+     "blanket": [
+      "B",
+      "D",
+      "I",
+      "YSg"
+     ],
+     "external": [
+      "R"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "I",
+      "YSg"
+     ],
+     "cmi": 0.0007752809603553956,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "s",
+      "C": "m",
+      "D": "a",
+      "I": "m",
+      "R": "e",
+      "YSg": "a"
+     },
+     "internal": [
+      "C",
+      "I"
+     ],
+     "blanket": [
+      "B",
+      "D",
+      "YSg"
+     ],
+     "external": [
+      "R"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "I",
+      "YSg"
+     ],
+     "cmi": 0.0014986142056319096,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "a",
+      "C": "e",
+      "D": "s",
+      "I": "e",
+      "R": "m",
+      "YSg": "s"
+     },
+     "internal": [
+      "R"
+     ],
+     "blanket": [
+      "B",
+      "D",
+      "YSg"
+     ],
+     "external": [
+      "C",
+      "I"
+     ],
+     "particle": [
+      "B",
+      "D",
+      "R",
+      "YSg"
+     ],
+     "cmi": 0.0014986142056319096,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "a",
+      "C": "e",
+      "D": "s",
+      "I": "s",
+      "R": "m",
+      "YSg": "s"
+     },
+     "internal": [
+      "R"
+     ],
+     "blanket": [
+      "B",
+      "D",
+      "I",
+      "YSg"
+     ],
+     "external": [
+      "C"
+     ],
+     "particle": [
+      "B",
+      "D",
+      "I",
+      "R",
+      "YSg"
+     ],
+     "cmi": 0.0007752809603562838,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "a",
+      "C": "e",
+      "D": "s",
+      "I": "a",
+      "R": "m",
+      "YSg": "s"
+     },
+     "internal": [
+      "R"
+     ],
+     "blanket": [
+      "B",
+      "D",
+      "I",
+      "YSg"
+     ],
+     "external": [
+      "C"
+     ],
+     "particle": [
+      "B",
+      "D",
+      "I",
+      "R",
+      "YSg"
+     ],
+     "cmi": 0.0007752809603562838,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "a",
+      "C": "s",
+      "D": "s",
+      "I": "e",
+      "R": "m",
+      "YSg": "s"
+     },
+     "internal": [
+      "R"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "D",
+      "YSg"
+     ],
+     "external": [
+      "I"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "R",
+      "YSg"
+     ],
+     "cmi": 0.0010048139416110047,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "a",
+      "C": "s",
+      "D": "a",
+      "I": "e",
+      "R": "m",
+      "YSg": "s"
+     },
+     "internal": [
+      "R"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "D",
+      "YSg"
+     ],
+     "external": [
+      "I"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "R",
+      "YSg"
+     ],
+     "cmi": 0.0010048139416110047,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "a",
+      "C": "s",
+      "D": "m",
+      "I": "e",
+      "R": "s",
+      "YSg": "e"
+     },
+     "internal": [
+      "D"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "R"
+     ],
+     "external": [
+      "I",
+      "YSg"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "R"
+     ],
+     "cmi": 0.002676586177034146,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "a",
+      "C": "s",
+      "D": "m",
+      "I": "e",
+      "R": "s",
+      "YSg": "s"
+     },
+     "internal": [
+      "D"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "R",
+      "YSg"
+     ],
+     "external": [
+      "I"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "R",
+      "YSg"
+     ],
+     "cmi": 0.00043549912716578376,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "a",
+      "C": "s",
+      "D": "m",
+      "I": "e",
+      "R": "a",
+      "YSg": "s"
+     },
+     "internal": [
+      "D"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "R",
+      "YSg"
+     ],
+     "external": [
+      "I"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "R",
+      "YSg"
+     ],
+     "cmi": 0.00043549912716578376,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "a",
+      "C": "s",
+      "D": "m",
+      "I": "e",
+      "R": "m",
+      "YSg": "s"
+     },
+     "internal": [
+      "D",
+      "R"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "YSg"
+     ],
+     "external": [
+      "I"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "R",
+      "YSg"
+     ],
+     "cmi": 0.0032589428325522363,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "a",
+      "C": "s",
+      "D": "m",
+      "I": "s",
+      "R": "s",
+      "YSg": "e"
+     },
+     "internal": [
+      "D"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "I",
+      "R"
+     ],
+     "external": [
+      "YSg"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "I",
+      "R"
+     ],
+     "cmi": 0.0019487035133778363,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "a",
+      "C": "s",
+      "D": "m",
+      "I": "a",
+      "R": "s",
+      "YSg": "e"
+     },
+     "internal": [
+      "D"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "I",
+      "R"
+     ],
+     "external": [
+      "YSg"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "I",
+      "R"
+     ],
+     "cmi": 0.0019487035133778363,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "a",
+      "C": "a",
+      "D": "s",
+      "I": "e",
+      "R": "m",
+      "YSg": "s"
+     },
+     "internal": [
+      "R"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "D",
+      "YSg"
+     ],
+     "external": [
+      "I"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "R",
+      "YSg"
+     ],
+     "cmi": 0.0010048139416110047,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "a",
+      "C": "a",
+      "D": "a",
+      "I": "e",
+      "R": "m",
+      "YSg": "s"
+     },
+     "internal": [
+      "R"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "D",
+      "YSg"
+     ],
+     "external": [
+      "I"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "R",
+      "YSg"
+     ],
+     "cmi": 0.0010048139416110047,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "a",
+      "C": "a",
+      "D": "m",
+      "I": "e",
+      "R": "s",
+      "YSg": "e"
+     },
+     "internal": [
+      "D"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "R"
+     ],
+     "external": [
+      "I",
+      "YSg"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "R"
+     ],
+     "cmi": 0.002676586177034146,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "a",
+      "C": "a",
+      "D": "m",
+      "I": "e",
+      "R": "s",
+      "YSg": "s"
+     },
+     "internal": [
+      "D"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "R",
+      "YSg"
+     ],
+     "external": [
+      "I"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "R",
+      "YSg"
+     ],
+     "cmi": 0.00043549912716578376,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "a",
+      "C": "a",
+      "D": "m",
+      "I": "e",
+      "R": "a",
+      "YSg": "s"
+     },
+     "internal": [
+      "D"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "R",
+      "YSg"
+     ],
+     "external": [
+      "I"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "R",
+      "YSg"
+     ],
+     "cmi": 0.00043549912716578376,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "a",
+      "C": "a",
+      "D": "m",
+      "I": "e",
+      "R": "m",
+      "YSg": "s"
+     },
+     "internal": [
+      "D",
+      "R"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "YSg"
+     ],
+     "external": [
+      "I"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "R",
+      "YSg"
+     ],
+     "cmi": 0.0032589428325522363,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "a",
+      "C": "a",
+      "D": "m",
+      "I": "s",
+      "R": "s",
+      "YSg": "e"
+     },
+     "internal": [
+      "D"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "I",
+      "R"
+     ],
+     "external": [
+      "YSg"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "I",
+      "R"
+     ],
+     "cmi": 0.0019487035133778363,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    },
+    {
+     "roles": {
+      "B": "a",
+      "C": "a",
+      "D": "m",
+      "I": "a",
+      "R": "s",
+      "YSg": "e"
+     },
+     "internal": [
+      "D"
+     ],
+     "blanket": [
+      "B",
+      "C",
+      "I",
+      "R"
+     ],
+     "external": [
+      "YSg"
+     ],
+     "particle": [
+      "B",
+      "C",
+      "D",
+      "I",
+      "R"
+     ],
+     "cmi": 0.0019487035133778363,
+     "ci": {
+      "0.01": true,
+      "0.05": true,
+      "0.1": true
+     },
+     "internal_is_selected": false,
+     "particle_is_selected": false
+    }
+   ],
+   "B_roles": [
+    "a",
+    "s"
+   ],
+   "any_internal_is_selected": false,
+   "any_particle_is_selected": false,
+   "n_ci": {
+    "0.01": 38,
+    "0.05": 38,
+    "0.1": 38
+   },
+   "min_cmi": 0.00043549912716578376
+  }
+ },
+ "sec": 28.3,
+ "peak_rss_mb": 181.0
+}

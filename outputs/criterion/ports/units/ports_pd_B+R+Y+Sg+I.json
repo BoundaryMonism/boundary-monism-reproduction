@@ -1,0 +1,138 @@
+{
+ "rows": {
+  "CR": [
+   {
+    "eps": 0.01,
+    "admitted": false,
+    "why": "tau_hi < t0",
+    "tau_hi": 4.3769611688288235,
+    "t0": 45922150267141.2
+   },
+   {
+    "eps": 0.05,
+    "admitted": false,
+    "why": "tau_hi < t0",
+    "tau_hi": 39.90702501821919,
+    "t0": 45922150267141.2
+   },
+   {
+    "eps": 0.1,
+    "admitted": false,
+    "why": "tau_hi < t0",
+    "tau_hi": 120.45315094364345,
+    "t0": 45922150267141.2
+   }
+  ],
+  "CR2": [
+   {
+    "eps": 0.01,
+    "admitted": false,
+    "why": "tau_hi < t0",
+    "tau_hi": 4.3769611688288235,
+    "t0": 45922150267141.2
+   },
+   {
+    "eps": 0.05,
+    "admitted": false,
+    "why": "tau_hi < t0",
+    "tau_hi": 39.90702501821919,
+    "t0": 45922150267141.2
+   },
+   {
+    "eps": 0.1,
+    "admitted": false,
+    "why": "tau_hi < t0",
+    "tau_hi": 120.45315094364345,
+    "t0": 45922150267141.2
+   }
+  ]
+ },
+ "info": {
+  "region": [
+   "B",
+   "R",
+   "Y",
+   "Sg",
+   "I"
+  ],
+  "edge": {
+   "t_mix": 45922150267141.2,
+   "eps_star": 541.2673873128454,
+   "per_value": [
+    {
+     "a": 0,
+     "n": 5670,
+     "l1": 0.002043029100336423,
+     "l2": 0.0022669166259151087,
+     "t_mix": 4466.528438399071,
+     "eps_star": 541.2673873128454
+    },
+    {
+     "a": 1,
+     "n": 630,
+     "l1": 0.0019999999999417203,
+     "l2": 0.0019999999999634963,
+     "t_mix": 45922150267141.2,
+     "eps_star": -54751453696.2744
+    }
+   ],
+   "D_k": 0.10041050655678192,
+   "t_L": 233.8973947541379,
+   "t_f": 211.5522533402033,
+   "mass_pi_min": 0.42525227490804673
+  }
+ },
+ "pv": {},
+ "regression_CR_vs_stored": {
+  "verdicts_equal": true,
+  "max_rel_diff": 1.9037082769059188,
+  "mismatches": [],
+  "pass_": false
+ },
+ "stored_rows": [
+  {
+   "eps": 0.01,
+   "admitted": false,
+   "why": "tau_hi < t0",
+   "tau_hi": 4.3769611688288235,
+   "t0": 15815001332046.379
+  },
+  {
+   "eps": 0.05,
+   "admitted": false,
+   "why": "tau_hi < t0",
+   "tau_hi": 39.90702501821919,
+   "t0": 15815001332046.379
+  },
+  {
+   "eps": 0.1,
+   "admitted": false,
+   "why": "tau_hi < t0",
+   "tau_hi": 120.45315094364345,
+   "t0": 15815001332046.379
+  }
+ ],
+ "unit": "ports_pd_B+R+Y+Sg+I",
+ "P_broken": 0.574747725091953,
+ "N": 113400,
+ "provenance": {
+  "code": {
+   "crit.py": "9bd2a2ee495279ac5f3f0c7fd6cb62123a13484f250ff8109f4d16a381a14636",
+   "linalg.py": "196afff5b545b216862e19408bb3d7ad720f6457816ff693853843b323704588",
+   "kry.py": "4beccc49036c5cc0e304538a21f02ab3cd58ff7db0cfb6803b21344776741844",
+   "loop.py": "ee3ec8031463031e48baf54dc0bfbb7932556489d83a35be003dfa950b3acd9b",
+   "model.py": "56b3760d1739bbc995046c68daf9494a83982734f5ac67193bf86b4aa649d043",
+   "design.json": "f520732cc4b9151a2cb8516bab51f3b633654ce5475047430d771443a79cc705",
+   "rloop.py": "6960c140213392107386a391d9120aa1ba4e15d866e9d096f074630e3f96cc96",
+   "rmodel.py": "54b8eb48c738674586c6bd07388aacd8bda9fa90652ad8ab4b691b4493af5ddd",
+   "rules.py": "1cd3707ab6f176c6837ca0b2c6ce633e5c34d77dbd22917bf4b8d3d7ac47e68a",
+   "pd.kernel.npy": "6e424819948fddfc23da64d7f0acf23cf501e98ee08d375055f1be3f088bf724",
+   "cr2engine.py": "20d5690fff5a9bdbc6fc8d1073d80ce269738e69ebcf0268b519527d72e1d73a",
+   "units.py": "167aa72d885e1cb9fa0091f748aafb3802840f32b506c3faa49c9b6a5a44ef43"
+  },
+  "cr2": "7a85ec349e630e529f599d2de538aac92772269cd333a0bf72af3b352bc53b34",
+  "python": "3.12.16",
+  "numpy": "2.5.3",
+  "sec": 240
+ }
+}

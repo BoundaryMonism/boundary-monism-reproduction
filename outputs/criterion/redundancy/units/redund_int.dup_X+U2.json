@@ -1,0 +1,151 @@
+{
+ "rows": {
+  "CR": [
+   {
+    "eps": 0.01,
+    "admitted": false,
+    "why": "tau_hi < t0",
+    "tau_hi": 5.05869899170004,
+    "t0": 96.79701117383804
+   },
+   {
+    "eps": 0.02,
+    "admitted": false,
+    "why": "tau_hi < t0",
+    "tau_hi": 10.181413040756532,
+    "t0": 96.79701117383804
+   },
+   {
+    "eps": 0.05,
+    "admitted": false,
+    "why": "tau_hi < t0",
+    "tau_hi": 25.950048471911035,
+    "t0": 96.79701117383804
+   },
+   {
+    "eps": 0.1,
+    "admitted": false,
+    "why": "tau_hi < t0",
+    "tau_hi": 53.711008396658336,
+    "t0": 96.79701117383804
+   }
+  ],
+  "CR2": [
+   {
+    "eps": 0.01,
+    "admitted": false,
+    "why": "tau_hi < t0",
+    "tau_hi": 5.05869899170004,
+    "t0": 96.79701117383804
+   },
+   {
+    "eps": 0.02,
+    "admitted": false,
+    "why": "tau_hi < t0",
+    "tau_hi": 10.181413040756532,
+    "t0": 96.79701117383804
+   },
+   {
+    "eps": 0.05,
+    "admitted": false,
+    "why": "tau_hi < t0",
+    "tau_hi": 25.950048471911035,
+    "t0": 96.79701117383804
+   },
+   {
+    "eps": 0.1,
+    "admitted": false,
+    "why": "tau_hi < t0",
+    "tau_hi": 53.711008396658336,
+    "t0": 96.79701117383804
+   }
+  ]
+ },
+ "info": {
+  "region": [
+   "X",
+   "U2"
+  ],
+  "edge": {
+   "t_mix": 96.79701117383804,
+   "eps_star": 0.052070831870461354,
+   "per_value": [
+    {
+     "a": 0,
+     "n": 81,
+     "l1": 0.0005389130090486111,
+     "l2": 0.010869810501369908,
+     "t_mix": 96.79701117383804,
+     "eps_star": 0.052070831870461354
+    },
+    {
+     "a": 1,
+     "n": 9,
+     "l1": 0.0020000000000000005,
+     "l2": 1.002,
+     "t_mix": 1.0,
+     "eps_star": 0.0020000000000000005
+    }
+   ],
+   "D_k": 1.4524967996666456,
+   "t_L": 393.2250640093744,
+   "t_f": 92.00890172424971,
+   "mass_pi_min": 0.21194454170130478
+  }
+ },
+ "pv": {},
+ "regression_CR_vs_stored": {
+  "verdicts_equal": true,
+  "max_rel_diff": 6.254143630323654e-13,
+  "mismatches": [],
+  "pass_": true
+ },
+ "stored_rows": [
+  {
+   "eps": 0.01,
+   "admitted": false,
+   "why": "tau_hi < t0",
+   "tau_hi": 5.05869899170004,
+   "t0": 96.79701117389858
+  },
+  {
+   "eps": 0.02,
+   "admitted": false,
+   "why": "tau_hi < t0",
+   "tau_hi": 10.181413040756532,
+   "t0": 96.79701117389858
+  },
+  {
+   "eps": 0.05,
+   "admitted": false,
+   "why": "tau_hi < t0",
+   "tau_hi": 25.950048471911035,
+   "t0": 96.79701117389858
+  },
+  {
+   "eps": 0.1,
+   "admitted": false,
+   "why": "tau_hi < t0",
+   "tau_hi": 53.711008396658336,
+   "t0": 96.79701117389858
+  }
+ ],
+ "unit": "redund_int.dup_X+U2",
+ "P_broken": 0.21194454170130478,
+ "N": 7290,
+ "provenance": {
+  "code": {
+   "crit_r.py": "d13f3363357f9a30bc5dead10a51edc25c6d48194ba014571db60fb3c4b9c700",
+   "linalg.py": "196afff5b545b216862e19408bb3d7ad720f6457816ff693853843b323704588",
+   "kry.py": "4beccc49036c5cc0e304538a21f02ab3cd58ff7db0cfb6803b21344776741844",
+   "mr.py": "cf263e5ebeeae03f0b1b55c62c1c1bc2866b13d97fa08c14bbab131729a0d62b",
+   "run2.py": "0359d0c331a021d85ecc1bd1dcffb83218e542a28335d20266919cc89404e916",
+   "cr2engine.py": "20d5690fff5a9bdbc6fc8d1073d80ce269738e69ebcf0268b519527d72e1d73a",
+   "units.py": "167aa72d885e1cb9fa0091f748aafb3802840f32b506c3faa49c9b6a5a44ef43"
+  },
+  "cr2": "7a85ec349e630e529f599d2de538aac92772269cd333a0bf72af3b352bc53b34",
+  "python": "3.12.16",
+  "numpy": "2.5.3",
+  "sec": 1
+ }
+}

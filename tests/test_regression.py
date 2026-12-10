@@ -17,6 +17,9 @@ MAX_SEC = float(os.environ.get('BMCRIT_MAX_SEC', '60'))
 FAMS = units.FAMILIES
 
 
+FILES = [f for f in FILES if os.path.basename(f).split('_')[0] in FAMS]
+
+
 def unit_of(name):
     fam = next(f for f in FAMS if name.startswith(f + '_'))
     rest = name[len(fam) + 1:]; arm, reg = rest.rsplit('_', 1)
@@ -24,7 +27,7 @@ def unit_of(name):
 
 
 def test_stored_units_present():
-    assert len(FILES) >= 90
+    assert len(FILES) >= 200
 
 
 @pytest.mark.parametrize('path', FILES, ids=[os.path.basename(f)[:-5] for f in FILES])

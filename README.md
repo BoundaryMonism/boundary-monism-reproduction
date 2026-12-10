@@ -71,8 +71,7 @@ batch/                 builds an AWS Batch bundle from one commit
 tests/                 regression tests
 ```
 
-`outputs/` holds only the stored outputs the four checks use. The full set, every unit output of the criterion's
-evaluation across all models and the small-chain checks run alongside it, is copied in at release.
+`outputs/` holds the stored outputs of every run behind the reported numbers; `outputs/README.md` describes them.
 
 ## For contributors: one source of truth
 

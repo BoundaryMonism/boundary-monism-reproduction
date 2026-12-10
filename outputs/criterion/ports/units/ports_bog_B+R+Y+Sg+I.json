@@ -1,0 +1,138 @@
+{
+ "rows": {
+  "CR": [
+   {
+    "eps": 0.01,
+    "admitted": false,
+    "why": "tau_hi < t0",
+    "tau_hi": 2.607248449376602,
+    "t0": 1245766622318.2961
+   },
+   {
+    "eps": 0.05,
+    "admitted": false,
+    "why": "tau_hi < t0",
+    "tau_hi": 13.917490228875904,
+    "t0": 1245766622318.2961
+   },
+   {
+    "eps": 0.1,
+    "admitted": false,
+    "why": "tau_hi < t0",
+    "tau_hi": 29.84733232363316,
+    "t0": 1245766622318.2961
+   }
+  ],
+  "CR2": [
+   {
+    "eps": 0.01,
+    "admitted": false,
+    "why": "tau_hi < t0",
+    "tau_hi": 2.607248449376602,
+    "t0": 1245766622318.2961
+   },
+   {
+    "eps": 0.05,
+    "admitted": false,
+    "why": "tau_hi < t0",
+    "tau_hi": 13.917490228875904,
+    "t0": 1245766622318.2961
+   },
+   {
+    "eps": 0.1,
+    "admitted": false,
+    "why": "tau_hi < t0",
+    "tau_hi": 29.84733232363316,
+    "t0": 1245766622318.2961
+   }
+  ]
+ },
+ "info": {
+  "region": [
+   "B",
+   "R",
+   "Y",
+   "Sg",
+   "I"
+  ],
+  "edge": {
+   "t_mix": 1245766622318.2961,
+   "eps_star": 0.6337973564787761,
+   "per_value": [
+    {
+     "a": 0,
+     "n": 7290,
+     "l1": 0.003645481789646264,
+     "l2": 0.00895417891456147,
+     "t_mix": 188.37013611244072,
+     "eps_star": 0.6337973564787761
+    },
+    {
+     "a": 1,
+     "n": 810,
+     "l1": 0.0019999999990364344,
+     "l2": 0.001999999999839153,
+     "t_mix": 1245766622318.2961,
+     "eps_star": -13226454981.28877
+    }
+   ],
+   "D_k": 0.49525759781931766,
+   "t_L": 172.02643333053592,
+   "t_f": 104.83530022096078,
+   "mass_pi_min": 0.33769600506574804
+  }
+ },
+ "pv": {},
+ "regression_CR_vs_stored": {
+  "verdicts_equal": true,
+  "max_rel_diff": 0.9356371319916388,
+  "mismatches": [],
+  "pass_": false
+ },
+ "stored_rows": [
+  {
+   "eps": 0.01,
+   "admitted": false,
+   "why": "tau_hi < t0",
+   "tau_hi": 2.607248449376602,
+   "t0": 19355362196670.03
+  },
+  {
+   "eps": 0.05,
+   "admitted": false,
+   "why": "tau_hi < t0",
+   "tau_hi": 13.917490228875904,
+   "t0": 19355362196670.03
+  },
+  {
+   "eps": 0.1,
+   "admitted": false,
+   "why": "tau_hi < t0",
+   "tau_hi": 29.84733232363316,
+   "t0": 19355362196670.03
+  }
+ ],
+ "unit": "ports_bog_B+R+Y+Sg+I",
+ "P_broken": 0.6623039949342518,
+ "N": 145800,
+ "provenance": {
+  "code": {
+   "crit.py": "9bd2a2ee495279ac5f3f0c7fd6cb62123a13484f250ff8109f4d16a381a14636",
+   "linalg.py": "196afff5b545b216862e19408bb3d7ad720f6457816ff693853843b323704588",
+   "kry.py": "4beccc49036c5cc0e304538a21f02ab3cd58ff7db0cfb6803b21344776741844",
+   "loop.py": "ee3ec8031463031e48baf54dc0bfbb7932556489d83a35be003dfa950b3acd9b",
+   "model.py": "56b3760d1739bbc995046c68daf9494a83982734f5ac67193bf86b4aa649d043",
+   "design.json": "f520732cc4b9151a2cb8516bab51f3b633654ce5475047430d771443a79cc705",
+   "rloop.py": "6960c140213392107386a391d9120aa1ba4e15d866e9d096f074630e3f96cc96",
+   "rmodel.py": "54b8eb48c738674586c6bd07388aacd8bda9fa90652ad8ab4b691b4493af5ddd",
+   "rules.py": "1cd3707ab6f176c6837ca0b2c6ce633e5c34d77dbd22917bf4b8d3d7ac47e68a",
+   "bog.kernel.npy": "108e1570f9d84eafb179a18327c5b99a856d5a9928324b3c7104918e79ef9e18",
+   "cr2engine.py": "20d5690fff5a9bdbc6fc8d1073d80ce269738e69ebcf0268b519527d72e1d73a",
+   "units.py": "167aa72d885e1cb9fa0091f748aafb3802840f32b506c3faa49c9b6a5a44ef43"
+  },
+  "cr2": "7a85ec349e630e529f599d2de538aac92772269cd333a0bf72af3b352bc53b34",
+  "python": "3.12.16",
+  "numpy": "2.5.3",
+  "sec": 1861
+ }
+}

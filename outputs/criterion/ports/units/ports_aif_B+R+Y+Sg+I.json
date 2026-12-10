@@ -1,0 +1,138 @@
+{
+ "rows": {
+  "CR": [
+   {
+    "eps": 0.01,
+    "admitted": false,
+    "why": "tau_hi < t0",
+    "tau_hi": 1.7997301735326932,
+    "t0": 1837924079810.6267
+   },
+   {
+    "eps": 0.05,
+    "admitted": false,
+    "why": "tau_hi < t0",
+    "tau_hi": 9.540119763966263,
+    "t0": 1837924079810.6267
+   },
+   {
+    "eps": 0.1,
+    "admitted": false,
+    "why": "tau_hi < t0",
+    "tau_hi": 20.5515621433191,
+    "t0": 1837924079810.6267
+   }
+  ],
+  "CR2": [
+   {
+    "eps": 0.01,
+    "admitted": false,
+    "why": "tau_hi < t0",
+    "tau_hi": 1.7997301735326932,
+    "t0": 1837924079810.6267
+   },
+   {
+    "eps": 0.05,
+    "admitted": false,
+    "why": "tau_hi < t0",
+    "tau_hi": 9.540119763966263,
+    "t0": 1837924079810.6267
+   },
+   {
+    "eps": 0.1,
+    "admitted": false,
+    "why": "tau_hi < t0",
+    "tau_hi": 20.5515621433191,
+    "t0": 1837924079810.6267
+   }
+  ]
+ },
+ "info": {
+  "region": [
+   "B",
+   "R",
+   "Y",
+   "Sg",
+   "I"
+  ],
+  "edge": {
+   "t_mix": 1837924079810.6267,
+   "eps_star": 0.9944386033858442,
+   "per_value": [
+    {
+     "a": 0,
+     "n": 5670,
+     "l1": 0.005579282452275317,
+     "l2": 0.008961713651268105,
+     "t_mix": 295.6453335393126,
+     "eps_star": 0.9944386033858442
+    },
+    {
+     "a": 1,
+     "n": 630,
+     "l1": 0.001999999999366497,
+     "l2": 0.001999999999910589,
+     "t_mix": 1837924079810.6267,
+     "eps_star": -17342521475.685364
+    }
+   ],
+   "D_k": 0.19167494196787496,
+   "t_L": 125.76387768320564,
+   "t_f": 103.8275365500529,
+   "mass_pi_min": 0.26110215559443783
+  }
+ },
+ "pv": {},
+ "regression_CR_vs_stored": {
+  "verdicts_equal": true,
+  "max_rel_diff": 0.0,
+  "mismatches": [],
+  "pass_": true
+ },
+ "stored_rows": [
+  {
+   "eps": 0.01,
+   "admitted": false,
+   "why": "tau_hi < t0",
+   "tau_hi": 1.7997301735326932,
+   "t0": 1837924079810.6267
+  },
+  {
+   "eps": 0.05,
+   "admitted": false,
+   "why": "tau_hi < t0",
+   "tau_hi": 9.540119763966263,
+   "t0": 1837924079810.6267
+  },
+  {
+   "eps": 0.1,
+   "admitted": false,
+   "why": "tau_hi < t0",
+   "tau_hi": 20.5515621433191,
+   "t0": 1837924079810.6267
+  }
+ ],
+ "unit": "ports_aif_B+R+Y+Sg+I",
+ "P_broken": 0.7388978444055623,
+ "N": 113400,
+ "provenance": {
+  "code": {
+   "crit.py": "9bd2a2ee495279ac5f3f0c7fd6cb62123a13484f250ff8109f4d16a381a14636",
+   "linalg.py": "196afff5b545b216862e19408bb3d7ad720f6457816ff693853843b323704588",
+   "kry.py": "4beccc49036c5cc0e304538a21f02ab3cd58ff7db0cfb6803b21344776741844",
+   "loop.py": "ee3ec8031463031e48baf54dc0bfbb7932556489d83a35be003dfa950b3acd9b",
+   "model.py": "56b3760d1739bbc995046c68daf9494a83982734f5ac67193bf86b4aa649d043",
+   "design.json": "f520732cc4b9151a2cb8516bab51f3b633654ce5475047430d771443a79cc705",
+   "rloop.py": "6960c140213392107386a391d9120aa1ba4e15d866e9d096f074630e3f96cc96",
+   "rmodel.py": "54b8eb48c738674586c6bd07388aacd8bda9fa90652ad8ab4b691b4493af5ddd",
+   "rules.py": "1cd3707ab6f176c6837ca0b2c6ce633e5c34d77dbd22917bf4b8d3d7ac47e68a",
+   "aif.kernel.npy": "5e0b18a4179ddc606d6d564c8e04acd02f8750a3283d69234c5ff69f5d36deec",
+   "cr2engine.py": "20d5690fff5a9bdbc6fc8d1073d80ce269738e69ebcf0268b519527d72e1d73a",
+   "units.py": "167aa72d885e1cb9fa0091f748aafb3802840f32b506c3faa49c9b6a5a44ef43"
+  },
+  "cr2": "7a85ec349e630e529f599d2de538aac92772269cd333a0bf72af3b352bc53b34",
+  "python": "3.12.16",
+  "numpy": "2.5.3",
+  "sec": 352
+ }
+}

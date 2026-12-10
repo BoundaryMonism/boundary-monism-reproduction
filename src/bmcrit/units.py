@@ -53,17 +53,17 @@ def setup(fam, arm):
     from . import linalg as LA
     if fam == 'redund':
         from .redundancy import run2, crit_r as C
-        d = outputs('criterion', 'redundancy')
+        d = outputs('criterion', 'redundancy', 'run')
         Q, G, inf = run2.build(arm)
-        pi = np.array(json.load(open(os.path.join(d, arm + '.law.json')))['pi'])
-        thi = json.load(open(os.path.join(d, arm + '.tau_hi.json')))['tau_hi']
+        pi = np.array(json.load(open(os.path.join(d, arm + '.steps', 'law.json')))['pi'])
+        thi = json.load(open(os.path.join(d, arm + '.json')))['tau_hi']
         return C, LA, Q, G, inf['lab'], pi, thi_clean(thi), run2.EPS
     if fam == 'two':
         from .two_setters import loop2, crit2 as C
-        d = outputs('self-record', 'two-setters', arm)
+        d = outputs('self-record', 'two-setters')
         Q, G, inf = loop2.build(dict(loop2.ARMS[arm]))
-        pi = np.load(os.path.join(d, 'inforce_pi.npy'))
-        thi = json.load(open(os.path.join(d, 'tau_hi.json')))['thi']
+        pi = np.load(os.path.join(d, 'run', arm + '.steps', 'inforce_pi.npy'))
+        thi = json.load(open(os.path.join(d, 'selection', arm + '.steps', 'tau_hi.json')))['thi']
         return C, LA, Q, G, inf['lab'], pi, thi_clean(thi), [0.01, 0.05, 0.1]
     if fam in ('loopv2', 'regfull'):
         from .regulator import loop, crit as C
@@ -75,11 +75,11 @@ def setup(fam, arm):
     if fam == 'ports':
         from .regulator import loop, crit as C
         from .ports import rloop
-        d = outputs('criterion', 'ports')
+        d = outputs('criterion', 'ports', 'run')
         rloop.OUTDIR['dir'] = d
         spec = dict(rloop.ARMS[arm]); spec['name'] = arm
         Q, G, inf = rloop.rbuild(spec)
-        thi = json.load(open(os.path.join(d, arm + '.tau_hi.json')))['tau_hi']
+        thi = json.load(open(os.path.join(d, arm + '.crit.json')))['tau_hi']
         return C, LA, Q, G, inf['lab'], None, thi_clean(thi), list(loop.EPS)
     raise ValueError(fam)
 

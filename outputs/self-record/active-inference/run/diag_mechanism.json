@@ -1,0 +1,22 @@
+{
+ "0.0": {
+  "p_switch_given_focused": 0.0,
+  "p_switch_given_distracted": 0.23915399514497343,
+  "frac_obs_deviant": 0.049710833333333336
+ },
+ "0.3": {
+  "p_switch_given_focused": 0.0,
+  "p_switch_given_distracted": 0.40121486099764947,
+  "frac_obs_deviant": 0.18482416666666668
+ },
+ "0.5": {
+  "p_switch_given_focused": 0.0,
+  "p_switch_given_distracted": 0.5015251551854545,
+  "frac_obs_deviant": 0.2745883333333333
+ },
+ "0.7": {
+  "p_switch_given_focused": 0.0,
+  "p_switch_given_distracted": 0.5826956264765765,
+  "frac_obs_deviant": 0.3650145833333333
+ }
+}

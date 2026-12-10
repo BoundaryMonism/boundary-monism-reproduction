@@ -1,0 +1,30 @@
+# Stored run outputs
+
+These are the outputs of the runs behind both papers' reported numbers. They are licensed CC BY 4.0
+(`../LICENSE-data`). The checks (`python -m bmcrit.check`) and the regression tests read them; `ID_MAP.md` gives what
+the identifiers inside them mean. Run logs and standard output are not included; every result a log reported is in
+the JSON files. Host names and file paths have been removed from the provenance records.
+
+## Criterion paper
+
+| Folder | Contents |
+|---|---|
+| `criterion/textbook/` | Verdicts of every textbook case at the grid tolerances, with admission intervals (`eval_CASE.json`), and the two propagators' leak curves for every law the clauses compare (`curves_CASE.npz`). |
+| `criterion/regulator/units/` | One evaluation per region of the regulator, its error-size and oracle variants and the one-regime worlds, under both readings of the closure exponent (`rows.CR2` is the published criterion). |
+| `criterion/regulator/region_set/` | The run over all 64 regions containing B in each variant (`ARM.region.REGION.json`), the same regions with the plain stationary marginal in the replaced law (`ARM.cspi.REGION.json`), the Markov-blanket partitions (`ARM.blanket.json`), the controls that recompute stored regions (`ARM.repro.*.json`) and the summary of all three (`summary.json`). |
+| `criterion/regulator/inputs.json` | Band tops per variant and the oracle variant's rate table, as the region runs read them. |
+| `criterion/redundancy/` | The redundancy model's runs (`run/`: band tops, stationary laws and every region per arm) and the per-value evaluations of every region (`units/`). |
+| `criterion/ports/` | The published-rule ports' runs (`run/`: rule kernels, the loop conditions, the criterion's regions and the simulations behind the fallback rules; `run_pd_rerun/`: the Piray and Daw arm rerun with its empirical kernel) and the per-value evaluations (`units/`). |
+| `criterion/two-objects/units/` | The two objects in a bowl, own return and interaction re-decided per value from the stored propagations. |
+| `criterion/subject-toy/units/` | The minimal subject model and its variant, re-decided per value. |
+| `criterion/per-value-evaluation/` | The evaluation of the per-value reading across all model families (`evaluation.json`), the selections predicted for it before the runs (`predicted_selections.json`), the checks on small chains (`local.sym.json`: label symmetry of the textbook and holder chains; `local.rows.json`, `local.flame.json`: own return on the designed and asymmetric holder cases; `local.toggle.json`: interaction on the toggle switch) and the engine's structure tests (`tests.json`). |
+
+## Self-record paper
+
+| Folder | Contents |
+|---|---|
+| `self-record/regulator/run/` | The regulator's runs in every world: the loop conditions (`ARM.json`), the criterion's selection (`ARM.crit.json`, `ARM.region.*.json`) and the analytic baseline (`baselineA.json`). Arms: `design` the regulator; `err_lo`, `err_hi` the error-size variants; `oracle`; `reversed`; `nodiff`; `benign`; `worn` and its frozen levels; `design_noisy`, `design_clear` the one-regime worlds. |
+| `self-record/regulator/analysis/` | Fraction of time broken with the self-record working and at fixed gains, in the two-regime and one-regime worlds, and the summary of the loop conditions across arms. |
+| `self-record/two-setters/` | The regulator with two self-records: the loop conditions and working laws per λ (`run/`), the criterion's selection (`selection/`) and the per-value evaluations (`units/`). |
+| `self-record/active-inference/` | The deep parametric active-inference model through the loop conditions (`run/`) and reference arrays from the authors' released notebook, run here for the replication test (`reference/`). |
+| `self-record/herce/results.json` | The reanalysis of Herce Castañón et al.'s public data. The data themselves are fetched from OSF by `python -m bmcrit.herce.fetch` and checked against stored hashes. |

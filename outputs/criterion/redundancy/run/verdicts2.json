@@ -1,0 +1,179 @@
+{
+ "inputs": {
+  "out/int.single.json": "e86f5df0af7e437701d7895c9f90fbc7abda2a6214e33af8422659b33607c250",
+  "out/int.decoupled.json": "15cbda1f802dad4d4643b4be119c21737f72a98cdc381cd6e887ce2c98505a5f",
+  "out/int.dup.json": "d4dede8395fe58d7a5479a09ef8daa9fd8eaf64592e58a614f4fa5a9be819d3b",
+  "out/int.asym.json": "ece4b311754261aebb535792b79d46967fca552ee3341b760c75a81025a92b1a",
+  "out/leak.single.json": "8339fe882791fd23d6a9bdcdd2f86da33607113df7799d3334c0a39dc585ae60",
+  "out/leak.decoupled.json": "833c83c19dfd91c72ae0f4bebce85b754d6b286f69df752ebafa5b648e88c8e1",
+  "out/leak.dup.json": "bc7b6e57f43ea1d7466d3aed4df9f88741ebcf34577583252a6eeeba5089a582",
+  "out/leak.asym.json": "ee6aa9881512e9e39a046901acae1e65f6262ffd5d9f7b6ccd7c0fcf8975a54a"
+ },
+ "tests_pass": true,
+ "int": {
+  "valid_eps": [
+   "0.05",
+   "0.1"
+  ],
+  "dup": {
+   "selected": {
+    "0.01": [],
+    "0.02": [],
+    "0.05": [],
+    "0.1": []
+   },
+   "blocked": {
+    "0.01": true,
+    "0.02": true,
+    "0.05": true,
+    "0.1": true
+   },
+   "why": {
+    "X+U1": {
+     "0.01": "tau_hi < t0",
+     "0.02": "tau_hi < t0",
+     "0.05": "tau_hi < t0",
+     "0.1": "tau_hi < t0"
+    },
+    "X+U2": {
+     "0.01": "tau_hi < t0",
+     "0.02": "tau_hi < t0",
+     "0.05": "tau_hi < t0",
+     "0.1": "tau_hi < t0"
+    },
+    "X+U1+U2": {
+     "0.01": "tau_hi < t0",
+     "0.02": "tau_hi < t0",
+     "0.05": "tau_hi < t0",
+     "0.1": "tau_hi < t0"
+    }
+   }
+  },
+  "asym": {
+   "selected": {
+    "0.01": [],
+    "0.02": [],
+    "0.05": [],
+    "0.1": []
+   },
+   "blocked": {
+    "0.01": true,
+    "0.02": true,
+    "0.05": true,
+    "0.1": true
+   },
+   "why": {
+    "X+U1": {
+     "0.01": "tau_hi < t0",
+     "0.02": "tau_hi < t0",
+     "0.05": "tau_hi < t0",
+     "0.1": "tau_hi < t0"
+    },
+    "X+U2": {
+     "0.01": "tau_hi < t0",
+     "0.02": "tau_hi < t0",
+     "0.05": "tau_hi < t0",
+     "0.1": "tau_hi < t0"
+    },
+    "X+U1+U2": {
+     "0.01": "tau_hi < t0",
+     "0.02": "tau_hi < t0",
+     "0.05": "tau_hi < t0",
+     "0.1": "tau_hi < t0"
+    }
+   }
+  },
+  "C2.2_reproduces": true,
+  "C2.2_same_mechanism": false,
+  "C2.3_exact_duplication": "not the trigger",
+  "dup_selects_full_pair_every_valid": false
+ },
+ "leak": {
+  "valid_eps": [
+   "0.05",
+   "0.1"
+  ],
+  "dup": {
+   "selected": {
+    "0.01": [],
+    "0.02": [],
+    "0.05": [
+     "X+U1",
+     "X+U2"
+    ],
+    "0.1": [
+     "X+U1",
+     "X+U2"
+    ]
+   },
+   "blocked": {
+    "0.01": true,
+    "0.02": true,
+    "0.05": false,
+    "0.1": false
+   },
+   "why": {
+    "X+U1": {
+     "0.01": "tau_hi < t0",
+     "0.02": "tau_hi < t0",
+     "0.05": "admitted",
+     "0.1": "admitted"
+    },
+    "X+U2": {
+     "0.01": "tau_hi < t0",
+     "0.02": "tau_hi < t0",
+     "0.05": "admitted",
+     "0.1": "admitted"
+    },
+    "X+U1+U2": {
+     "0.01": "tau_hi < t0",
+     "0.02": "tau_hi < t0",
+     "0.05": "admitted",
+     "0.1": "admitted"
+    }
+   }
+  },
+  "asym": {
+   "selected": {
+    "0.01": [],
+    "0.02": [],
+    "0.05": [
+     "X+U1"
+    ],
+    "0.1": [
+     "X+U1"
+    ]
+   },
+   "blocked": {
+    "0.01": true,
+    "0.02": true,
+    "0.05": false,
+    "0.1": false
+   },
+   "why": {
+    "X+U1": {
+     "0.01": "tau_hi < t0",
+     "0.02": "tau_hi < t0",
+     "0.05": "admitted",
+     "0.1": "admitted"
+    },
+    "X+U2": {
+     "0.01": "no candidate range",
+     "0.02": "no candidate range",
+     "0.05": "own return",
+     "0.1": "own return"
+    },
+    "X+U1+U2": {
+     "0.01": "tau_hi < t0",
+     "0.02": "tau_hi < t0",
+     "0.05": "admitted",
+     "0.1": "admitted"
+    }
+   }
+  },
+  "C2.2_reproduces": false,
+  "C2.3_exact_duplication": "n/a (dup not blocked)",
+  "dup_selects_full_pair_every_valid": false
+ },
+ "C2.4": "mixed"
+}

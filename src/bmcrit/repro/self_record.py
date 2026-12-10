@@ -23,7 +23,7 @@ FRESH_LAWS = ('reg_rev', [1.0, 0.001])
 
 def _laws(arm):
     from ..two_setters import loop2
-    d = outputs('self-record', 'two-setters', arm, 'working_laws')
+    d = outputs('self-record', 'two-setters', 'run', arm + '.steps')
     return {lam: json.load(open(os.path.join(d, 'work_lam%g.json' % lam))) for lam in [1.0] + loop2.LAMS}
 
 
@@ -31,7 +31,7 @@ def two_setters(log=print):
     from ..two_setters import loop2
     from .. import units
     C = Claims('self-record: two self-records')
-    rng = load_json('self-record', 'two-setters', 'range_ref.json')
+    rng = load_json('self-record', 'two-setters', 'run', 'range_ref.json')
     # the working laws behind the failing candidate, solved afresh
     arm, lams = FRESH_LAWS; laws = _laws(arm); fresh = {}
     for lam in lams:
@@ -50,7 +50,7 @@ def two_setters(log=print):
     for arm in ('both_reg', 'reg_rev'):
         laws = _laws(arm)
         d = loop2.L2L3(dict(loop2.ARMS[arm]), laws, rng)
-        st = load_json('self-record', 'two-setters', arm, 'direction.json')['L2L3']
+        st = load_json('self-record', 'two-setters', 'run', arm + '.L2L3.json')['L2L3']
         cmp = regress.compare({'d': d}, {'d': st}, keys=('d',))
         C.add('%s: direction values equal the stored run (%d values)' % (WORLD[arm], cmp['n']), 'Appendix B.7 (source run)',
               'max rel diff %.1e' % cmp['max_rel'], '< 1e-9', cmp['pass'], 'recomputed from stored working laws')
@@ -76,7 +76,7 @@ def two_setters(log=print):
             C.add('direction bounds for the gain read as one setter', 'Appendix B.7', ', '.join('%.3g' % b for b in cb), '0.071, 0.35, 0.71',
                   [round(b, 3 if i == 0 else 2) for i, b in enumerate(cb)] == [0.071, 0.35, 0.71], 'recomputed from stored working laws')
         # the other conditions (setting, reading, running, holding) on the reference band, from the stored run
-        cd = load_json('self-record', 'two-setters', arm, 'conditions.json')
+        cd = load_json('self-record', 'two-setters', 'run', arm + '.json')
         ok = all(cd['L1'][s]['pass_'] and cd['L4'][s]['pass_'] and all(cd['L5'][s][k]['L5_pass'] for k in cd['L5'][s])
                  and all(cd['L2L3'][s]['eps%g' % e]['L2_pass'] for e in EPS3) for s in ('S1', 'S2'))
         C.add('%s: setting, reading, running and holding hold for both candidates' % WORLD[arm], 'Appendix B.7 table',

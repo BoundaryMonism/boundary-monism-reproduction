@@ -1,0 +1,97 @@
+{
+ "textbook.A1": {
+  "max_rel_diff": 7.005050498673438e-15,
+  "label_swapped": true,
+  "pass_": true
+ },
+ "textbook.A2": {
+  "max_rel_diff": 7.0050453202994324e-15,
+  "label_swapped": true,
+  "pass_": true
+ },
+ "textbook.A2b": {
+  "max_rel_diff": 7.005038848352243e-15,
+  "label_swapped": true,
+  "pass_": true
+ },
+ "textbook.A3": {
+  "max_rel_diff": 7.0003926958185596e-15,
+  "label_swapped": true,
+  "pass_": true
+ },
+ "textbook.A4": {
+  "max_rel_diff": 2.903166263498656e-15,
+  "label_swapped": true,
+  "pass_": true
+ },
+ "textbook.H1": {
+  "max_rel_diff": 5.7926454919113366e-15,
+  "label_swapped": true,
+  "pass_": true
+ },
+ "textbook.S1F": {
+  "max_rel_diff": 2.7354863532883705e-14,
+  "label_swapped": true,
+  "pass_": true
+ },
+ "textbook.S1D": {
+  "max_rel_diff": 2.7354863532883705e-14,
+  "label_swapped": true,
+  "pass_": true
+ },
+ "textbook.S2F": {
+  "max_rel_diff": 1.614578518735618e-14,
+  "label_swapped": true,
+  "pass_": true
+ },
+ "textbook.S2D": {
+  "max_rel_diff": 1.614578518735618e-14,
+  "label_swapped": true,
+  "pass_": true
+ },
+ "holder.fixed_bowl": {
+  "max_rel_diff": 0.0,
+  "label_swapped": true,
+  "pass_": true
+ },
+ "holder.tilt_1e-6_h3": {
+  "max_rel_diff": 0.0,
+  "label_swapped": true,
+  "pass_": true
+ },
+ "holder.tilt_1e-3_h3": {
+  "max_rel_diff": 0.0,
+  "label_swapped": true,
+  "pass_": true
+ },
+ "holder.tilt_30_h3": {
+  "max_rel_diff": 9.305496432147033e-24,
+  "label_swapped": true,
+  "pass_": true
+ },
+ "holder.tilt_3000_h3": {
+  "max_rel_diff": 0.0,
+  "label_swapped": true,
+  "pass_": true
+ },
+ "holder.tilt_1e-6_h0.3": {
+  "max_rel_diff": 0.0,
+  "label_swapped": true,
+  "pass_": true
+ },
+ "holder.two_tilt": {
+  "max_rel_diff": 0.0,
+  "label_swapped": true,
+  "pass_": true
+ },
+ "holder.trap_1e-6": {
+  "max_rel_diff": 0.0,
+  "label_swapped": true,
+  "pass_": true
+ },
+ "holder.trap_1e-3": {
+  "max_rel_diff": 0.0,
+  "label_swapped": true,
+  "pass_": true
+ }
+}

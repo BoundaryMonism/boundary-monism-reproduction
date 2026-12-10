@@ -1,0 +1,34 @@
+{
+ "fig7_posterior_deviant_at_oddballs_gamma2.0": [
+  0.7150413022021153,
+  0.7150413022021153,
+  0.7150413022021153,
+  0.7150413022021153
+ ],
+ "fig7_posterior_deviant_at_oddballs_gamma0.5": [
+  0.4663727585793757,
+  0.4663728087089703,
+  0.46637280870899694,
+  0.46637280870899694
+ ],
+ "fig7_pass": true,
+ "fig11_scripted_high_mean_episode": 1.854385934189097,
+ "fig11_scripted_high_se": 0.0014760567300877978,
+ "fig11_scripted_high_frac_distracted": 0.2691775,
+ "fig11_scripted_low_mean_episode": 15.450893703025327,
+ "fig11_scripted_low_se": 0.031304784424753006,
+ "fig11_scripted_low_frac_distracted": 0.751795,
+ "fig11_scripted_diff": 13.596507768836231,
+ "fig11_scripted_diff_se": 0.03133956399426603,
+ "fig11_scripted_pass": true,
+ "fig11_noisy_lam0.5_high_mean_episode": 1.3808467972023413,
+ "fig11_noisy_lam0.5_high_se": 0.0019607241165667233,
+ "fig11_noisy_lam0.5_high_frac_distracted": 0.2145325,
+ "fig11_noisy_lam0.5_low_mean_episode": 2.9443743406218323,
+ "fig11_noisy_lam0.5_low_se": 0.012484855743343725,
+ "fig11_noisy_lam0.5_low_frac_distracted": 0.3688,
+ "fig11_noisy_lam0.5_diff": 1.563527543419491,
+ "fig11_noisy_lam0.5_diff_se": 0.012637882021659688,
+ "fig11_noisy_lam0.5_pass": true,
+ "code_sha256": "ddfe7164361ecfd4e4ea722f79982978aafcc53b35bfd4885f2a001a7f6286dd"
+}
