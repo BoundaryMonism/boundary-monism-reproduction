@@ -1,7 +1,11 @@
 """ctypes driver for wsim.c: direct simulation of the regulator's world with Sigma as a continuous published rule (mode
 'rule'), as the port's levels (mode 'ker', the simulator check against the exact chain), or held (mode 'held').
-Replicas are independent runs; statistics are per regime and per replica (batch means across replicas). The C source is
-compiled on first use next to this file."""
+Replicas are independent runs; statistics are per regime and per replica (batch means across replicas).
+
+The C source (wsim.c, installed with the package) is compiled on first use into a user cache directory, so the package
+itself can be installed read-only: BMCRIT_CACHE if set, else $XDG_CACHE_HOME/bmcrit, else ~/.cache/bmcrit, else a
+per-user folder in the system temporary directory. The library's name carries the source's hash, so a changed source is
+recompiled. CC selects the compiler (default cc). python -m bmcrit.ports.sim compiles it ahead of time."""
 import os, sys, ctypes, hashlib, subprocess, math, json
 import numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -23,12 +27,37 @@ class W(ctypes.Structure):
                 ('Klo', D), ('Khi', D), ('lnK_lo', D), ('lnK_hi', D)]
 
 
-def lib():
+def cache_dir():
+    """The first writable candidate of BMCRIT_CACHE, $XDG_CACHE_HOME/bmcrit, ~/.cache/bmcrit, TMPDIR/bmcrit-<uid>."""
+    import tempfile
+    cands = [os.environ.get('BMCRIT_CACHE'),
+             os.path.join(os.environ['XDG_CACHE_HOME'], 'bmcrit') if os.environ.get('XDG_CACHE_HOME') else None,
+             os.path.join(os.path.expanduser('~'), '.cache', 'bmcrit'),
+             os.path.join(tempfile.gettempdir(), 'bmcrit-%s' % (os.getuid() if hasattr(os, 'getuid') else 'user'))]
+    for d in cands:
+        if not d: continue
+        try:
+            os.makedirs(d, exist_ok=True)
+            if os.access(d, os.W_OK): return d
+        except OSError:
+            continue
+    raise OSError('no writable cache directory for the compiled simulator; set BMCRIT_CACHE')
+
+
+def build(verbose=False):
+    """Compile wsim.c into the cache directory if needed; returns (path of the library, source hash)."""
     h = hashlib.sha256(open(SRC, 'rb').read()).hexdigest()[:12]
-    so = os.path.join(HERE, 'libwsim_%s.so' % h)
+    so = os.path.join(cache_dir(), 'libwsim_%s.so' % h)
     if not os.path.exists(so):                      # compiled once; atomic so that parallel arms never load a partial file
         tmp = so + '.%d.tmp' % os.getpid()
-        subprocess.check_call(['gcc', '-O2', '-shared', '-fPIC', '-o', tmp, SRC, '-lm']); os.replace(tmp, so)
+        cc = os.environ.get('CC', 'cc')
+        subprocess.check_call([cc, '-O2', '-shared', '-fPIC', '-o', tmp, SRC, '-lm']); os.replace(tmp, so)
+        if verbose: print('compiled', so)
+    return so, h
+
+
+def lib():
+    so, h = build()
     L = ctypes.CDLL(so)
     L.run.argtypes = [ctypes.POINTER(W), ctypes.POINTER(I_), D, D, D, ctypes.c_uint64, PD_, PD_, PD_]; L.run.restype = I_
     return L, h
@@ -129,3 +158,7 @@ def chain_stats(pi, G, Ks, lab):
         res[str(c)] = dict(P_broken=float(w @ lab[m]), mean_lnK=mu, sd_lnK=sd, mean_K=float(w @ K[m]),
                            bins=np.bincount(G[4][m], weights=w, minlength=len(Ks)).tolist())
     return res
+
+
+if __name__ == '__main__':
+    print(build(verbose=True)[0])
