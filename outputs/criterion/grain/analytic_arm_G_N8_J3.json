@@ -1,0 +1,316 @@
+{
+ "arm": "G_N8_J3",
+ "provenance": {
+  "engine_sha256": "7a3def781ffaedf4335d8b5cbec3ade1c40f10f2481635a84158db6e7266128e",
+  "numpy": "2.5.3",
+  "time": "2026-12-06T18:47:56Z",
+  "driver_sha256": "8d10858a48c38b1478437c580f6c98be6105dbbccb6b190e3809fabf52739c63",
+  "analytic_sha256": "242dfb96153e9af9b4f5fdebe9883c974dddc9c71b9dd36eab7ec0d95357b147"
+ },
+ "checks": [
+  {
+   "name": "G_N8_J3 pi(tie)",
+   "got": 0.00020551579912778706,
+   "want": 0.00020551579912778738,
+   "rel_tol": null,
+   "abs_tol": 1e-12,
+   "ok": true
+  },
+  {
+   "name": "G_N8_J3 pi(A+)",
+   "got": 0.49989724210043596,
+   "want": 0.49989724210043607,
+   "rel_tol": null,
+   "abs_tol": 1e-12,
+   "ok": true
+  },
+  {
+   "name": "G_N8_J3 t_L (window) = lumped 1/lambda_1",
+   "got": 1600.6990110136835,
+   "want": 1600.6990110141983,
+   "rel_tol": 1e-09,
+   "abs_tol": null,
+   "ok": true
+  },
+  {
+   "name": "G_N8_J3 D_k <= lumped bound",
+   "got": 7.158914656466699,
+   "want": 7.1589146564670125,
+   "ok": true
+  },
+  {
+   "name": "G_N8_J3 tau_hi M 0.01 P1",
+   "got": 31.70769403554136,
+   "want": 31.707694035783465,
+   "rel_tol": 1e-05,
+   "abs_tol": null,
+   "ok": true
+  },
+  {
+   "name": "G_N8_J3 tau_hi M 0.02 P1",
+   "got": 64.70597478160558,
+   "want": 64.705974763289,
+   "rel_tol": 1e-05,
+   "abs_tol": null,
+   "ok": true
+  },
+  {
+   "name": "G_N8_J3 tau_hi M 0.05 P1",
+   "got": 167.9898818625112,
+   "want": 167.98988170796343,
+   "rel_tol": 1e-05,
+   "abs_tol": null,
+   "ok": true
+  },
+  {
+   "name": "G_N8_J3 tau_hi M 0.1 P1",
+   "got": 356.4793935158705,
+   "want": 356.4793913499457,
+   "rel_tol": 1e-05,
+   "abs_tol": null,
+   "ok": true
+  },
+  {
+   "name": "G_N8_J3 tau_hi M 0.2 P1",
+   "got": 816.8347758703062,
+   "want": 816.8347708883911,
+   "rel_tol": 1e-05,
+   "abs_tol": null,
+   "ok": true
+  },
+  {
+   "name": "G_N8_J3 ln leak M at 12 spans P1",
+   "got": 2.854351865977378e-09,
+   "want": 0.0,
+   "rel_tol": null,
+   "abs_tol": 1e-06,
+   "ok": true
+  },
+  {
+   "name": "G_N8_J3 ln leak M under cut 1|7 at 12 spans P1",
+   "got": 4.9914464783640256e-09,
+   "want": 0.0,
+   "rel_tol": null,
+   "abs_tol": 1e-06,
+   "ok": true
+  },
+  {
+   "name": "G_N8_J3 ln leak M under cut 2|6 at 12 spans P1",
+   "got": 1.7933646789813906e-09,
+   "want": 0.0,
+   "rel_tol": null,
+   "abs_tol": 1e-06,
+   "ok": true
+  },
+  {
+   "name": "G_N8_J3 ln leak M under cut 3|5 at 12 spans P1",
+   "got": 2.7117607048765535e-09,
+   "want": 0.0,
+   "rel_tol": null,
+   "abs_tol": 1e-06,
+   "ok": true
+  },
+  {
+   "name": "G_N8_J3 ln leak M under cut 4|4 at 12 spans P1",
+   "got": 3.2841152020068876e-09,
+   "want": 0.0,
+   "rel_tol": null,
+   "abs_tol": 1e-06,
+   "ok": true
+  },
+  {
+   "name": "G_N8_J3 tau_hi M 0.01 P2",
+   "got": 31.70769403488894,
+   "want": 31.707694035783465,
+   "rel_tol": 1e-05,
+   "abs_tol": null,
+   "ok": true
+  },
+  {
+   "name": "G_N8_J3 tau_hi M 0.02 P2",
+   "got": 64.70597476126908,
+   "want": 64.705974763289,
+   "rel_tol": 1e-05,
+   "abs_tol": null,
+   "ok": true
+  },
+  {
+   "name": "G_N8_J3 tau_hi M 0.05 P2",
+   "got": 167.98988188037896,
+   "want": 167.98988170796343,
+   "rel_tol": 1e-05,
+   "abs_tol": null,
+   "ok": true
+  },
+  {
+   "name": "G_N8_J3 tau_hi M 0.1 P2",
+   "got": 356.47939089316696,
+   "want": 356.4793913499457,
+   "rel_tol": 1e-05,
+   "abs_tol": null,
+   "ok": true
+  },
+  {
+   "name": "G_N8_J3 tau_hi M 0.2 P2",
+   "got": 816.8347824970721,
+   "want": 816.8347708883911,
+   "rel_tol": 1e-05,
+   "abs_tol": null,
+   "ok": true
+  },
+  {
+   "name": "G_N8_J3 ln leak M at 12 spans P2",
+   "got": 1.7677388441939001e-09,
+   "want": 0.0,
+   "rel_tol": null,
+   "abs_tol": 1e-06,
+   "ok": true
+  },
+  {
+   "name": "G_N8_J3 ln leak M under cut 1|7 at 12 spans P2",
+   "got": 5.2890248847248245e-09,
+   "want": 0.0,
+   "rel_tol": null,
+   "abs_tol": 1e-06,
+   "ok": true
+  },
+  {
+   "name": "G_N8_J3 ln leak M under cut 2|6 at 12 spans P2",
+   "got": 3.1055700233650896e-09,
+   "want": 0.0,
+   "rel_tol": null,
+   "abs_tol": 1e-06,
+   "ok": true
+  },
+  {
+   "name": "G_N8_J3 ln leak M under cut 3|5 at 12 spans P2",
+   "got": 3.0280723484210625e-09,
+   "want": 0.0,
+   "rel_tol": null,
+   "abs_tol": 1e-06,
+   "ok": true
+  },
+  {
+   "name": "G_N8_J3 ln leak M under cut 4|4 at 12 spans P2",
+   "got": 5.8460268848037344e-09,
+   "want": 0.0,
+   "rel_tol": null,
+   "abs_tol": 1e-06,
+   "ok": true
+  },
+  {
+   "name": "G_N8_J3 ln leak m1 at 12 spans P1",
+   "got": 2.8601498947011805e-09,
+   "want": 0.0,
+   "rel_tol": null,
+   "abs_tol": 1e-06,
+   "ok": true
+  },
+  {
+   "name": "G_N8_J3 ln leak m1 at 12 spans P2",
+   "got": 1.7975243515877537e-09,
+   "want": 0.0,
+   "rel_tol": null,
+   "abs_tol": 1e-06,
+   "ok": true
+  },
+  {
+   "name": "G_N8_J3 ln leak m2 at 12 spans P1",
+   "got": 2.970607315688767e-09,
+   "want": 0.0,
+   "rel_tol": null,
+   "abs_tol": 1e-06,
+   "ok": true
+  },
+  {
+   "name": "G_N8_J3 ln leak m2 at 12 spans P2",
+   "got": 1.7872092694659614e-09,
+   "want": 0.0,
+   "rel_tol": null,
+   "abs_tol": 1e-06,
+   "ok": true
+  },
+  {
+   "name": "G_N8_J3 ln leak m3 at 12 spans P1",
+   "got": 2.859754211215204e-09,
+   "want": 0.0,
+   "rel_tol": null,
+   "abs_tol": 1e-06,
+   "ok": true
+  },
+  {
+   "name": "G_N8_J3 ln leak m3 at 12 spans P2",
+   "got": 1.7636323512704166e-09,
+   "want": 0.0,
+   "rel_tol": null,
+   "abs_tol": 1e-06,
+   "ok": true
+  },
+  {
+   "name": "G_N8_J3 ln leak m4 at 12 spans P1",
+   "got": 2.8606796931285317e-09,
+   "want": 0.0,
+   "rel_tol": null,
+   "abs_tol": 1e-06,
+   "ok": true
+  },
+  {
+   "name": "G_N8_J3 ln leak m4 at 12 spans P2",
+   "got": 1.773156288464861e-09,
+   "want": 0.0,
+   "rel_tol": null,
+   "abs_tol": 1e-06,
+   "ok": true
+  },
+  {
+   "name": "G_N8_J3 ln leak m5 at 12 spans P1",
+   "got": 2.8503546189995177e-09,
+   "want": 0.0,
+   "rel_tol": null,
+   "abs_tol": 1e-06,
+   "ok": true
+  },
+  {
+   "name": "G_N8_J3 ln leak m5 at 12 spans P2",
+   "got": 1.7704351318315048e-09,
+   "want": 0.0,
+   "rel_tol": null,
+   "abs_tol": 1e-06,
+   "ok": true
+  },
+  {
+   "name": "G_N8_J3 ln leak m6 at 12 spans P1",
+   "got": 2.8472157964642975e-09,
+   "want": 0.0,
+   "rel_tol": null,
+   "abs_tol": 1e-06,
+   "ok": true
+  },
+  {
+   "name": "G_N8_J3 ln leak m6 at 12 spans P2",
+   "got": 1.7770345195344817e-09,
+   "want": 0.0,
+   "rel_tol": null,
+   "abs_tol": 1e-06,
+   "ok": true
+  },
+  {
+   "name": "G_N8_J3 ln leak m7 at 12 spans P1",
+   "got": 2.8579076882806476e-09,
+   "want": 0.0,
+   "rel_tol": null,
+   "abs_tol": 1e-06,
+   "ok": true
+  },
+  {
+   "name": "G_N8_J3 ln leak m7 at 12 spans P2",
+   "got": 1.7621573089598996e-09,
+   "want": 0.0,
+   "rel_tol": null,
+   "abs_tol": 1e-06,
+   "ok": true
+  }
+ ],
+ "all_ok": true,
+ "sec": 0.0775148868560791
+}

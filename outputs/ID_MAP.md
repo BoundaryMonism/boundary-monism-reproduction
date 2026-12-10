@@ -26,6 +26,16 @@ A unit file is named `FAMILY_ARM_REGION.json` (the unit `FAMILY:ARM:REGION`), wi
 | `toy` | The minimal subject model that the regulator extends, and its variant with a majority broken value | `toy` the subject model; `variant` the variant |
 | `ports` | Published learning rules in Sigma's place (criterion paper Section 8.8; self-record paper Section 3.2) | `sh` Sage-Husa; `rb` Bogacz Eq. 55 (Rao-Ballard form); `aif` Feldman-Friston; `bog` Bogacz Eq. 17; `bog_yblind` Eq. 17 blind to the readings; `hgf` hierarchical Gaussian filter; `pd` Piray and Daw |
 
+## Model identifiers outside the units
+
+| Identifier | Meaning |
+|---|---|
+| designed cases `M4_fed_rs2`, `M4_loop`, `M4_slaved`, `M3_follower`, `M2_Jp0`, `A2`, `A5`, `M3_memory`, `P1_blocks`, `P2_modulated`, `N1_loop`, `N2_follower`, `N2b_follower_weak` | the fed unit, the unit in a reacting loop, the slaved unit, the follower of a moving block (regions `m1 m2`; `h1 ... h4` the four-spin holder block), the independent blocks, the recorder level with a reacting environment, the recorder with joint moves, the memory of a block, the six- and three-spin blocks, the modulated unit, the five-spin loop, the follower of a driver block and its weak version (criterion paper, Appendix C.2 and Table 2) |
+| `T4g`, `Q1` (designed rows) | the two families the designed chains were first built in |
+| toggle `R1`, `R2`; `L1`, `LU`, `LO` and mirrors `L1m`, `LV`, `LOp` | the two regimes; the labels n_U > n_V, L_U and L_O (criterion paper, Appendix C.4) |
+| grain `G_NN_JJ`, `G_NN_JJ:subK`, `U_NN`, `X_NN` | the grain of N spins at beta J; its proper subsets of K spins; the uncoupled control; the gauge copy |
+| disjointness `UE_r`, `VD_rho` | the triangle beside a bit flipping at r; three free spins with rate ratio rho |
+
 ## Parts (atoms)
 
 | Identifier | Paper name |

@@ -1,0 +1,220 @@
+{
+ "arm": "G_N10_J2",
+ "provenance": {
+  "engine_sha256": "7a3def781ffaedf4335d8b5cbec3ade1c40f10f2481635a84158db6e7266128e",
+  "numpy": "2.5.3",
+  "time": "2026-12-06T18:57:21Z",
+  "driver_sha256": "8d10858a48c38b1478437c580f6c98be6105dbbccb6b190e3809fabf52739c63",
+  "analytic_sha256": "242dfb96153e9af9b4f5fdebe9883c974dddc9c71b9dd36eab7ec0d95357b147"
+ },
+ "checks": [
+  {
+   "name": "G_N10_J2 pi(tie)",
+   "got": 0.00410083046426127,
+   "want": 0.004100830464261272,
+   "rel_tol": null,
+   "abs_tol": 1e-12,
+   "ok": true
+  },
+  {
+   "name": "G_N10_J2 pi(A+)",
+   "got": 0.4979495847678694,
+   "want": 0.49794958476786944,
+   "rel_tol": null,
+   "abs_tol": 1e-12,
+   "ok": true
+  },
+  {
+   "name": "G_N10_J2 t_L (window) = lumped 1/lambda_1",
+   "got": 101.66421461825907,
+   "want": 101.66421461828065,
+   "rel_tol": 1e-09,
+   "abs_tol": null,
+   "ok": true
+  },
+  {
+   "name": "G_N10_J2 D_k <= lumped bound",
+   "got": 4.06535178588303,
+   "want": 4.065351785883248,
+   "ok": true
+  },
+  {
+   "name": "G_N10_J2 tau_hi M 0.01 P1",
+   "got": 1.147296403422865,
+   "want": 1.1472964034352107,
+   "rel_tol": 1e-05,
+   "abs_tol": null,
+   "ok": true
+  },
+  {
+   "name": "G_N10_J2 tau_hi M 0.02 P1",
+   "got": 3.0960919876227804,
+   "want": 3.0960919878835185,
+   "rel_tol": 1e-05,
+   "abs_tol": null,
+   "ok": true
+  },
+  {
+   "name": "G_N10_J2 tau_hi M 0.05 P1",
+   "got": 9.597825058111118,
+   "want": 9.59782505779188,
+   "rel_tol": 1e-05,
+   "abs_tol": null,
+   "ok": true
+  },
+  {
+   "name": "G_N10_J2 tau_hi M 0.1 P1",
+   "got": 21.51421981289991,
+   "want": 21.514219810203507,
+   "rel_tol": 1e-05,
+   "abs_tol": null,
+   "ok": true
+  },
+  {
+   "name": "G_N10_J2 tau_hi M 0.2 P1",
+   "got": 50.58851258368798,
+   "want": 50.58851260400076,
+   "rel_tol": 1e-05,
+   "abs_tol": null,
+   "ok": true
+  },
+  {
+   "name": "G_N10_J2 ln leak M at 12 spans P1",
+   "got": 4.108671958213961e-09,
+   "want": 0.0,
+   "rel_tol": null,
+   "abs_tol": 1e-06,
+   "ok": true
+  },
+  {
+   "name": "G_N10_J2 ln leak M under cut 1|9 at 12 spans P1",
+   "got": 1.9412973450982918e-09,
+   "want": 0.0,
+   "rel_tol": null,
+   "abs_tol": 1e-06,
+   "ok": true
+  },
+  {
+   "name": "G_N10_J2 ln leak M under cut 2|8 at 12 spans P1",
+   "got": 1.1061173088577902e-09,
+   "want": 0.0,
+   "rel_tol": null,
+   "abs_tol": 1e-06,
+   "ok": true
+  },
+  {
+   "name": "G_N10_J2 ln leak M under cut 3|7 at 12 spans P1",
+   "got": 2.7247929468288135e-09,
+   "want": 0.0,
+   "rel_tol": null,
+   "abs_tol": 1e-06,
+   "ok": true
+  },
+  {
+   "name": "G_N10_J2 ln leak M under cut 4|6 at 12 spans P1",
+   "got": 2.7764404109120733e-09,
+   "want": 0.0,
+   "rel_tol": null,
+   "abs_tol": 1e-06,
+   "ok": true
+  },
+  {
+   "name": "G_N10_J2 ln leak M under cut 5|5 at 12 spans P1",
+   "got": 5.596872298951894e-09,
+   "want": 0.0,
+   "rel_tol": null,
+   "abs_tol": 1e-06,
+   "ok": true
+  },
+  {
+   "name": "G_N10_J2 tau_hi M 0.01 P2",
+   "got": 1.1472964034051767,
+   "want": 1.1472964034352107,
+   "rel_tol": 1e-05,
+   "abs_tol": null,
+   "ok": true
+  },
+  {
+   "name": "G_N10_J2 tau_hi M 0.02 P2",
+   "got": 3.0960919872978776,
+   "want": 3.0960919878835185,
+   "rel_tol": 1e-05,
+   "abs_tol": null,
+   "ok": true
+  },
+  {
+   "name": "G_N10_J2 tau_hi M 0.05 P2",
+   "got": 9.597825057611216,
+   "want": 9.59782505779188,
+   "rel_tol": 1e-05,
+   "abs_tol": null,
+   "ok": true
+  },
+  {
+   "name": "G_N10_J2 tau_hi M 0.1 P2",
+   "got": 21.514219813700823,
+   "want": 21.514219810203507,
+   "rel_tol": 1e-05,
+   "abs_tol": null,
+   "ok": true
+  },
+  {
+   "name": "G_N10_J2 tau_hi M 0.2 P2",
+   "got": 50.58851260126316,
+   "want": 50.58851260400076,
+   "rel_tol": 1e-05,
+   "abs_tol": null,
+   "ok": true
+  },
+  {
+   "name": "G_N10_J2 ln leak M at 12 spans P2",
+   "got": 4.112753360097088e-09,
+   "want": 0.0,
+   "rel_tol": null,
+   "abs_tol": 1e-06,
+   "ok": true
+  },
+  {
+   "name": "G_N10_J2 ln leak M under cut 1|9 at 12 spans P2",
+   "got": 2.459701664569991e-09,
+   "want": 0.0,
+   "rel_tol": null,
+   "abs_tol": 1e-06,
+   "ok": true
+  },
+  {
+   "name": "G_N10_J2 ln leak M under cut 2|8 at 12 spans P2",
+   "got": 2.527758113934908e-09,
+   "want": 0.0,
+   "rel_tol": null,
+   "abs_tol": 1e-06,
+   "ok": true
+  },
+  {
+   "name": "G_N10_J2 ln leak M under cut 3|7 at 12 spans P2",
+   "got": 3.188774466700295e-09,
+   "want": 0.0,
+   "rel_tol": null,
+   "abs_tol": 1e-06,
+   "ok": true
+  },
+  {
+   "name": "G_N10_J2 ln leak M under cut 4|6 at 12 spans P2",
+   "got": 2.335837634426241e-09,
+   "want": 0.0,
+   "rel_tol": null,
+   "abs_tol": 1e-06,
+   "ok": true
+  },
+  {
+   "name": "G_N10_J2 ln leak M under cut 5|5 at 12 spans P2",
+   "got": 2.341798754912361e-09,
+   "want": 0.0,
+   "rel_tol": null,
+   "abs_tol": 1e-06,
+   "ok": true
+  }
+ ],
+ "all_ok": true,
+ "sec": 1.4782962799072266
+}

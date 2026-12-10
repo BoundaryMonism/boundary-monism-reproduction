@@ -10,12 +10,10 @@ and its variants, the regulator with two self-records, the redundancy model, the
 the regulator, and the reanalysis of Herce Castañón et al.'s public data. Each paper folder has a README listing every
 number, table and figure in that paper and how to reproduce it.
 
-This is a working proof of concept. Four checks run end to end; the remaining rows of the paper tables are marked
-"to be filled at release".
-
 ## Install
 
-Python 3.11 or later. The pinned versions are the ones the stored runs used.
+Python 3.11 or later; Python 3.12 or later with `requirements.txt` reproduces the environment of the stored runs
+exactly.
 
 ```
 python -m venv .venv && . .venv/bin/activate
@@ -23,55 +21,76 @@ pip install -r requirements.txt
 pip install .
 ```
 
-## Quick check
+## Checks
 
 ```
-make check            # or: python -m bmcrit.check
+make check-quick      # every check with smaller recomputations: about two minutes
+make check            # every check in full: about forty minutes on one core
+python -m bmcrit.check holders toggle     # a selection
 ```
 
 Run from inside the repository (the stored outputs are read from `outputs/`; set `BMCRIT_ROOT` to run from elsewhere).
-The check runs four reproductions and prints, for each claim, its place in the paper, the value reproduced here, the
-paper's value, and PASS or FAIL. It takes about ten minutes on one core.
+Each check recomputes part of a result from the model code, compares that part with the stored outputs, and then reads
+the paper's numbers from the stored outputs. For every claim it prints the paper location, the value reproduced here,
+the paper's value, how the value was obtained (recomputed or stored) and PASS, FAIL, or DIFF. DIFF marks a known
+difference between a stored value and the printed one, with its explanation; it does not fail the run.
 
-| Check | Paper | What it does |
-|---|---|---|
-| `textbook` | criterion, Table 4 | Propagates and evaluates the barrier and Hasselmann chains afresh; evaluates the slaving chains afresh from their stored propagations, with one direct propagation as a spot check; scores agreement with the expected answers. |
-| `regulator` | criterion, Section 8.7 and Appendix E | Recomputes a subset of the regulator's 64 regions from the chain and checks it against the stored outputs; derives the selection among all 64 regions and Table E1 from the stored outputs for all three variants. |
-| `two_setters` | self-record, Appendix B.7 | Solves the two working laws behind the failing candidate afresh; recomputes direction for every candidate from the stored working laws; recomputes four regions of the selection and derives the selection from the stored outputs. |
-| `herce` | self-record, Section 4.1 and Appendix E.2 | Downloads the public data from OSF (doi 10.17605/OSF.IO/QYNJG), checks each file's hash, and recomputes the ratio of prior-induced criterion shifts, 1.56 (95% CI 1.03–2.47). |
+| Check | Paper | Recomputed from the code | Read from the stored outputs |
+|---|---|---|---|
+| `textbook` | criterion, Table 4, Section 8.2 | the barrier and Hasselmann chains propagated and evaluated; the slaving chains evaluated from their stored propagations, with one direct propagation | the agreement scoring inputs |
+| `regulator` | criterion, Section 8.7, Appendix E | two regions and every region holding I or C up to 1,500 projected states | the selection among all 64 regions in three variants, Table E1 |
+| `holders` | criterion, Sections 3 to 7, Table C1, Figure 2 | all thirteen holder cases in 80-digit arithmetic, with Figure 2's curves and the 120-digit check | the flame's per-value own-return loss |
+| `designed` | criterion, Table 2, Figure 3b | every designed row with its admission interval | |
+| `grain` | criterion, Section 8.3, Figure 4 | five arms | the pooled slope, tolerances, subsets and gaps over all arms |
+| `toggle` | criterion, Section 8.4, Appendix D.4 | three regions' statistics; both regimes' stationary laws and the mass at the cap | the scoring, selections and own-return margins |
+| `two_objects` | criterion, Section 8.5 | every case's verdicts from the stored propagations; two fresh propagations | the scoring against the predictions |
+| `disjointness` | criterion, Section 8.6, Figure 6 | the free spins under every declaration; the slowest-bit triangle at the grid tolerances | the selections and overlaps over all arms |
+| `subject_toy` | (the per-value evaluation) | the minimal subject model's stationary law | the per-value re-decisions |
+| `figures` | both papers, every figure | all eleven figures, compared pixel by pixel with the published images | |
+| `two_setters` | self-record, Appendix B.7 | the two working laws behind the failing candidate; direction for every candidate; four regions | the selection |
+| `regulator_conditions` | self-record, Section 3.1, 3.3, Appendix B | the working law at lambda = 1; the window of opposed demands | the loop conditions of the regulator and every control |
+| `ports` | criterion Table 5, Section 8.8; self-record Table 2 | one region | the selections, time broken and empty bands under every rule |
+| `active_inference` | self-record, Appendix F | the geometry; one simulated case | Tables F.1 and F.2 |
+| `herce` | self-record, Section 4.1, Appendix E.2 | the prior-use ratio from the OSF data (downloaded and hash-checked) | |
 
-Run one check with `python -m bmcrit.check herce`. If OSF cannot be reached, point `BMCRIT_HERCE_FALLBACK` at a folder
-holding the same five files; the check says which source it used.
+The Herce Castañón data are downloaded from OSF (doi 10.17605/OSF.IO/QYNJG) and checked against stored hashes. If OSF
+cannot be reached, point `BMCRIT_HERCE_FALLBACK` at a folder holding the same five files; the check says which source
+it used.
 
-`make test` runs the regression tests: every stored unit output whose original run took under a minute is recomputed
-and compared with the stored rows (verdicts equal, numbers within 1e-9 relative). `make test-full` recomputes all of
-them, which takes several hours on one core.
+`make test` runs the regression tests: a small recomputation of every model family, the figures, and a few stored unit
+outputs recomputed and compared (verdicts equal, numbers within 1e-9 relative). `BMCRIT_FULL=1 make test` recomputes
+all 243 stored unit outputs, which takes about a day on one core (`BMCRIT_SHARD=i/n` splits it).
 
 ## Layout
 
 ```
-src/bmcrit/            the package
-  engine.py            the criterion's evaluation of one region (own return and interaction read value by value)
-  units.py             one evaluation of one region of one model (FAMILY:ARM:REGION)
-  linalg.py, kry.py    stationary laws and propagators
-  regulator/           the regulator and its variants, and the loop conditions
-  two_setters/         the regulator with two self-records on one gain
-  redundancy/          a body held by redundant controllers
-  ports/               published learning rules in the self-record's place
-  textbook/            the textbook cases and their evaluation
-  herce/               fetch and reanalysis of Herce Castañón et al.'s data
-  repro/               the reproduction checks, one module per paper
-  check.py             runs the checks
-papers/criterion/      README with every number, table and figure of the criterion paper
-papers/self-record/    the same for the self-record paper
-outputs/criterion/     stored run outputs behind the criterion paper's numbers
-outputs/self-record/   stored run outputs behind the self-record paper's numbers
-outputs/ID_MAP.md      what the identifiers in the stored outputs mean
-batch/                 builds an AWS Batch bundle from one commit
-tests/                 regression tests
+src/bmcrit/              the package
+  engine.py              the criterion on one region of a large chain (own return and interaction read value by value)
+  units.py               one evaluation of one region of one model (FAMILY:ARM:REGION)
+  linalg.py, kry.py      stationary laws and propagators for large sparse chains
+  regulator/             the regulator and its variants, and the loop conditions
+  two_setters/           the regulator with two self-records on one gain
+  redundancy/            a body held by redundant controllers
+  ports/                 published learning rules in the self-record's place
+  subject_toy/           the minimal subject model the regulator extends
+  dense/                 the criterion on small dense chains; the designed and holder cases
+  textbook/              the textbook cases and their evaluation
+  spins/                 the criterion on small spin chains with declared parts
+  grain/                 the ferromagnetic grain
+  disjoint/              the disjointness constructions
+  toggle/                the genetic toggle switch
+  two_objects/           two objects in a bowl
+  active_inference/      deep parametric active inference through the loop conditions
+  herce/                 fetch and reanalysis of Herce Castañón et al.'s data
+  figures/               the code of every figure in both papers
+  repro/                 the reproduction checks
+  check.py               runs the checks
+papers/criterion/        README with every number, table and figure of the criterion paper
+papers/self-record/      the same for the self-record paper
+outputs/                 stored run outputs (outputs/README.md describes them; outputs/ID_MAP.md, their identifiers)
+batch/                   builds an AWS Batch bundle from one commit
+tests/                   regression tests
 ```
-
-`outputs/` holds the stored outputs of every run behind the reported numbers; `outputs/README.md` describes them.
 
 ## For contributors: one source of truth
 

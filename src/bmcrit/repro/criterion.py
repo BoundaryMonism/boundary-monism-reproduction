@@ -71,24 +71,28 @@ def _drop_p3(ev):
     return ev
 
 
-def textbook(log=print):
+def textbook(log=print, quick=False):
     from ..textbook import engine as T
     C = Claims('criterion: textbook cases'); evs = {}
-    t = time.time(); cv = T.make_curves(FRESH, log=lambda *a: None)
-    for n in FRESH: evs[n] = T.run_eval(n, cv[n], p3=False, log=lambda *a: None)
-    log('  propagated and evaluated the barrier and Hasselmann cases (%.0f s)' % (time.time() - t))
+    fresh = ['A1'] if quick else FRESH; from_curves = [] if quick else STORED_PROP
+    t = time.time(); cv = T.make_curves(fresh, log=lambda *a: None)
+    for n in fresh: evs[n] = T.run_eval(n, cv[n], p3=False, log=lambda *a: None)
+    log('  propagated and evaluated %s (%.0f s)' % (', '.join(fresh), time.time() - t))
+    for n in CASES:
+        if n not in fresh + from_curves: evs[n] = load_json('criterion', 'textbook', 'eval_%s.json' % n)
     t = time.time()
-    for n in STORED_PROP:
+    for n in from_curves:
         evs[n] = T.run_eval(n, T.load_curves(outputs('criterion', 'textbook', 'curves_%s.npz' % n)), p3=False, log=lambda *a: None)
-    log('  evaluated the slaving cases from stored propagations (%.0f s)' % (time.time() - t))
+    if from_curves: log('  evaluated the slaving cases from stored propagations (%.0f s)' % (time.time() - t))
     # the recomputed evaluations against the stored ones
     worst = dict(n=0, max_rel=0.0, ok=True)
-    for n in CASES:
+    for n in fresh + from_curves:
         r = regress.compare(_drop_p3(dict(evs[n])), _drop_p3(load_json('criterion', 'textbook', 'eval_%s.json' % n)), keys=('regions',))
         worst['n'] += r['n']; worst['max_rel'] = max(worst['max_rel'], r['max_rel']); worst['ok'] &= r['pass']
-    C.add('every textbook verdict and value equals the stored run (%d values)' % worst['n'], 'Table 4 (source run)',
+    C.add('recomputed textbook verdicts and values (%s) equal the stored run (%d values)' % (', '.join(fresh + from_curves), worst['n']), 'Table 4 (source run)',
           'max rel diff %.1e' % worst['max_rel'], '< 1e-9', worst['ok'], 'recomputed')
     # one direct propagation of a slaving chain against its stored curve
+    if quick: return _table4(C, evs, quick)
     t = time.time(); cs = T.build_case('S1F'); B = T.build_region(cs, ('F', 'D'))
     curves = T.load_curves(outputs('criterion', 'textbook', 'curves_S1F.npz'))
     cl = T.Curve(*curves['cl']['P1']); th = cl.tau_hi(0.05)
@@ -96,30 +100,35 @@ def textbook(log=print):
     dev = abs(cl.D(th) - d_direct) / math.log(1.05)
     C.add('slaving chain: stored closure exponent at tau_hi(0.05) against a direct propagation', 'Appendix D',
           'difference %.1e of ln(1+eps)' % dev, '< 1e-6', dev < 1e-6, 'recomputed (%.0f s)' % (time.time() - t))
+    return _table4(C, evs, quick)
+
+
+def _table4(C, evs, quick):
+    how = lambda case: 'stored' if quick and case != 'A1' else 'recomputed'
     # Table 4 rows
     for case, label, reg, grid, interval, place in TABLE4:
         ev = evs[case]['regions'][reg]
         got = [g['eps'] for g in ev['grid'] if g['admitted']]
         C.add('%s: {%s} admitted at' % (label, ', '.join(reg.split('+'))), 'Table 4', _grid_txt(got), _grid_txt(grid),
-              got == grid, 'recomputed')
+              got == grid, how(case))
         if interval:
             segs = ev['intervals_P1']
             ok = len(segs) == 1 and all(round(x, _dec(p)) == p for x, p in zip(segs[0], interval))
             C.add('%s: admission interval' % label, 'Table 4', '[%.4g, %.4g)' % tuple(segs[0]) if len(segs) == 1 else segs,
-                  '[%s, %s)' % tuple(interval), ok, 'recomputed')
+                  '[%s, %s)' % tuple(interval), ok, how(case))
         elif reg in ('F',):
-            C.add('%s: admission interval' % label, 'Table 4', ev['intervals_P1'] or 'none', 'none', not ev['intervals_P1'], 'recomputed')
+            C.add('%s: admission interval' % label, 'Table 4', ev['intervals_P1'] or 'none', 'none', not ev['intervals_P1'], how(case))
         if place:
             pl = {g['eps']: (g.get('placement'), g.get('conditions')) for g in ev['grid'] if g['admitted']}
             want = place if isinstance(place, dict) else {e: place for e in grid}
             ok = all(pl.get(e) == (p, c) for e, (p, c) in want.items())
-            C.add('%s: placement; fixed conditions' % label, 'Table 4', _pl_txt(pl), _pl_txt(want), ok, 'recomputed')
+            C.add('%s: placement; fixed conditions' % label, 'Table 4', _pl_txt(pl), _pl_txt(want), ok, how(case))
     tot = 0
     for case in CASES:
         a, n = score(case, evs[case]); tot += a
         C.add('agreement with expected answers, %s' % case, 'Table 4', '%d of %d' % (a, n), '%d of %d' % (AGREE[case], n),
-              a == AGREE[case], 'recomputed')
-    C.add('total agreement', 'Section 8.2; Table 4', '%d of 110' % tot, '88 of 110', tot == 88, 'recomputed')
+              a == AGREE[case], how(case))
+    C.add('total agreement', 'Section 8.2; Table 4', '%d of 110' % tot, '88 of 110', tot == 88, 'stored' if quick else 'recomputed')
     return C
 
 
@@ -169,7 +178,7 @@ def canon(reg): return '+'.join(p for p in CANON if p in reg.split('+'))
 def nstates(reg): return int(np.prod([SIZES[p] for p in reg.split('+')]))
 
 
-def regulator(log=print):
+def regulator(log=print, quick=False):
     from .. import units
     C = Claims('criterion: regulator')
     U = stored_units('criterion', 'regulator')
@@ -178,7 +187,7 @@ def regulator(log=print):
     log('  built the regulator chain and its stationary law (%.0f s)' % (time.time() - t))
     ic = [r for r in all_regions() if ('I' in r or 'C' in r) and nstates(r) <= SMALL_IC]
     n_val = 0; worst = 0.0; t0w = 0.0; bad = []
-    for u in RECOMPUTE:
+    for u in ([] if quick else RECOMPUTE):
         t = time.time(); r = units.run_unit(u, chain=ch, log=lambda *a: None)
         cmp = regress.compare(r, U[u.replace(':', '_')]); worst = max(worst, cmp['max_rel']); n_val += cmp['n']
         t0w = max(t0w, cmp.get('t0_max_rel', 0.0))
@@ -195,7 +204,7 @@ def regulator(log=print):
         if not cmp['pass']: bad.append(reg)
     log('  recomputed %d regions holding I or C (%.0f s)' % (len(ic), time.time() - t))
     C.add('recomputed regions equal the stored outputs (%d units and %d regions holding I or C, %d values)'
-          % (len(RECOMPUTE), len(ic), n_val), 'Section 8.7; Table E1',
+          % (0 if quick else len(RECOMPUTE), len(ic), n_val), 'Section 8.7; Table E1',
           'max rel diff %.1e (lower edges t0: %.1e)%s' % (worst, t0w, (' FAIL ' + ', '.join(bad)) if bad else ''),
           '< 1e-9 (t0: < 1e-6)', not bad, 'recomputed')
     # every region containing B, per arm, from the stored outputs

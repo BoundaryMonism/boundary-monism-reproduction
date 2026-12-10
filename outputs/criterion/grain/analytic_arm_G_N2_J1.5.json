@@ -1,0 +1,188 @@
+{
+ "arm": "G_N2_J1.5",
+ "provenance": {
+  "engine_sha256": "7a3def781ffaedf4335d8b5cbec3ade1c40f10f2481635a84158db6e7266128e",
+  "numpy": "2.5.3",
+  "time": "2026-12-06T18:46:23Z",
+  "driver_sha256": "8d10858a48c38b1478437c580f6c98be6105dbbccb6b190e3809fabf52739c63",
+  "analytic_sha256": "242dfb96153e9af9b4f5fdebe9883c974dddc9c71b9dd36eab7ec0d95357b147"
+ },
+ "checks": [
+  {
+   "name": "G_N2_J1.5 pi(tie)",
+   "got": 0.18242552380635635,
+   "want": 0.18242552380635632,
+   "rel_tol": null,
+   "abs_tol": 1e-12,
+   "ok": true
+  },
+  {
+   "name": "G_N2_J1.5 pi(A+)",
+   "got": 0.4087872380968218,
+   "want": 0.4087872380968218,
+   "rel_tol": null,
+   "abs_tol": 1e-12,
+   "ok": true
+  },
+  {
+   "name": "G_N2_J1.5 t_L (window) = lumped 1/lambda_1",
+   "got": 2.740844535169034,
+   "want": 2.740844535169032,
+   "rel_tol": 1e-09,
+   "abs_tol": null,
+   "ok": true
+  },
+  {
+   "name": "G_N2_J1.5 D_k <= lumped bound",
+   "got": 1.5000000000000004,
+   "want": 1.701413277982752,
+   "ok": true
+  },
+  {
+   "name": "G_N2_J1.5 N=2 D_k = beta J",
+   "got": 1.5000000000000004,
+   "want": 1.5,
+   "rel_tol": 1e-09,
+   "abs_tol": null,
+   "ok": true
+  },
+  {
+   "name": "G_N2_J1.5 N=2 t0 = 1/2",
+   "got": 0.49999999999999967,
+   "want": 0.5,
+   "rel_tol": 1e-09,
+   "abs_tol": null,
+   "ok": true
+  },
+  {
+   "name": "G_N2_J1.5 tau_hi M 0.01 P1",
+   "got": 0.027859984031186193,
+   "want": 0.027859984031288774,
+   "rel_tol": 1e-05,
+   "abs_tol": null,
+   "ok": true
+  },
+  {
+   "name": "G_N2_J1.5 tau_hi M 0.02 P1",
+   "got": 0.05665351968311228,
+   "want": 0.05665351968312157,
+   "rel_tol": 1e-05,
+   "abs_tol": null,
+   "ok": true
+  },
+  {
+   "name": "G_N2_J1.5 tau_hi M 0.05 P1",
+   "got": 0.1491259409287629,
+   "want": 0.14912594093155954,
+   "rel_tol": 1e-05,
+   "abs_tol": null,
+   "ok": true
+  },
+  {
+   "name": "G_N2_J1.5 tau_hi M 0.1 P1",
+   "got": 0.32693123648960304,
+   "want": 0.32693123648959965,
+   "rel_tol": 1e-05,
+   "abs_tol": null,
+   "ok": true
+  },
+  {
+   "name": "G_N2_J1.5 tau_hi M 0.2 P1",
+   "got": 0.8036536526201155,
+   "want": 0.8036536525529363,
+   "rel_tol": 1e-05,
+   "abs_tol": null,
+   "ok": true
+  },
+  {
+   "name": "G_N2_J1.5 ln leak M at 12 spans P1",
+   "got": 2.0035650916128134e-09,
+   "want": 0.0,
+   "rel_tol": null,
+   "abs_tol": 1e-06,
+   "ok": true
+  },
+  {
+   "name": "G_N2_J1.5 ln leak M under cut 1|1 at 12 spans P1",
+   "got": 1.0510111669859157e-09,
+   "want": 0.0,
+   "rel_tol": null,
+   "abs_tol": 1e-06,
+   "ok": true
+  },
+  {
+   "name": "G_N2_J1.5 tau_hi M 0.01 P2",
+   "got": 0.0278599840310839,
+   "want": 0.027859984031288774,
+   "rel_tol": 1e-05,
+   "abs_tol": null,
+   "ok": true
+  },
+  {
+   "name": "G_N2_J1.5 tau_hi M 0.02 P2",
+   "got": 0.056653519681492556,
+   "want": 0.05665351968312157,
+   "rel_tol": 1e-05,
+   "abs_tol": null,
+   "ok": true
+  },
+  {
+   "name": "G_N2_J1.5 tau_hi M 0.05 P2",
+   "got": 0.1491259409257509,
+   "want": 0.14912594093155954,
+   "rel_tol": 1e-05,
+   "abs_tol": null,
+   "ok": true
+  },
+  {
+   "name": "G_N2_J1.5 tau_hi M 0.1 P2",
+   "got": 0.3269312364933352,
+   "want": 0.32693123648959965,
+   "rel_tol": 1e-05,
+   "abs_tol": null,
+   "ok": true
+  },
+  {
+   "name": "G_N2_J1.5 tau_hi M 0.2 P2",
+   "got": 0.8036536527793193,
+   "want": 0.8036536525529363,
+   "rel_tol": 1e-05,
+   "abs_tol": null,
+   "ok": true
+  },
+  {
+   "name": "G_N2_J1.5 ln leak M at 12 spans P2",
+   "got": 5.001507541457784e-09,
+   "want": 0.0,
+   "rel_tol": null,
+   "abs_tol": 1e-06,
+   "ok": true
+  },
+  {
+   "name": "G_N2_J1.5 ln leak M under cut 1|1 at 12 spans P2",
+   "got": 3.4470820642340527e-09,
+   "want": 0.0,
+   "rel_tol": null,
+   "abs_tol": 1e-06,
+   "ok": true
+  },
+  {
+   "name": "G_N2_J1.5 ln leak m1 at 12 spans P1",
+   "got": 2.0031090119942974e-09,
+   "want": 0.0,
+   "rel_tol": null,
+   "abs_tol": 1e-06,
+   "ok": true
+  },
+  {
+   "name": "G_N2_J1.5 ln leak m1 at 12 spans P2",
+   "got": 5.000950320521724e-09,
+   "want": 0.0,
+   "rel_tol": null,
+   "abs_tol": 1e-06,
+   "ok": true
+  }
+ ],
+ "all_ok": true,
+ "sec": 0.015672922134399414
+}

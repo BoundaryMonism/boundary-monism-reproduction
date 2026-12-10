@@ -1,0 +1,1184 @@
+{
+ "analytic": {
+  "provenance": {
+   "engine_sha256": "7a3def781ffaedf4335d8b5cbec3ade1c40f10f2481635a84158db6e7266128e",
+   "numpy": "2.5.3",
+   "time": "2026-12-06T16:54:49Z"
+  },
+  "checks": [
+   {
+    "name": "VD_2.2 cut u1|u2 - Q",
+    "got": 0.0,
+    "want": 0.0,
+    "abs_tol": 1e-13,
+    "ok": true
+   },
+   {
+    "name": "VD_2.2 cut u1|u3 - Q",
+    "got": 0.0,
+    "want": 0.0,
+    "abs_tol": 1e-13,
+    "ok": true
+   },
+   {
+    "name": "VD_2.2 cut u1|u2+u3 - Q",
+    "got": 0.0,
+    "want": 0.0,
+    "abs_tol": 1e-13,
+    "ok": true
+   },
+   {
+    "name": "VD_2.2 cut u1+u2|u3 - Q",
+    "got": 0.0,
+    "want": 0.0,
+    "abs_tol": 1e-13,
+    "ok": true
+   },
+   {
+    "name": "VD_2.2 cut u1+u3|u2 - Q",
+    "got": 0.0,
+    "want": 0.0,
+    "abs_tol": 1e-13,
+    "ok": true
+   },
+   {
+    "name": "VD_2.2 cut u2|u1 - Q",
+    "got": 0.0,
+    "want": 0.0,
+    "abs_tol": 1e-13,
+    "ok": true
+   },
+   {
+    "name": "VD_2.2 cut u2|u3 - Q",
+    "got": 0.0,
+    "want": 0.0,
+    "abs_tol": 1e-13,
+    "ok": true
+   },
+   {
+    "name": "VD_2.2 cut u2|u1+u3 - Q",
+    "got": 0.0,
+    "want": 0.0,
+    "abs_tol": 1e-13,
+    "ok": true
+   },
+   {
+    "name": "VD_2.2 cut u2+u1|u3 - Q",
+    "got": 0.0,
+    "want": 0.0,
+    "abs_tol": 1e-13,
+    "ok": true
+   },
+   {
+    "name": "VD_2.2 cut u2+u3|u1 - Q",
+    "got": 0.0,
+    "want": 0.0,
+    "abs_tol": 1e-13,
+    "ok": true
+   },
+   {
+    "name": "VD_2.2 cut u3|u1 - Q",
+    "got": 0.0,
+    "want": 0.0,
+    "abs_tol": 1e-13,
+    "ok": true
+   },
+   {
+    "name": "VD_2.2 cut u3|u2 - Q",
+    "got": 0.0,
+    "want": 0.0,
+    "abs_tol": 1e-13,
+    "ok": true
+   },
+   {
+    "name": "VD_2.2 cut u3|u1+u2 - Q",
+    "got": 0.0,
+    "want": 0.0,
+    "abs_tol": 1e-13,
+    "ok": true
+   },
+   {
+    "name": "VD_2.2 cut u3+u1|u2 - Q",
+    "got": 0.0,
+    "want": 0.0,
+    "abs_tol": 1e-13,
+    "ok": true
+   },
+   {
+    "name": "VD_2.2 cut u3+u2|u1 - Q",
+    "got": 0.0,
+    "want": 0.0,
+    "abs_tol": 1e-13,
+    "ok": true
+   },
+   {
+    "name": "VD_2.2 lone u1 t0",
+    "got": 1.0000000000000002,
+    "want": 1.0,
+    "rel_tol": 1e-09,
+    "ok": true
+   },
+   {
+    "name": "VD_2.2 lone u1 tau_hi(0.01) P1",
+    "got": 0.020202707317419397,
+    "want": 0.020202707317519466,
+    "rel_tol": 1e-05,
+    "ok": true
+   },
+   {
+    "name": "VD_2.2 lone u1 tau_hi(0.01) P2",
+    "got": 0.02020270731751492,
+    "want": 0.020202707317519466,
+    "rel_tol": 1e-05,
+    "ok": true
+   },
+   {
+    "name": "VD_2.2 lone u1 tau_hi(0.02) P1",
+    "got": 0.04082199452013157,
+    "want": 0.040821994520255166,
+    "rel_tol": 1e-05,
+    "ok": true
+   },
+   {
+    "name": "VD_2.2 lone u1 tau_hi(0.02) P2",
+    "got": 0.04082199451895605,
+    "want": 0.040821994520255166,
+    "rel_tol": 1e-05,
+    "ok": true
+   },
+   {
+    "name": "VD_2.2 lone u1 tau_hi(0.05) P1",
+    "got": 0.10536051565526812,
+    "want": 0.10536051565782628,
+    "rel_tol": 1e-05,
+    "ok": true
+   },
+   {
+    "name": "VD_2.2 lone u1 tau_hi(0.05) P2",
+    "got": 0.10536051565363756,
+    "want": 0.10536051565782628,
+    "rel_tol": 1e-05,
+    "ok": true
+   },
+   {
+    "name": "VD_2.2 lone u1 tau_hi(0.1) P1",
+    "got": 0.22314355130753818,
+    "want": 0.2231435513142097,
+    "rel_tol": 1e-05,
+    "ok": true
+   },
+   {
+    "name": "VD_2.2 lone u1 tau_hi(0.1) P2",
+    "got": 0.22314355129984906,
+    "want": 0.2231435513142097,
+    "rel_tol": 1e-05,
+    "ok": true
+   },
+   {
+    "name": "VD_2.2 lone u1 tau_hi(0.2) P1",
+    "got": 0.5108256237318924,
+    "want": 0.5108256237659907,
+    "rel_tol": 1e-05,
+    "ok": true
+   },
+   {
+    "name": "VD_2.2 lone u1 tau_hi(0.2) P2",
+    "got": 0.5108256237453248,
+    "want": 0.5108256237659907,
+    "rel_tol": 1e-05,
+    "ok": true
+   },
+   {
+    "name": "VD_2.2 lone u2 t0",
+    "got": 0.45454545454545453,
+    "want": 0.45454545454545453,
+    "rel_tol": 1e-09,
+    "ok": true
+   },
+   {
+    "name": "VD_2.2 lone u2 tau_hi(0.01) P1",
+    "got": 0.00918304878068995,
+    "want": 0.009183048780690666,
+    "rel_tol": 1e-05,
+    "ok": true
+   },
+   {
+    "name": "VD_2.2 lone u2 tau_hi(0.01) P2",
+    "got": 0.009183048780588511,
+    "want": 0.009183048780690666,
+    "rel_tol": 1e-05,
+    "ok": true
+   },
+   {
+    "name": "VD_2.2 lone u2 tau_hi(0.02) P1",
+    "got": 0.018555452054456547,
+    "want": 0.01855545205466144,
+    "rel_tol": 1e-05,
+    "ok": true
+   },
+   {
+    "name": "VD_2.2 lone u2 tau_hi(0.02) P2",
+    "got": 0.01855545205459734,
+    "want": 0.01855545205466144,
+    "rel_tol": 1e-05,
+    "ok": true
+   },
+   {
+    "name": "VD_2.2 lone u2 tau_hi(0.05) P1",
+    "got": 0.0478911434802114,
+    "want": 0.04789114348083012,
+    "rel_tol": 1e-05,
+    "ok": true
+   },
+   {
+    "name": "VD_2.2 lone u2 tau_hi(0.05) P2",
+    "got": 0.04789114348042034,
+    "want": 0.04789114348083012,
+    "rel_tol": 1e-05,
+    "ok": true
+   },
+   {
+    "name": "VD_2.2 lone u2 tau_hi(0.1) P1",
+    "got": 0.1014288869599199,
+    "want": 0.10142888696100441,
+    "rel_tol": 1e-05,
+    "ok": true
+   },
+   {
+    "name": "VD_2.2 lone u2 tau_hi(0.1) P2",
+    "got": 0.1014288869588852,
+    "want": 0.10142888696100441,
+    "rel_tol": 1e-05,
+    "ok": true
+   },
+   {
+    "name": "VD_2.2 lone u2 tau_hi(0.2) P1",
+    "got": 0.2321934653460282,
+    "want": 0.23219346534817759,
+    "rel_tol": 1e-05,
+    "ok": true
+   },
+   {
+    "name": "VD_2.2 lone u2 tau_hi(0.2) P2",
+    "got": 0.23219346530205545,
+    "want": 0.23219346534817759,
+    "rel_tol": 1e-05,
+    "ok": true
+   },
+   {
+    "name": "VD_2.2 union t0",
+    "got": 0.4545454545454546,
+    "want": 0.45454545454545453,
+    "rel_tol": 1e-09,
+    "ok": true
+   },
+   {
+    "name": "VD_2.2 union D_k",
+    "got": 0.7884573603642694,
+    "want": 0.7884573603642703,
+    "rel_tol": 1e-09,
+    "ok": true
+   },
+   {
+    "name": "VD_30 cut u1|u2 - Q",
+    "got": 0.0,
+    "want": 0.0,
+    "abs_tol": 1e-13,
+    "ok": true
+   },
+   {
+    "name": "VD_30 cut u1|u3 - Q",
+    "got": 0.0,
+    "want": 0.0,
+    "abs_tol": 1e-13,
+    "ok": true
+   },
+   {
+    "name": "VD_30 cut u1|u2+u3 - Q",
+    "got": 0.0,
+    "want": 0.0,
+    "abs_tol": 1e-13,
+    "ok": true
+   },
+   {
+    "name": "VD_30 cut u1+u2|u3 - Q",
+    "got": 0.0,
+    "want": 0.0,
+    "abs_tol": 1e-13,
+    "ok": true
+   },
+   {
+    "name": "VD_30 cut u1+u3|u2 - Q",
+    "got": 0.0,
+    "want": 0.0,
+    "abs_tol": 1e-13,
+    "ok": true
+   },
+   {
+    "name": "VD_30 cut u2|u1 - Q",
+    "got": 0.0,
+    "want": 0.0,
+    "abs_tol": 1e-13,
+    "ok": true
+   },
+   {
+    "name": "VD_30 cut u2|u3 - Q",
+    "got": 0.0,
+    "want": 0.0,
+    "abs_tol": 1e-13,
+    "ok": true
+   },
+   {
+    "name": "VD_30 cut u2|u1+u3 - Q",
+    "got": 0.0,
+    "want": 0.0,
+    "abs_tol": 1e-13,
+    "ok": true
+   },
+   {
+    "name": "VD_30 cut u2+u1|u3 - Q",
+    "got": 0.0,
+    "want": 0.0,
+    "abs_tol": 1e-13,
+    "ok": true
+   },
+   {
+    "name": "VD_30 cut u2+u3|u1 - Q",
+    "got": 0.0,
+    "want": 0.0,
+    "abs_tol": 1e-13,
+    "ok": true
+   },
+   {
+    "name": "VD_30 cut u3|u1 - Q",
+    "got": 0.0,
+    "want": 0.0,
+    "abs_tol": 1e-13,
+    "ok": true
+   },
+   {
+    "name": "VD_30 cut u3|u2 - Q",
+    "got": 0.0,
+    "want": 0.0,
+    "abs_tol": 1e-13,
+    "ok": true
+   },
+   {
+    "name": "VD_30 cut u3|u1+u2 - Q",
+    "got": 0.0,
+    "want": 0.0,
+    "abs_tol": 1e-13,
+    "ok": true
+   },
+   {
+    "name": "VD_30 cut u3+u1|u2 - Q",
+    "got": 0.0,
+    "want": 0.0,
+    "abs_tol": 1e-13,
+    "ok": true
+   },
+   {
+    "name": "VD_30 cut u3+u2|u1 - Q",
+    "got": 0.0,
+    "want": 0.0,
+    "abs_tol": 1e-13,
+    "ok": true
+   },
+   {
+    "name": "VD_30 lone u1 t0",
+    "got": 1.0000000000000002,
+    "want": 1.0,
+    "rel_tol": 1e-09,
+    "ok": true
+   },
+   {
+    "name": "VD_30 lone u1 tau_hi(0.01) P1",
+    "got": 0.020202707317417978,
+    "want": 0.020202707317519466,
+    "rel_tol": 1e-05,
+    "ok": true
+   },
+   {
+    "name": "VD_30 lone u1 tau_hi(0.01) P2",
+    "got": 0.020202707317515556,
+    "want": 0.020202707317519466,
+    "rel_tol": 1e-05,
+    "ok": true
+   },
+   {
+    "name": "VD_30 lone u1 tau_hi(0.02) P1",
+    "got": 0.04082199452011683,
+    "want": 0.040821994520255166,
+    "rel_tol": 1e-05,
+    "ok": true
+   },
+   {
+    "name": "VD_30 lone u1 tau_hi(0.02) P2",
+    "got": 0.040821994518942854,
+    "want": 0.040821994520255166,
+    "rel_tol": 1e-05,
+    "ok": true
+   },
+   {
+    "name": "VD_30 lone u1 tau_hi(0.05) P1",
+    "got": 0.10536051565525081,
+    "want": 0.10536051565782628,
+    "rel_tol": 1e-05,
+    "ok": true
+   },
+   {
+    "name": "VD_30 lone u1 tau_hi(0.05) P2",
+    "got": 0.10536051565369277,
+    "want": 0.10536051565782628,
+    "rel_tol": 1e-05,
+    "ok": true
+   },
+   {
+    "name": "VD_30 lone u1 tau_hi(0.1) P1",
+    "got": 0.2231435513074882,
+    "want": 0.2231435513142097,
+    "rel_tol": 1e-05,
+    "ok": true
+   },
+   {
+    "name": "VD_30 lone u1 tau_hi(0.1) P2",
+    "got": 0.22314355129981522,
+    "want": 0.2231435513142097,
+    "rel_tol": 1e-05,
+    "ok": true
+   },
+   {
+    "name": "VD_30 lone u1 tau_hi(0.2) P1",
+    "got": 0.5108256237324323,
+    "want": 0.5108256237659907,
+    "rel_tol": 1e-05,
+    "ok": true
+   },
+   {
+    "name": "VD_30 lone u1 tau_hi(0.2) P2",
+    "got": 0.510825623745542,
+    "want": 0.5108256237659907,
+    "rel_tol": 1e-05,
+    "ok": true
+   },
+   {
+    "name": "VD_30 lone u2 t0",
+    "got": 0.03333333333333333,
+    "want": 0.03333333333333333,
+    "rel_tol": 1e-09,
+    "ok": true
+   },
+   {
+    "name": "VD_30 lone u2 tau_hi(0.01) P1",
+    "got": 0.0006734235772474534,
+    "want": 0.0006734235772506489,
+    "rel_tol": 1e-05,
+    "ok": true
+   },
+   {
+    "name": "VD_30 lone u2 tau_hi(0.01) P2",
+    "got": 0.0006734235772432756,
+    "want": 0.0006734235772506489,
+    "rel_tol": 1e-05,
+    "ok": true
+   },
+   {
+    "name": "VD_30 lone u2 tau_hi(0.02) P1",
+    "got": 0.0013607331506700713,
+    "want": 0.0013607331506751722,
+    "rel_tol": 1e-05,
+    "ok": true
+   },
+   {
+    "name": "VD_30 lone u2 tau_hi(0.02) P2",
+    "got": 0.0013607331506321064,
+    "want": 0.0013607331506751722,
+    "rel_tol": 1e-05,
+    "ok": true
+   },
+   {
+    "name": "VD_30 lone u2 tau_hi(0.05) P1",
+    "got": 0.0035120171885054887,
+    "want": 0.0035120171885942093,
+    "rel_tol": 1e-05,
+    "ok": true
+   },
+   {
+    "name": "VD_30 lone u2 tau_hi(0.05) P2",
+    "got": 0.0035120171882962025,
+    "want": 0.0035120171885942093,
+    "rel_tol": 1e-05,
+    "ok": true
+   },
+   {
+    "name": "VD_30 lone u2 tau_hi(0.1) P1",
+    "got": 0.007438118376937481,
+    "want": 0.007438118377140324,
+    "rel_tol": 1e-05,
+    "ok": true
+   },
+   {
+    "name": "VD_30 lone u2 tau_hi(0.1) P2",
+    "got": 0.007438118375995636,
+    "want": 0.007438118377140324,
+    "rel_tol": 1e-05,
+    "ok": true
+   },
+   {
+    "name": "VD_30 lone u2 tau_hi(0.2) P1",
+    "got": 0.01702752079109316,
+    "want": 0.017027520792199692,
+    "rel_tol": 1e-05,
+    "ok": true
+   },
+   {
+    "name": "VD_30 lone u2 tau_hi(0.2) P2",
+    "got": 0.017027520791699113,
+    "want": 0.017027520792199692,
+    "rel_tol": 1e-05,
+    "ok": true
+   },
+   {
+    "name": "VD_30 union t0",
+    "got": 0.03333333333333335,
+    "want": 0.03333333333333333,
+    "rel_tol": 1e-09,
+    "ok": true
+   },
+   {
+    "name": "VD_30 union D_k",
+    "got": 3.4011973816621466,
+    "want": 3.4011973816621555,
+    "rel_tol": 1e-09,
+    "ok": true
+   },
+   {
+    "name": "VD_200 cut u1|u2 - Q",
+    "got": 0.0,
+    "want": 0.0,
+    "abs_tol": 1e-13,
+    "ok": true
+   },
+   {
+    "name": "VD_200 cut u1|u3 - Q",
+    "got": 0.0,
+    "want": 0.0,
+    "abs_tol": 1e-13,
+    "ok": true
+   },
+   {
+    "name": "VD_200 cut u1|u2+u3 - Q",
+    "got": 0.0,
+    "want": 0.0,
+    "abs_tol": 1e-13,
+    "ok": true
+   },
+   {
+    "name": "VD_200 cut u1+u2|u3 - Q",
+    "got": 0.0,
+    "want": 0.0,
+    "abs_tol": 1e-13,
+    "ok": true
+   },
+   {
+    "name": "VD_200 cut u1+u3|u2 - Q",
+    "got": 0.0,
+    "want": 0.0,
+    "abs_tol": 1e-13,
+    "ok": true
+   },
+   {
+    "name": "VD_200 cut u2|u1 - Q",
+    "got": 0.0,
+    "want": 0.0,
+    "abs_tol": 1e-13,
+    "ok": true
+   },
+   {
+    "name": "VD_200 cut u2|u3 - Q",
+    "got": 0.0,
+    "want": 0.0,
+    "abs_tol": 1e-13,
+    "ok": true
+   },
+   {
+    "name": "VD_200 cut u2|u1+u3 - Q",
+    "got": 0.0,
+    "want": 0.0,
+    "abs_tol": 1e-13,
+    "ok": true
+   },
+   {
+    "name": "VD_200 cut u2+u1|u3 - Q",
+    "got": 0.0,
+    "want": 0.0,
+    "abs_tol": 1e-13,
+    "ok": true
+   },
+   {
+    "name": "VD_200 cut u2+u3|u1 - Q",
+    "got": 0.0,
+    "want": 0.0,
+    "abs_tol": 1e-13,
+    "ok": true
+   },
+   {
+    "name": "VD_200 cut u3|u1 - Q",
+    "got": 0.0,
+    "want": 0.0,
+    "abs_tol": 1e-13,
+    "ok": true
+   },
+   {
+    "name": "VD_200 cut u3|u2 - Q",
+    "got": 0.0,
+    "want": 0.0,
+    "abs_tol": 1e-13,
+    "ok": true
+   },
+   {
+    "name": "VD_200 cut u3|u1+u2 - Q",
+    "got": 0.0,
+    "want": 0.0,
+    "abs_tol": 1e-13,
+    "ok": true
+   },
+   {
+    "name": "VD_200 cut u3+u1|u2 - Q",
+    "got": 0.0,
+    "want": 0.0,
+    "abs_tol": 1e-13,
+    "ok": true
+   },
+   {
+    "name": "VD_200 cut u3+u2|u1 - Q",
+    "got": 0.0,
+    "want": 0.0,
+    "abs_tol": 1e-13,
+    "ok": true
+   },
+   {
+    "name": "VD_200 lone u1 t0",
+    "got": 1.0000000000000002,
+    "want": 1.0,
+    "rel_tol": 1e-09,
+    "ok": true
+   },
+   {
+    "name": "VD_200 lone u1 tau_hi(0.01) P1",
+    "got": 0.02020270731741928,
+    "want": 0.020202707317519466,
+    "rel_tol": 1e-05,
+    "ok": true
+   },
+   {
+    "name": "VD_200 lone u1 tau_hi(0.01) P2",
+    "got": 0.02020270731751413,
+    "want": 0.020202707317519466,
+    "rel_tol": 1e-05,
+    "ok": true
+   },
+   {
+    "name": "VD_200 lone u1 tau_hi(0.02) P1",
+    "got": 0.04082199452014034,
+    "want": 0.040821994520255166,
+    "rel_tol": 1e-05,
+    "ok": true
+   },
+   {
+    "name": "VD_200 lone u1 tau_hi(0.02) P2",
+    "got": 0.04082199451893593,
+    "want": 0.040821994520255166,
+    "rel_tol": 1e-05,
+    "ok": true
+   },
+   {
+    "name": "VD_200 lone u1 tau_hi(0.05) P1",
+    "got": 0.10536051565523856,
+    "want": 0.10536051565782628,
+    "rel_tol": 1e-05,
+    "ok": true
+   },
+   {
+    "name": "VD_200 lone u1 tau_hi(0.05) P2",
+    "got": 0.10536051565364023,
+    "want": 0.10536051565782628,
+    "rel_tol": 1e-05,
+    "ok": true
+   },
+   {
+    "name": "VD_200 lone u1 tau_hi(0.1) P1",
+    "got": 0.22314355130742022,
+    "want": 0.2231435513142097,
+    "rel_tol": 1e-05,
+    "ok": true
+   },
+   {
+    "name": "VD_200 lone u1 tau_hi(0.1) P2",
+    "got": 0.22314355129979932,
+    "want": 0.2231435513142097,
+    "rel_tol": 1e-05,
+    "ok": true
+   },
+   {
+    "name": "VD_200 lone u1 tau_hi(0.2) P1",
+    "got": 0.5108256237325802,
+    "want": 0.5108256237659907,
+    "rel_tol": 1e-05,
+    "ok": true
+   },
+   {
+    "name": "VD_200 lone u1 tau_hi(0.2) P2",
+    "got": 0.510825623745528,
+    "want": 0.5108256237659907,
+    "rel_tol": 1e-05,
+    "ok": true
+   },
+   {
+    "name": "VD_200 lone u2 t0",
+    "got": 0.005,
+    "want": 0.005,
+    "rel_tol": 1e-09,
+    "ok": true
+   },
+   {
+    "name": "VD_200 lone u2 tau_hi(0.01) P1",
+    "got": 0.00010101353658730768,
+    "want": 0.00010101353658759733,
+    "rel_tol": 1e-05,
+    "ok": true
+   },
+   {
+    "name": "VD_200 lone u2 tau_hi(0.01) P2",
+    "got": 0.00010101353658586914,
+    "want": 0.00010101353658759733,
+    "rel_tol": 1e-05,
+    "ok": true
+   },
+   {
+    "name": "VD_200 lone u2 tau_hi(0.02) P1",
+    "got": 0.0002041099726000285,
+    "want": 0.00020410997260127584,
+    "rel_tol": 1e-05,
+    "ok": true
+   },
+   {
+    "name": "VD_200 lone u2 tau_hi(0.02) P2",
+    "got": 0.00020410997260081782,
+    "want": 0.00020410997260127584,
+    "rel_tol": 1e-05,
+    "ok": true
+   },
+   {
+    "name": "VD_200 lone u2 tau_hi(0.05) P1",
+    "got": 0.0005268025782890788,
+    "want": 0.0005268025782891314,
+    "rel_tol": 1e-05,
+    "ok": true
+   },
+   {
+    "name": "VD_200 lone u2 tau_hi(0.05) P2",
+    "got": 0.0005268025782652887,
+    "want": 0.0005268025782891314,
+    "rel_tol": 1e-05,
+    "ok": true
+   },
+   {
+    "name": "VD_200 lone u2 tau_hi(0.1) P1",
+    "got": 0.0011157177565256627,
+    "want": 0.0011157177565710484,
+    "rel_tol": 1e-05,
+    "ok": true
+   },
+   {
+    "name": "VD_200 lone u2 tau_hi(0.1) P2",
+    "got": 0.0011157177564685985,
+    "want": 0.0011157177565710484,
+    "rel_tol": 1e-05,
+    "ok": true
+   },
+   {
+    "name": "VD_200 lone u2 tau_hi(0.2) P1",
+    "got": 0.0025541281188054188,
+    "want": 0.002554128118829954,
+    "rel_tol": 1e-05,
+    "ok": true
+   },
+   {
+    "name": "VD_200 lone u2 tau_hi(0.2) P2",
+    "got": 0.0025541281183298365,
+    "want": 0.002554128118829954,
+    "rel_tol": 1e-05,
+    "ok": true
+   },
+   {
+    "name": "VD_200 union t0",
+    "got": 0.005,
+    "want": 0.005,
+    "rel_tol": 1e-09,
+    "ok": true
+   },
+   {
+    "name": "VD_200 union D_k",
+    "got": 5.298317366548041,
+    "want": 5.298317366548036,
+    "rel_tol": 1e-09,
+    "ok": true
+   },
+   {
+    "name": "UE_0.5 cut u1+u2+u3|E - Q",
+    "got": 1.7772604101542652e-16,
+    "want": 0.0,
+    "abs_tol": 1e-13,
+    "ok": true
+   },
+   {
+    "name": "UE_0.5 cut E|u1+u2+u3 - Q",
+    "got": 1.7772604101542652e-16,
+    "want": 0.0,
+    "abs_tol": 1e-13,
+    "ok": true
+   },
+   {
+    "name": "UE_0.5 lone E t0",
+    "got": 1.0000000000000002,
+    "want": 1.0,
+    "rel_tol": 1e-09,
+    "ok": true
+   },
+   {
+    "name": "UE_0.5 lone E tau_hi(0.01) P1",
+    "got": 0.020202707317420188,
+    "want": 0.020202707317519466,
+    "rel_tol": 1e-05,
+    "ok": true
+   },
+   {
+    "name": "UE_0.5 lone E tau_hi(0.01) P2",
+    "got": 0.0202027073175124,
+    "want": 0.020202707317519466,
+    "rel_tol": 1e-05,
+    "ok": true
+   },
+   {
+    "name": "UE_0.5 lone E tau_hi(0.02) P1",
+    "got": 0.04082199452013987,
+    "want": 0.040821994520255166,
+    "rel_tol": 1e-05,
+    "ok": true
+   },
+   {
+    "name": "UE_0.5 lone E tau_hi(0.02) P2",
+    "got": 0.04082199451893742,
+    "want": 0.040821994520255166,
+    "rel_tol": 1e-05,
+    "ok": true
+   },
+   {
+    "name": "UE_0.5 lone E tau_hi(0.05) P1",
+    "got": 0.1053605156552139,
+    "want": 0.10536051565782628,
+    "rel_tol": 1e-05,
+    "ok": true
+   },
+   {
+    "name": "UE_0.5 lone E tau_hi(0.05) P2",
+    "got": 0.10536051565363003,
+    "want": 0.10536051565782628,
+    "rel_tol": 1e-05,
+    "ok": true
+   },
+   {
+    "name": "UE_0.5 lone E tau_hi(0.1) P1",
+    "got": 0.22314355130731423,
+    "want": 0.2231435513142097,
+    "rel_tol": 1e-05,
+    "ok": true
+   },
+   {
+    "name": "UE_0.5 lone E tau_hi(0.1) P2",
+    "got": 0.22314355129963506,
+    "want": 0.2231435513142097,
+    "rel_tol": 1e-05,
+    "ok": true
+   },
+   {
+    "name": "UE_0.5 lone E tau_hi(0.2) P1",
+    "got": 0.5108256237333176,
+    "want": 0.5108256237659907,
+    "rel_tol": 1e-05,
+    "ok": true
+   },
+   {
+    "name": "UE_0.5 lone E tau_hi(0.2) P2",
+    "got": 0.5108256237435577,
+    "want": 0.5108256237659907,
+    "rel_tol": 1e-05,
+    "ok": true
+   },
+   {
+    "name": "UE_0.01 cut u1+u2+u3|E - Q",
+    "got": 2.2107970435310082e-16,
+    "want": 0.0,
+    "abs_tol": 1e-13,
+    "ok": true
+   },
+   {
+    "name": "UE_0.01 cut E|u1+u2+u3 - Q",
+    "got": 2.2107970435310082e-16,
+    "want": 0.0,
+    "abs_tol": 1e-13,
+    "ok": true
+   },
+   {
+    "name": "UE_0.01 lone E t0",
+    "got": 50.00000000000001,
+    "want": 50.0,
+    "rel_tol": 1e-09,
+    "ok": true
+   },
+   {
+    "name": "UE_0.01 lone E tau_hi(0.01) P1",
+    "got": 1.0101353658777514,
+    "want": 1.0101353658759733,
+    "rel_tol": 1e-05,
+    "ok": true
+   },
+   {
+    "name": "UE_0.01 lone E tau_hi(0.01) P2",
+    "got": 1.0101353658590442,
+    "want": 1.0101353658759733,
+    "rel_tol": 1e-05,
+    "ok": true
+   },
+   {
+    "name": "UE_0.01 lone E tau_hi(0.02) P1",
+    "got": 2.04109972597958,
+    "want": 2.0410997260127584,
+    "rel_tol": 1e-05,
+    "ok": true
+   },
+   {
+    "name": "UE_0.01 lone E tau_hi(0.02) P2",
+    "got": 2.0410997259904593,
+    "want": 2.0410997260127584,
+    "rel_tol": 1e-05,
+    "ok": true
+   },
+   {
+    "name": "UE_0.01 lone E tau_hi(0.05) P1",
+    "got": 5.268025783096498,
+    "want": 5.268025782891314,
+    "rel_tol": 1e-05,
+    "ok": true
+   },
+   {
+    "name": "UE_0.01 lone E tau_hi(0.05) P2",
+    "got": 5.268025782515645,
+    "want": 5.268025782891314,
+    "rel_tol": 1e-05,
+    "ok": true
+   },
+   {
+    "name": "UE_0.01 lone E tau_hi(0.1) P1",
+    "got": 11.157177565536017,
+    "want": 11.157177565710485,
+    "rel_tol": 1e-05,
+    "ok": true
+   },
+   {
+    "name": "UE_0.01 lone E tau_hi(0.1) P2",
+    "got": 11.157177563329157,
+    "want": 11.157177565710485,
+    "rel_tol": 1e-05,
+    "ok": true
+   },
+   {
+    "name": "UE_0.01 lone E tau_hi(0.2) P1",
+    "got": 25.541281187689894,
+    "want": 25.541281188299536,
+    "rel_tol": 1e-05,
+    "ok": true
+   },
+   {
+    "name": "UE_0.01 lone E tau_hi(0.2) P2",
+    "got": 25.541281190192766,
+    "want": 25.541281188299536,
+    "rel_tol": 1e-05,
+    "ok": true
+   },
+   {
+    "name": "UE_0.0005 cut u1+u2+u3|E - Q",
+    "got": 3.3319535690702624e-16,
+    "want": 0.0,
+    "abs_tol": 1e-13,
+    "ok": true
+   },
+   {
+    "name": "UE_0.0005 cut E|u1+u2+u3 - Q",
+    "got": 3.3319535690702624e-16,
+    "want": 0.0,
+    "abs_tol": 1e-13,
+    "ok": true
+   },
+   {
+    "name": "UE_0.0005 lone E t0",
+    "got": 999.9999999999995,
+    "want": 1000.0,
+    "rel_tol": 1e-09,
+    "ok": true
+   },
+   {
+    "name": "UE_0.0005 lone E tau_hi(0.01) P1",
+    "got": 20.202707316471056,
+    "want": 20.202707317519465,
+    "rel_tol": 1e-05,
+    "ok": true
+   },
+   {
+    "name": "UE_0.0005 lone E tau_hi(0.01) P2",
+    "got": 20.202707317618792,
+    "want": 20.202707317519465,
+    "rel_tol": 1e-05,
+    "ok": true
+   },
+   {
+    "name": "UE_0.0005 lone E tau_hi(0.02) P1",
+    "got": 40.821994517681404,
+    "want": 40.82199452025517,
+    "rel_tol": 1e-05,
+    "ok": true
+   },
+   {
+    "name": "UE_0.0005 lone E tau_hi(0.02) P2",
+    "got": 40.82199451070749,
+    "want": 40.82199452025517,
+    "rel_tol": 1e-05,
+    "ok": true
+   },
+   {
+    "name": "UE_0.0005 lone E tau_hi(0.05) P1",
+    "got": 105.36051569576027,
+    "want": 105.36051565782628,
+    "rel_tol": 1e-05,
+    "ok": true
+   },
+   {
+    "name": "UE_0.0005 lone E tau_hi(0.05) P2",
+    "got": 105.36051569332675,
+    "want": 105.36051565782628,
+    "rel_tol": 1e-05,
+    "ok": true
+   },
+   {
+    "name": "UE_0.0005 lone E tau_hi(0.1) P1",
+    "got": 223.14355155513167,
+    "want": 223.1435513142097,
+    "rel_tol": 1e-05,
+    "ok": true
+   },
+   {
+    "name": "UE_0.0005 lone E tau_hi(0.1) P2",
+    "got": 223.14355139204957,
+    "want": 223.1435513142097,
+    "rel_tol": 1e-05,
+    "ok": true
+   },
+   {
+    "name": "UE_0.0005 lone E tau_hi(0.2) P1",
+    "got": 510.8256246675156,
+    "want": 510.8256237659907,
+    "rel_tol": 1e-05,
+    "ok": true
+   },
+   {
+    "name": "UE_0.0005 lone E tau_hi(0.2) P2",
+    "got": 510.8256253058599,
+    "want": 510.8256237659907,
+    "rel_tol": 1e-05,
+    "ok": true
+   }
+  ],
+  "all_ok": true
+ },
+ "surrogate": {
+  "provenance": {
+   "engine_sha256": "7a3def781ffaedf4335d8b5cbec3ade1c40f10f2481635a84158db6e7266128e",
+   "numpy": "2.5.3",
+   "time": "2026-12-06T16:54:52Z"
+  },
+  "cases": [
+   {
+    "case": "VDc",
+    "params": {
+     "rho": 200.0,
+     "k_slow": 0.5,
+     "Jc": 0.5
+    },
+    "tau_hi_005": 0.13410838054849653,
+    "splits": {
+     "u1|u2+u3": {
+      "max_abs_delta": 0.23949452867900245,
+      "delta_range": [
+       0.22717317198299947,
+       0.23949452867900245
+      ],
+      "eta": 1.4447554264052087e-11,
+      "cut_minus_Q": 0.18807099918355488,
+      "coupled_split": true,
+      "ok": true
+     },
+     "u1+u2|u3": {
+      "max_abs_delta": 2.6645352591003757e-15,
+      "delta_range": [
+       -2.6645352591003757e-15,
+       8.881784197001252e-16
+      ],
+      "eta": 1.6298074001497298e-13,
+      "cut_minus_Q": 1.1509431490934297e-16,
+      "coupled_split": false,
+      "ok": true
+     },
+     "u1+u3|u2": {
+      "max_abs_delta": 0.23949452867900245,
+      "delta_range": [
+       0.22717317198299947,
+       0.23949452867900245
+      ],
+      "eta": 1.4447554264052087e-11,
+      "cut_minus_Q": 0.18807099918355488,
+      "coupled_split": true,
+      "ok": true
+     }
+    },
+    "alive": true
+   },
+   {
+    "case": "UEc",
+    "params": {
+     "r_E": 0.01,
+     "J": 1.0,
+     "T_lo": 0.6,
+     "T_hi": 0.9
+    },
+    "tau_hi_005": 7.805809806967423,
+    "splits": {
+     "U|E": {
+      "max_abs_delta": 0.03145847013683989,
+      "delta_range": [
+       0.003633861177883446,
+       0.03145847013683989
+      ],
+      "eta": 3.966826866985684e-11,
+      "cut_minus_Q": 0.0077185376418930154,
+      "coupled_split": true,
+      "ok": true
+     }
+    },
+    "alive": true
+   }
+  ],
+  "all_alive": true
+ },
+ "sec": 3.2305221557617188
+}

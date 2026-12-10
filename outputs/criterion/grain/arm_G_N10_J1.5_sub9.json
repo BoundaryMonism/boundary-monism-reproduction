@@ -1,0 +1,1222 @@
+{
+ "arm": "G_N10_J1.5:sub9",
+ "params": {
+  "N": 10,
+  "J": 1.5,
+  "T": 1.0,
+  "pattern": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "dynamics": "Glauber"
+ },
+ "n_states": 1024,
+ "provenance": {
+  "engine_sha256": "7a3def781ffaedf4335d8b5cbec3ade1c40f10f2481635a84158db6e7266128e",
+  "numpy": "2.5.3",
+  "time": "2026-12-06T18:46:24Z",
+  "driver_sha256": "8d10858a48c38b1478437c580f6c98be6105dbbccb6b190e3809fabf52739c63",
+  "analytic_sha256": "242dfb96153e9af9b4f5fdebe9883c974dddc9c71b9dd36eab7ec0d95357b147"
+ },
+ "items": {
+  "sub9|m9": {
+   "label": "m9",
+   "region": "s1+s2+s3+s4+s5+s6+s7+s8+s9",
+   "summary": {
+    "region": "s1+s2+s3+s4+s5+s6+s7+s8+s9",
+    "atoms": [
+     "s1",
+     "s2",
+     "s3",
+     "s4",
+     "s5",
+     "s6",
+     "s7",
+     "s8",
+     "s9"
+    ],
+    "env": [
+     "s10"
+    ],
+    "parents": [
+     "s10"
+    ],
+    "t0": 1.1226217265075282,
+    "t_mix": 1.1226217265075282,
+    "eps_star": 0.09599671682136397,
+    "window": {
+     "t_L": 15.428548871202304,
+     "t_f": 1.761054438970527,
+     "D_k": 2.170306873311214,
+     "score": 0.9622313549271042
+    },
+    "P_e": 0.4604210014086355,
+    "mass_r": [
+     0.5000000000000007,
+     0.4999999999999993
+    ],
+    "mass_pi": 0.5,
+    "TV": {
+     "-": 0.07915799718272759,
+     "s10": 0.0
+    },
+    "Qr_minus_Q": 0.43702664394300494,
+    "cut_minus_Q": {
+     "s1|s2+s3+s4+s5+s6+s7+s8+s9": 0.12553856508182148,
+     "s1+s2|s3+s4+s5+s6+s7+s8+s9": 0.2535518573594068,
+     "s1+s2+s3|s4+s5+s6+s7+s8+s9": 0.35943485172829154,
+     "s1+s2+s3+s4|s5+s6+s7+s8+s9": 0.41199739290679777
+    }
+   },
+   "grid": {
+    "0.01": {
+     "eps": 0.01,
+     "tau_hi": 0.07353351162827688,
+     "t0": 1.1226217265075282,
+     "P_e": 0.4604210014086355,
+     "mass_r": [
+      0.5000000000000007,
+      0.4999999999999993
+     ],
+     "TV0": 0.07915799718272759,
+     "D_k": 2.170306873311214,
+     "floor": true,
+     "nondeg": true,
+     "margin": 1.8213311928547058,
+     "held": false,
+     "edge_margin": -1.8213311928547058,
+     "admitted": false,
+     "why": "tau_hi < t0",
+     "eta": 6.787459483348357e-12,
+     "P2_admitted": false,
+     "P2_why": "tau_hi < t0",
+     "decided": true,
+     "blocked": false
+    },
+    "0.02": {
+     "eps": 0.02,
+     "tau_hi": 0.17798324222786596,
+     "t0": 1.1226217265075282,
+     "P_e": 0.4604210014086355,
+     "mass_r": [
+      0.5000000000000007,
+      0.4999999999999993
+     ],
+     "TV0": 0.07915799718272759,
+     "D_k": 2.170306873311214,
+     "floor": true,
+     "nondeg": true,
+     "margin": 1.12818401229476,
+     "held": false,
+     "edge_margin": -1.12818401229476,
+     "admitted": false,
+     "why": "tau_hi < t0",
+     "eta": 6.787459483348357e-12,
+     "P2_admitted": false,
+     "P2_why": "tau_hi < t0",
+     "decided": true,
+     "blocked": false
+    },
+    "0.05": {
+     "eps": 0.05,
+     "tau_hi": 0.7760952914860967,
+     "t0": 1.1226217265075282,
+     "P_e": 0.4604210014086355,
+     "mass_r": [
+      0.5000000000000007,
+      0.4999999999999993
+     ],
+     "TV0": 0.07915799718272759,
+     "D_k": 2.170306873311214,
+     "floor": true,
+     "nondeg": true,
+     "margin": 0.21189328042060485,
+     "held": false,
+     "edge_margin": -0.21189328042060485,
+     "admitted": false,
+     "why": "tau_hi < t0",
+     "eta": 6.787459483348357e-12,
+     "P2_admitted": false,
+     "P2_why": "tau_hi < t0",
+     "decided": true,
+     "blocked": false
+    },
+    "0.1": {
+     "eps": 0.1,
+     "tau_hi": 2.5224166303441504,
+     "t0": 1.1226217265075282,
+     "P_e": 0.4604210014086355,
+     "mass_r": [
+      0.5000000000000007,
+      0.4999999999999993
+     ],
+     "TV0": 0.07915799718272759,
+     "D_k": 2.170306873311214,
+     "floor": true,
+     "nondeg": true,
+     "margin": 0.12802740876401575,
+     "held": false,
+     "edge_margin": 0.4812539001393401,
+     "n_spans": 10,
+     "dlaw": [
+      0.08236860518936195,
+      0.22333758856834063
+     ],
+     "own_return": false,
+     "tau_lo_by": {
+      "a:-": 1.8951289484178435,
+      "b:-": 1.722844498561676
+     },
+     "gaps_top": {
+      "-": -0.07543643245530651,
+      "s10": 0.2741049507951221
+     },
+     "band": [
+      1.722844498561676,
+      2.5224166303441504
+     ],
+     "placement": "b",
+     "F": [],
+     "conditions": [],
+     "delta": [
+      0.2684085773762481,
+      0.31710633133705324
+     ],
+     "interaction": true,
+     "admitted": false,
+     "why": "own return",
+     "eta": 1.3799741349629358e-09,
+     "P2_admitted": false,
+     "P2_why": "own return",
+     "decided": true,
+     "blocked": false
+    },
+    "0.2": {
+     "eps": 0.2,
+     "tau_hi": 7.419631791212752,
+     "t0": 1.1226217265075282,
+     "P_e": 0.4604210014086355,
+     "mass_r": [
+      0.5000000000000007,
+      0.4999999999999993
+     ],
+     "TV0": 0.07915799718272759,
+     "D_k": 2.170306873311214,
+     "floor": true,
+     "nondeg": true,
+     "margin": 0.1816422901686952,
+     "held": false,
+     "edge_margin": 1.1744010806992857,
+     "n_spans": 12,
+     "dlaw": [
+      0.08236860518936195,
+      0.36396384696264983
+     ],
+     "own_return": false,
+     "tau_lo_by": {
+      "a:-": 1.1226217265075282,
+      "b:-": 4.293768397692565
+     },
+     "gaps_top": {
+      "-": 0.006997412503802369,
+      "s10": 0.5548659638740345
+     },
+     "band": [
+      1.1226217265075282,
+      7.419631791212752
+     ],
+     "placement": "a",
+     "F": [],
+     "conditions": [],
+     "delta": [
+      0.20839890311553777,
+      0.36708515280599197
+     ],
+     "interaction": true,
+     "admitted": false,
+     "why": "own return",
+     "eta": 1.542364458373413e-09,
+     "P2_admitted": false,
+     "P2_why": "own return",
+     "decided": true,
+     "blocked": false
+    }
+   },
+   "scan": [
+    [
+     0.005,
+     false,
+     "tau_hi < t0",
+     true
+    ],
+    [
+     0.005146869448282714,
+     false,
+     "tau_hi < t0",
+     true
+    ],
+    [
+     0.005298053023533204,
+     false,
+     "tau_hi < t0",
+     true
+    ],
+    [
+     0.005453677448440987,
+     false,
+     "tau_hi < t0",
+     true
+    ],
+    [
+     0.00561387316803387,
+     false,
+     "tau_hi < t0",
+     true
+    ],
+    [
+     0.005778774459017525,
+     false,
+     "tau_hi < t0",
+     true
+    ],
+    [
+     0.005948519542326755,
+     false,
+     "tau_hi < t0",
+     true
+    ],
+    [
+     0.006123250698982857,
+     false,
+     "tau_hi < t0",
+     true
+    ],
+    [
+     0.006303114389354129,
+     false,
+     "tau_hi < t0",
+     true
+    ],
+    [
+     0.006488261375919586,
+     false,
+     "tau_hi < t0",
+     true
+    ],
+    [
+     0.006678846849638658,
+     false,
+     "tau_hi < t0",
+     true
+    ],
+    [
+     0.006875030560032901,
+     false,
+     "tau_hi < t0",
+     true
+    ],
+    [
+     0.007076976949088668,
+     false,
+     "tau_hi < t0",
+     true
+    ],
+    [
+     0.007284855289093098,
+     false,
+     "tau_hi < t0",
+     true
+    ],
+    [
+     0.007498839824518802,
+     false,
+     "tau_hi < t0",
+     true
+    ],
+    [
+     0.007719109918076316,
+     false,
+     "tau_hi < t0",
+     true
+    ],
+    [
+     0.007945850201056617,
+     false,
+     "tau_hi < t0",
+     true
+    ],
+    [
+     0.008179250728089874,
+     false,
+     "tau_hi < t0",
+     true
+    ],
+    [
+     0.008419507136449985,
+     false,
+     "tau_hi < t0",
+     true
+    ],
+    [
+     0.008666820810038552,
+     false,
+     "tau_hi < t0",
+     true
+    ],
+    [
+     0.008921399048185655,
+     false,
+     "tau_hi < t0",
+     true
+    ],
+    [
+     0.00918345523940905,
+     false,
+     "tau_hi < t0",
+     true
+    ],
+    [
+     0.009453209040277253,
+     false,
+     "tau_hi < t0",
+     true
+    ],
+    [
+     0.009730886559526601,
+     false,
+     "tau_hi < t0",
+     true
+    ],
+    [
+     0.010016720547586474,
+     false,
+     "tau_hi < t0",
+     true
+    ],
+    [
+     0.010310950591671706,
+     false,
+     "tau_hi < t0",
+     true
+    ],
+    [
+     0.010613823316605538,
+     false,
+     "tau_hi < t0",
+     true
+    ],
+    [
+     0.010925592591541558,
+     false,
+     "tau_hi < t0",
+     true
+    ],
+    [
+     0.01124651974275785,
+     false,
+     "tau_hi < t0",
+     true
+    ],
+    [
+     0.011576873772701751,
+     false,
+     "tau_hi < t0",
+     true
+    ],
+    [
+     0.01191693158546882,
+     false,
+     "tau_hi < t0",
+     true
+    ],
+    [
+     0.01226697821890496,
+     false,
+     "tau_hi < t0",
+     true
+    ],
+    [
+     0.012627307083526298,
+     false,
+     "tau_hi < t0",
+     true
+    ],
+    [
+     0.012998220208457083,
+     false,
+     "tau_hi < t0",
+     true
+    ],
+    [
+     0.013380028494591748,
+     false,
+     "tau_hi < t0",
+     true
+    ],
+    [
+     0.013773051975193296,
+     false,
+     "tau_hi < t0",
+     true
+    ],
+    [
+     0.014177620084146463,
+     false,
+     "tau_hi < t0",
+     true
+    ],
+    [
+     0.01459407193209057,
+     false,
+     "tau_hi < t0",
+     true
+    ],
+    [
+     0.015022756590663449,
+     false,
+     "tau_hi < t0",
+     true
+    ],
+    [
+     0.01546403338509471,
+     false,
+     "tau_hi < t0",
+     true
+    ],
+    [
+     0.015918272195393587,
+     false,
+     "tau_hi < t0",
+     true
+    ],
+    [
+     0.016385853766383896,
+     false,
+     "tau_hi < t0",
+     true
+    ],
+    [
+     0.016867170026845908,
+     false,
+     "tau_hi < t0",
+     true
+    ],
+    [
+     0.017362624418032636,
+     false,
+     "tau_hi < t0",
+     true
+    ],
+    [
+     0.017872632231835935,
+     false,
+     "tau_hi < t0",
+     true
+    ],
+    [
+     0.01839762095888586,
+     false,
+     "tau_hi < t0",
+     true
+    ],
+    [
+     0.018938030646875076,
+     false,
+     "tau_hi < t0",
+     true
+    ],
+    [
+     0.019494314269408626,
+     false,
+     "tau_hi < t0",
+     true
+    ],
+    [
+     0.020066938105688208,
+     false,
+     "tau_hi < t0",
+     true
+    ],
+    [
+     0.02065638213134938,
+     false,
+     "tau_hi < t0",
+     true
+    ],
+    [
+     0.021263140420779026,
+     false,
+     "tau_hi < t0",
+     true
+    ],
+    [
+     0.02188772156125057,
+     false,
+     "tau_hi < t0",
+     true
+    ],
+    [
+     0.02253064907922389,
+     false,
+     "tau_hi < t0",
+     true
+    ],
+    [
+     0.02319246187916732,
+     false,
+     "tau_hi < t0",
+     true
+    ],
+    [
+     0.02387371469526956,
+     false,
+     "tau_hi < t0",
+     true
+    ],
+    [
+     0.0245749785564202,
+     false,
+     "tau_hi < t0",
+     true
+    ],
+    [
+     0.025296841264848408,
+     false,
+     "tau_hi < t0",
+     true
+    ],
+    [
+     0.026039907888821164,
+     false,
+     "tau_hi < t0",
+     true
+    ],
+    [
+     0.02680480126981394,
+     false,
+     "tau_hi < t0",
+     true
+    ],
+    [
+     0.02759216254457902,
+     false,
+     "tau_hi < t0",
+     true
+    ],
+    [
+     0.0284026516825489,
+     false,
+     "tau_hi < t0",
+     true
+    ],
+    [
+     0.02923694803902533,
+     false,
+     "tau_hi < t0",
+     true
+    ],
+    [
+     0.030095750924617744,
+     false,
+     "tau_hi < t0",
+     true
+    ],
+    [
+     0.03097978019140827,
+     false,
+     "tau_hi < t0",
+     true
+    ],
+    [
+     0.03188977683633467,
+     false,
+     "tau_hi < t0",
+     true
+    ],
+    [
+     0.032826503622296964,
+     false,
+     "tau_hi < t0",
+     true
+    ],
+    [
+     0.033790745717508425,
+     false,
+     "tau_hi < t0",
+     true
+    ],
+    [
+     0.03478331135362682,
+     false,
+     "tau_hi < t0",
+     true
+    ],
+    [
+     0.035805032503217454,
+     false,
+     "tau_hi < t0",
+     true
+    ],
+    [
+     0.03685676557711592,
+     false,
+     "tau_hi < t0",
+     true
+    ],
+    [
+     0.037939392142275194,
+     false,
+     "tau_hi < t0",
+     true
+    ],
+    [
+     0.0390538196606987,
+     false,
+     "tau_hi < t0",
+     true
+    ],
+    [
+     0.040200982250078614,
+     false,
+     "tau_hi < t0",
+     true
+    ],
+    [
+     0.04138184146677709,
+     false,
+     "tau_hi < t0",
+     true
+    ],
+    [
+     0.04259738711180676,
+     false,
+     "tau_hi < t0",
+     true
+    ],
+    [
+     0.04384863806048602,
+     false,
+     "tau_hi < t0",
+     true
+    ],
+    [
+     0.04513664311646445,
+     false,
+     "tau_hi < t0",
+     true
+    ],
+    [
+     0.04646248189083427,
+     false,
+     "tau_hi < t0",
+     true
+    ],
+    [
+     0.04782726570706476,
+     false,
+     "tau_hi < t0",
+     true
+    ],
+    [
+     0.049232138532518246,
+     false,
+     "tau_hi < t0",
+     true
+    ],
+    [
+     0.0506782779373281,
+     false,
+     "tau_hi < t0",
+     true
+    ],
+    [
+     0.052166896081442794,
+     false,
+     "tau_hi < t0",
+     true
+    ],
+    [
+     0.05369924073066347,
+     false,
+     "tau_hi < t0",
+     true
+    ],
+    [
+     0.05527659630252612,
+     false,
+     "tau_hi < t0",
+     true
+    ],
+    [
+     0.056900284942905825,
+     false,
+     "tau_hi < t0",
+     true
+    ],
+    [
+     0.0585716676342446,
+     false,
+     "tau_hi < t0",
+     true
+    ],
+    [
+     0.06029214533633264,
+     false,
+     "tau_hi < t0",
+     true
+    ],
+    [
+     0.06206316016059833,
+     false,
+     "band empty; own return",
+     true
+    ],
+    [
+     0.06388619657889213,
+     false,
+     "band empty; own return",
+     true
+    ],
+    [
+     0.06576278266777673,
+     false,
+     "band empty; own return",
+     true
+    ],
+    [
+     0.06769449138936726,
+     false,
+     "band empty; own return",
+     true
+    ],
+    [
+     0.06968294190979434,
+     false,
+     "band empty; own return",
+     true
+    ],
+    [
+     0.07172980095639597,
+     false,
+     "band empty; own return",
+     true
+    ],
+    [
+     0.07383678421477494,
+     false,
+     "band empty; own return",
+     true
+    ],
+    [
+     0.07600565776689376,
+     false,
+     "band empty; own return",
+     true
+    ],
+    [
+     0.07823823957141147,
+     false,
+     "band empty; own return",
+     true
+    ],
+    [
+     0.0805364009875043,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.08290206834344639,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.08533722455126597,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.08784391076883054,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.09042422811075337,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.09308033940955678,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.09581447102856666,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.09862891472805987,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.10152602958622649,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.10450824397655929,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.10757805760332581,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.11073804359683119,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.11399085067022596,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.11733920533966873,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.1207859142097026,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.12433386632576314,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.12798603559578747,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.1317454832829566,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.1356153605716581,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.13959891120882234,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.14369947422284385,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.147920486722369,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.15226548677729398,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.1567381163843901,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.16134212452003957,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.16608137028264353,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.17095982612733338,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.17598158119569954,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.181150844743326,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.1864719496680061,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.19194935614159456,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.19758765534854233,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.20339157333424546,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.20936597496643627,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.21551586801293504,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.22184640733918107,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.2283628992290628,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.23507080583266554,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.24197574974466904,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.24908351871722823,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.25640007051129166,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.26393153789042023,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.27168423376129525,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.279664656465222,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.28787949522506656,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.296335635752189,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.3050401660180755,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.314000382195504,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.32322379477422725,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.3327181348562945,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.34249136063629426,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.35255166407194405,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.36290747775062415,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.37356748195760536,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.38454061195190087,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.39583606545583555,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.4074633103646156,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.41943209268235554,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.4317524446912202,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.4444346933605228,
+     false,
+     "interaction",
+     true
+    ],
+    [
+     0.4574894690028346,
+     false,
+     "interaction",
+     true
+    ],
+    [
+     0.4709277141843543,
+     false,
+     "interaction",
+     true
+    ],
+    [
+     0.48476069289701385,
+     false,
+     "interaction",
+     true
+    ],
+    [
+     0.499,
+     false,
+     "interaction",
+     true
+    ]
+   ],
+   "eps_min_scan": null,
+   "eps_max_scan": null,
+   "sec": 505.06125116348267
+  }
+ },
+ "sec_prefill": 94.86502313613892,
+ "sec": 600.4074454307556
+}

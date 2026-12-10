@@ -10,17 +10,21 @@ class Claims:
     def __init__(self, slice_name):
         self.slice = slice_name; self.items = []
 
-    def add(self, claim, where, got, paper, ok, how):
-        self.items.append(dict(slice=self.slice, claim=claim, where=where, got=got, paper=paper, ok=bool(ok), how=how))
+    def add(self, claim, where, got, paper, ok, how, known=None):
+        """known: for a claim whose stored or recomputed value differs from the paper's printed value, the explanation.
+        Such a claim prints as DIFF with the explanation and does not fail the run; it is listed in the summary."""
+        it = dict(slice=self.slice, claim=claim, where=where, got=got, paper=paper, ok=bool(ok), how=how)
+        if known and not ok: it['known'] = known
+        self.items.append(it)
 
-    def num(self, claim, where, got, paper, how, digits=None, tol=None):
+    def num(self, claim, where, got, paper, how, digits=None, tol=None, known=None):
         """got against a printed paper value: equal after rounding to the paper's printed digits (or within tol)."""
         if tol is None:
             d = digits if digits is not None else _decimals(paper)
             ok = got is not None and round(got, d) == round(float(paper), d)
         else:
             ok = got is not None and abs(got - float(paper)) <= tol
-        self.add(claim, where, _fmt(got), paper, ok, how)
+        self.add(claim, where, _fmt(got), paper, ok, how, known=known)
 
 
 def _decimals(p):

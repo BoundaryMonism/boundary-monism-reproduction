@@ -9,6 +9,9 @@ outputs use (outputs/ID_MAP.md gives their meaning):
                         parts B, R, Y, Sg, I
   regfull:ARM:REGION    the regulator's regions that hold the disturbance (part D), ARM in design, err_lo, oracle
   ports:ARM:REGION      published-rule ports, ARM in bog, sh, rb, aif, hgf, pd, bog_yblind
+  toy:WHICH:REGION      the minimal subject model (WHICH = toy) and its variant (WHICH = variant): own return and
+                        interaction re-decided under both readings from per-value keeps on the stored candidate spans
+  bb:SETTING:LABEL      two objects in a bowl: the same re-decision for every region of LABEL with a stored band
 
 run_unit() runs engine.evaluate once and returns the rows of both readings ('CR2', the criterion; 'CR', the earlier
 reading through the larger leak). Stored inputs (stationary laws where the original run stored them, band tops, rule
@@ -17,13 +20,14 @@ cut short resumes where it stopped.
 
     python -m bmcrit.units UNIT OUTDIR
 """
-import sys, os, json, time, hashlib, platform
+import sys, os, json, math, time, itertools, hashlib, platform
 import numpy as np
 
 from . import engine as E
 from .paths import outputs
 
-FAMILIES = ('redund', 'two', 'loopv2', 'regfull', 'ports')
+FAMILIES = ('redund', 'two', 'loopv2', 'regfull', 'ports', 'toy', 'bb')
+FULL = ('redund', 'two', 'loopv2', 'regfull', 'ports')
 
 
 def jdump(obj, path):
@@ -71,7 +75,10 @@ def setup(fam, arm):
         spec = dict(loop.ARMS[arm])
         if spec['sig'] == 'oracle': spec['pu_table'] = inp['arms'][arm]['pu_table']
         Q, G, inf = loop.build(spec)
-        return C, LA, Q, G, inf['lab'], None, thi_clean(inp['arms'][arm]['tau_hi']), list(loop.EPS)
+        # band tops: the region-set run's inputs; the regulator run's selection for the one-regime worlds
+        thi = inp['arms'][arm]['tau_hi'] if fam == 'regfull' or arm in inp['arms'] else \
+            json.load(open(outputs('self-record', 'regulator', 'run', arm + '.crit.json')))['tau_hi']
+        return C, LA, Q, G, inf['lab'], None, thi_clean(thi), list(loop.EPS)
     if fam == 'ports':
         from .regulator import loop, crit as C
         from .ports import rloop
@@ -106,6 +113,126 @@ def run_unit(unit, ckpt_dir=None, log=print, chain=None):
     return res
 
 
+# --------------------------------------------------------------------------------------------- re-decision units
+def redecide(kq, kr, cuts, grids, bands, eps):
+    """own return on Gamma0 and interaction on the stored band, both readings, from per-value keeps."""
+    out = {}
+    for r in E.RULES:
+        out[r] = {}
+        for e in eps:
+            g = grids.get(str(e))
+            if not g: continue
+            tol = math.log(1 + e)
+            d = E.loss(r, kq[str(e)], kr[str(e)]); row = dict(dlaw=[float(d.min()), float(d.max())], own_return=bool(d.max() <= tol))
+            b = bands.get(str(e))
+            if b and cuts:
+                jb = [i for i, t in enumerate(g) if t >= b[0] * (1 - 1e-12)]
+                dd = np.min([E.loss(r, kq[str(e)][:, jb], c[str(e)][:, jb]) for c in cuts.values()], axis=0)
+                row.update(delta=[float(dd.min()), float(dd.max())], interaction=bool(dd.min() >= tol))
+            out[r][str(e)] = row
+    return out
+
+
+TOY = {'toy': dict(design='design.json', pi='pi_toy.npy', eps=[0.01, 0.02, 0.05, 0.1, 0.2]),
+       'variant': dict(design='design_variant.json', pi='pi_variant.npy', eps=[0.01, 0.02, 0.05])}
+
+
+def run_toy(which, reg, ckpt_dir=None, name=None):
+    """The minimal subject model or its variant: per-value keeps of the actual law, the replaced law and every cut
+    law on the stored candidate spans; own return and interaction re-decided under both readings on the stored band."""
+    from .subject_toy import model as toy, regions as TR
+    from . import kry
+    t00 = time.time(); ck = Ckpt(os.path.join(ckpt_dir, name)) if ckpt_dir else no_ckpt
+    CFG = TOY[which]; here = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'subject_toy')
+    P = dict(toy.BASE, **json.load(open(os.path.join(here, CFG['design'])))); Q, G, ex = toy.build(P, 'track'); N = Q.shape[0]
+    pi = np.load(outputs('criterion', 'subject-toy', 'inputs', CFG['pi'])); lab = toy.label(P, G)
+    starts = [np.where(lab == a, pi, 0) / pi[lab == a].sum() for a in (0, 1)]; cw = (starts[0] + starts[1]) / 2
+    ATOM_OF = {'B': 'X', 'R': 'R', 'Sg': 'S', 'I': 'I', 'D': 'D', 'C': 'C'}
+    region = reg.split('+'); rn = '_'.join(region); sout = outputs('criterion', 'subject-toy', 'run_' + which)
+    th = json.load(open(os.path.join(sout, 'thi.json')))['tau_hi']; ed = json.load(open(os.path.join(sout, 'edge_%s.json' % rn)))
+    rows = json.load(open(os.path.join(sout, 'eval_%s.json' % rn)))
+    grids = {}
+    for e in CFG['eps']:
+        t = th.get(str(e))
+        if t is None or ed['mass_pi_min'] <= e or t < ed['edge']: continue
+        n = int(math.floor(math.log(t / ed['edge']) / math.log(1 + e))) if t > ed['edge'] else 0
+        grids[str(e)] = sorted(set(list(np.geomspace(ed['edge'], t, 400)) + [t])) if n + 1 > 400 else sorted(set([t / (1 + e) ** i for i in range(n + 1)] + [ed['edge']]))
+    U = sorted(set(t for g in grids.values() for t in g))
+
+    def keeps(Qm):
+        A = Qm.T.tocsr(); out_ = []
+        for a in (0, 1):
+            vs = kry.propagate(A, starts[a], U, m=40, tol=1e-11); out_.append([float(v[lab == a].sum()) for v in vs])
+        return np.array(out_)
+    Sat = [ATOM_OF[p] for p in region]; Eat = [a for a in TR.ATOMS if a not in Sat]
+    iS, nS = TR.sub_index(P, G, Sat); iE, nE = TR.sub_index(P, G, Eat)
+    cS = np.bincount(iS, weights=cw, minlength=nS); cS /= cS.sum()
+    Kq = ck('K_Q', lambda: keeps(Q))
+    Kr = ck('K_Qr', lambda: keeps(TR.averaged_law(Q, iE, nE, iS, nS, cS, lambda r, c: iS[r] == iS[c])))
+    cuts = {}
+    for kk in range(1, len(region)):
+        for P1 in itertools.combinations(region, kk):
+            if 'B' not in P1: continue
+            P2 = [p for p in region if p not in P1]; a1 = [ATOM_OF[p] for p in P1]; a2 = [ATOM_OF[p] for p in P2]
+            i1, n1 = TR.sub_index(P, G, a1); i2, n2 = TR.sub_index(P, G, a2)
+            rest = [a for a in TR.ATOMS if a not in a1 + a2]
+            ir, nr = TR.sub_index(P, G, rest) if rest else (np.zeros(N, np.int64), 1)
+            p1 = np.bincount(i1, weights=pi, minlength=n1); p2 = np.bincount(i2, weights=pi, minlength=n2)
+            nm = '+'.join(P1) + '|' + '+'.join(P2)
+
+            def law(i1=i1, i2=i2, ir=ir, n1=n1, n2=n2, nr=nr, p1=p1, p2=p2):
+                Qc = TR.averaged_law(Q, i1 * nr + ir, n1 * nr, i2, n2, p2, lambda r, c: (i1[r] != i1[c]))
+                return TR.averaged_law(Qc, i2 * nr + ir, n2 * nr, i1, n1, p1, lambda r, c: (i2[r] != i2[c]))
+            cuts[nm] = ck('K_cut_' + nm.replace('|', '__'), lambda law=law: keeps(law()))
+    ix = lambda g: [U.index(t) for t in g]
+    kq = {e: Kq[:, ix(g)] for e, g in grids.items()}; kr = {e: Kr[:, ix(g)] for e, g in grids.items()}
+    kc = {nm: {e: c[:, ix(g)] for e, g in grids.items()} for nm, c in cuts.items()}
+    bands = {str(r['eps']): r.get('band') for r in rows}
+    dec = redecide(kq, kr, kc, grids, bands, CFG['eps'])
+    reg_ = {}
+    for r in rows:
+        e = str(r['eps'])
+        if e in dec['CR']:
+            x = dec['CR'][e]; reg_[e] = dict(dlaw_stored=r.get('dlaw'), dlaw_CR=x['dlaw'], delta_stored=r.get('delta'), delta_CR=x.get('delta'))
+    return dict(unit=name, decisions=dec, stored_rows=[{k: v for k, v in r.items() if k not in ('top_gaps', 'tau_lo_by', 'delta_at')} for r in rows],
+                regression_CR_vs_stored=reg_, mass=[float(pi[lab == a].sum()) for a in (0, 1)],
+                provenance=dict(sec=round(time.time() - t00)))
+
+
+def run_bb(setting, label, ckpt_dir=None, name=None):
+    """Two objects in a bowl: per-value keeps (uniformization, the two-object criterion's propagator) of the actual,
+    replaced and cut laws on the stored times of every region with a stored band; re-decided under both readings."""
+    from .two_objects import criterion as BB
+    from .npztree import load_tree
+    t00 = time.time(); ck = Ckpt(os.path.join(ckpt_dir, name)) if ckpt_dir else no_ckpt
+    d = outputs('criterion', 'two-objects')
+    X = BB.Ctx(setting, label)
+    stat = json.load(open(os.path.join(d, '%s_%s.json' % (setting, label))))
+    curves = load_tree(os.path.join(d, '%s_%s.npz' % (setting, label)))
+    ev = json.load(open(os.path.join(d, 'eval_%s_%s.json' % (setting, label))))
+    res = {}
+    for rn, st in stat['regions'].items():
+        rows = [ev['grid'][e]['eval'][rn] for e in sorted(ev['grid'], key=float) if rn in ev['grid'][e]['eval']]
+        if not any(r.get('band') for r in rows): continue
+        tl = list(curves[rn]['t']); parts = st['parts']; R = BB.build_region(X, parts)
+        keeps = lambda Qm: BB.keeps_from(BB.unif(Qm, X.V0, tl), X.lab).T
+        Kq = ck(rn + '.K_Q', lambda: keeps(X.Q)); Kr = ck(rn + '.K_Qr', lambda: keeps(R['Qr']))
+        cuts = {k: ck(rn + '.K_cut_' + k.replace('|', '__'), lambda Qc=Qc: keeps(Qc)) for k, Qc in BB.cut_laws(X, R, parts).items()}
+        grids = {}; bands = {}
+        for r in rows:
+            e = r['eps']
+            if r.get('band') is None and r.get('dlaw') is None: continue
+            th = stat['tau_hi'].get(str(e)); t0 = st['edge']
+            if th is None or not (th >= t0): continue
+            grids[str(e)] = BB.span_grid(th, t0, e); bands[str(e)] = r.get('band')
+        ix = lambda g: [int(np.argmin(np.abs(np.array(tl) - t))) for t in g]
+        kq = {e: Kq[:, ix(g)] for e, g in grids.items()}; kr = {e: Kr[:, ix(g)] for e, g in grids.items()}
+        kc = {nm: {e: c[:, ix(g)] for e, g in grids.items()} for nm, c in cuts.items()}
+        res[rn] = dict(decisions=redecide(kq, kr, kc, grids, bands, [float(e) for e in grids]),
+                       stored=[{k: r.get(k) for k in ('eps', 'why', 'admitted', 'dlaw', 'delta', 'band')} for r in rows])
+    return dict(unit=name, regions=res, provenance=dict(sec=round(time.time() - t00)))
+
+
 def stationary_for(chain):
     """fill in a computed stationary law once for an arm's shared chain tuple"""
     C, LA, Q, G, lab, pi, thi, eps = chain
@@ -117,7 +244,12 @@ def main():
     unit, out = sys.argv[1], sys.argv[2]; os.makedirs(out, exist_ok=True)
     name = unit.replace(':', '_'); f = os.path.join(out, name + '.json')
     if os.path.exists(f): print('exists', f); return
-    res = run_unit(unit, ckpt_dir=os.path.join(out, 'ckpt'))
+    fam, a, b = unit.split(':')
+    ck = os.path.join(out, 'ckpt')
+    if fam in FULL: res = run_unit(unit, ckpt_dir=ck)
+    elif fam == 'toy': res = run_toy(a, b, ckpt_dir=ck, name=name)
+    elif fam == 'bb': res = run_bb(a, b, ckpt_dir=ck, name=name)
+    else: raise ValueError(unit)
     jdump(res, f); print('done', unit)
 
 

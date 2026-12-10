@@ -1,0 +1,35 @@
+units 160  agree 130  decided at s=1 160  decided at s=10 (accepted, A2) 160
+agree among units decided at s=1: 130 of 160; at s=10: 130 of 160
+disagreements (nominal):
+  R1 L1 admission U+V 0.01 expected True got False
+  R1 L1 selection  0.01 expected ['U+V'] got ['U+V+OU+OV']
+  R1 L1 admission U+V 0.02 expected True got False
+  R1 L1 selection  0.02 expected ['U+V'] got ['U+V+OU+OV']
+  R1 L1 admission U+V 0.05 expected True got False
+  R1 L1 selection  0.05 expected ['U+V'] got ['U+V+OU+OV']
+  R1 L1 admission U+V 0.1 expected True got False
+  R1 L1 selection  0.1 expected ['U+V'] got ['U+V+OU+OV']
+  R1 L1 admission U+V 0.2 expected True got False
+  R1 L1 selection  0.2 expected ['U+V'] got ['U+V+OU+OV']
+  R1 LU admission U+V 0.01 expected True got False
+  R1 LU selection  0.01 expected ['U+V'] got ['U+V+OU+OV']
+  R1 LU admission U+V 0.02 expected True got False
+  R1 LU selection  0.02 expected ['U+V'] got ['U+V+OU+OV']
+  R1 LU admission U+V 0.05 expected True got False
+  R1 LU selection  0.05 expected ['U+V'] got ['U+V+OU+OV']
+  R1 LU admission U+V 0.1 expected True got False
+  R1 LU selection  0.1 expected ['U+V'] got ['U+V+OU+OV']
+  R1 LU admission U+V 0.2 expected True got False
+  R1 LU selection  0.2 expected ['U+V'] got ['U+V+OU+OV']
+  R1 LO admission OU+U+V 0.05 expected True got False
+  R1 LO selection  0.05 expected ['OU+U+V'] got ['OU+U+V+OV']
+  R1 LO admission OU+U+V 0.1 expected True got False
+  R1 LO selection  0.1 expected ['OU+U+V'] got ['OU+U+V+OV']
+  R1 LO admission OU+U+V 0.2 expected True got False
+  R1 LO selection  0.2 expected ['OU+U+V'] got ['OU+U+V+OV']
+  R2 L1 admission U+V 0.2 expected True got False
+  R2 L1 selection  0.2 expected ['U+V'] got ['U+V+OU+OV']
+  R2 LU admission U+V 0.2 expected True got False
+  R2 LU selection  0.2 expected ['U+V'] got ['U+V+OU+OV']
+A2 failures (scored units not decided at s=10): 0
+A2 passes

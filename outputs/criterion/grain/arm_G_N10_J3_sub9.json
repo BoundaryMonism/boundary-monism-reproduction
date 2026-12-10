@@ -1,0 +1,1297 @@
+{
+ "arm": "G_N10_J3:sub9",
+ "params": {
+  "N": 10,
+  "J": 3.0,
+  "T": 1.0,
+  "pattern": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "dynamics": "Glauber"
+ },
+ "n_states": 1024,
+ "provenance": {
+  "engine_sha256": "7a3def781ffaedf4335d8b5cbec3ade1c40f10f2481635a84158db6e7266128e",
+  "numpy": "2.5.3",
+  "time": "2026-12-06T18:46:23Z",
+  "driver_sha256": "8d10858a48c38b1478437c580f6c98be6105dbbccb6b190e3809fabf52739c63",
+  "analytic_sha256": "242dfb96153e9af9b4f5fdebe9883c974dddc9c71b9dd36eab7ec0d95357b147"
+ },
+ "items": {
+  "sub9|m9": {
+   "label": "m9",
+   "region": "s1+s2+s3+s4+s5+s6+s7+s8+s9",
+   "summary": {
+    "region": "s1+s2+s3+s4+s5+s6+s7+s8+s9",
+    "atoms": [
+     "s1",
+     "s2",
+     "s3",
+     "s4",
+     "s5",
+     "s6",
+     "s7",
+     "s8",
+     "s9"
+    ],
+    "env": [
+     "s10"
+    ],
+    "parents": [
+     "s10"
+    ],
+    "t0": 1.095423431657364,
+    "t_mix": 1.095423431657364,
+    "eps_star": 0.0001331928799091417,
+    "window": {
+     "t_L": 6543.259984908093,
+     "t_f": 1.1521603512541359,
+     "D_k": 8.644552042513268,
+     "score": 0.9999676022334246
+    },
+    "P_e": 0.49831920805665897,
+    "mass_r": [
+     0.5000000000000003,
+     0.49999999999999956
+    ],
+    "mass_pi": 0.4999999999999997,
+    "TV": {
+     "-": 0.0033615838866830885,
+     "s10": 0.0
+    },
+    "Qr_minus_Q": 0.4955037268390589,
+    "cut_minus_Q": {
+     "s1|s2+s3+s4+s5+s6+s7+s8+s9": 0.1404549165175355,
+     "s1+s2|s3+s4+s5+s6+s7+s8+s9": 0.2724607986976027,
+     "s1+s2+s3|s4+s5+s6+s7+s8+s9": 0.40666010554852655,
+     "s1+s2+s3+s4|s5+s6+s7+s8+s9": 0.5021228440768052
+    }
+   },
+   "grid": {
+    "0.01": {
+     "eps": 0.01,
+     "tau_hi": 159.5390853970323,
+     "t0": 1.095423431657364,
+     "P_e": 0.49831920805665897,
+     "mass_r": [
+      0.5000000000000003,
+      0.49999999999999956
+     ],
+     "TV0": 0.0033615838866830885,
+     "D_k": 8.644552042513268,
+     "floor": true,
+     "nondeg": true,
+     "margin": 3.0210048221308083,
+     "held": false,
+     "edge_margin": 4.582312928891648,
+     "n_spans": 400,
+     "dlaw": [
+      0.7551136384150059,
+      3.030955152983976
+     ],
+     "own_return": false,
+     "tau_lo_by": {
+      "b:-": 151.76793660484728
+     },
+     "gaps_top": {
+      "-": 0.5272927913263661,
+      "s10": 3.491811759642025
+     },
+     "band": [
+      151.76793660484728,
+      159.5390853970323
+     ],
+     "placement": "b",
+     "F": [],
+     "conditions": [],
+     "delta": [
+      2.395309095745672,
+      2.4000633971413365
+     ],
+     "interaction": true,
+     "admitted": false,
+     "why": "own return",
+     "eta": 4.28585877898513e-09,
+     "P2_admitted": false,
+     "P2_why": "own return",
+     "decided": true,
+     "blocked": false
+    },
+    "0.02": {
+     "eps": 0.02,
+     "tau_hi": 322.9401662141696,
+     "t0": 1.095423431657364,
+     "P_e": 0.49831920805665897,
+     "mass_r": [
+      0.5000000000000003,
+      0.49999999999999956
+     ],
+     "TV0": 0.0033615838866830885,
+     "D_k": 8.644552042513268,
+     "floor": true,
+     "nondeg": true,
+     "margin": 3.011150591231824,
+     "held": false,
+     "edge_margin": 5.275460109451593,
+     "n_spans": 289,
+     "dlaw": [
+      0.7551136384150059,
+      3.030953218528004
+     ],
+     "own_return": false,
+     "tau_lo_by": {
+      "b:-": 310.4000059728658
+     },
+     "gaps_top": {
+      "-": 0.43698548676461035,
+      "s10": 3.62205224943989
+     },
+     "band": [
+      310.4000059728658,
+      322.9401662141696
+     ],
+     "placement": "b",
+     "F": [],
+     "conditions": [],
+     "delta": [
+      2.2915275331653797,
+      2.2995211487960288
+     ],
+     "interaction": true,
+     "admitted": false,
+     "why": "own return",
+     "eta": 5.817708981226133e-09,
+     "P2_admitted": false,
+     "P2_why": "own return",
+     "decided": true,
+     "blocked": false
+    },
+    "0.05": {
+     "eps": 0.05,
+     "tau_hi": 834.3867495179611,
+     "t0": 1.095423431657364,
+     "P_e": 0.49831920805665897,
+     "mass_r": [
+      0.5000000000000003,
+      0.49999999999999956
+     ],
+     "TV0": 0.0033615838866830885,
+     "D_k": 8.644552042513268,
+     "floor": true,
+     "nondeg": true,
+     "margin": 2.9821556621280685,
+     "held": false,
+     "edge_margin": 6.191750841325749,
+     "n_spans": 138,
+     "dlaw": [
+      0.7551136384150059,
+      3.0309458262975006
+     ],
+     "own_return": false,
+     "tau_lo_by": {
+      "b:-": 794.6540471599629
+     },
+     "gaps_top": {
+      "-": 0.22742614224717417,
+      "s10": 3.824846745922712
+     },
+     "band": [
+      794.6540471599629,
+      834.3867495179611
+     ],
+     "placement": "b",
+     "F": [],
+     "conditions": [],
+     "delta": [
+      1.9859466870718958,
+      2.0080442858717475
+     ],
+     "interaction": true,
+     "admitted": false,
+     "why": "own return",
+     "eta": 1.5780975637369465e-08,
+     "P2_admitted": false,
+     "P2_why": "own return",
+     "decided": true,
+     "blocked": false
+    },
+    "0.1": {
+     "eps": 0.1,
+     "tau_hi": 1767.7786080814776,
+     "t0": 1.095423431657364,
+     "P_e": 0.49831920805665897,
+     "mass_r": [
+      0.5000000000000003,
+      0.49999999999999956
+     ],
+     "TV0": 0.0033615838866830885,
+     "D_k": 8.644552042513268,
+     "floor": true,
+     "nondeg": true,
+     "margin": 2.935522046512598,
+     "held": false,
+     "edge_margin": 6.884898021885694,
+     "n_spans": 79,
+     "dlaw": [
+      0.7551136384150059,
+      3.0308322263169227
+     ],
+     "own_return": false,
+     "tau_lo_by": {
+      "a:-": 1460.9740562656837,
+      "b:-": 1607.0714618922523
+     },
+     "gaps_top": {
+      "-": 0.05973259473213999,
+      "s10": 3.89493565812419
+     },
+     "band": [
+      1460.9740562656837,
+      1767.7786080814776
+     ],
+     "placement": "a",
+     "F": [],
+     "conditions": [],
+     "delta": [
+      1.5444096947882366,
+      1.6739575668002535
+     ],
+     "interaction": true,
+     "admitted": false,
+     "why": "own return",
+     "eta": 3.866398756713352e-08,
+     "P2_admitted": false,
+     "P2_why": "own return",
+     "decided": true,
+     "blocked": false
+    },
+    "0.2": {
+     "eps": 0.2,
+     "tau_hi": 4047.56481741556,
+     "t0": 1.095423431657364,
+     "P_e": 0.49831920805665897,
+     "mass_r": [
+      0.5000000000000003,
+      0.49999999999999956
+     ],
+     "TV0": 0.0033615838866830885,
+     "D_k": 8.644552042513268,
+     "floor": true,
+     "nondeg": true,
+     "margin": 2.8483783081026224,
+     "held": false,
+     "edge_margin": 7.578045202445639,
+     "n_spans": 47,
+     "dlaw": [
+      0.7551136384150059,
+      3.030699864896577
+     ],
+     "own_return": false,
+     "tau_lo_by": {
+      "a:-": 1129.6010565293163,
+      "b:-": 3372.970681179633
+     },
+     "gaps_top": {
+      "-": 0.001780607527969602,
+      "s10": 3.9002793798425754
+     },
+     "band": [
+      1129.6010565293163,
+      4047.56481741556
+     ],
+     "placement": "a",
+     "F": [],
+     "conditions": [],
+     "delta": [
+      0.9145143046571474,
+      1.830580690327721
+     ],
+     "interaction": true,
+     "admitted": false,
+     "why": "own return",
+     "eta": 7.329121975985231e-08,
+     "P2_admitted": false,
+     "P2_why": "own return",
+     "decided": true,
+     "blocked": false
+    }
+   },
+   "scan": [
+    [
+     0.005,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.005146869448282714,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.005298053023533204,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.005453677448440987,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.00561387316803387,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.005778774459017525,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.005948519542326755,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.006123250698982857,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.006303114389354129,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.006488261375919586,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.006678846849638658,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.006875030560032901,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.007076976949088668,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.007284855289093098,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.007498839824518802,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.007719109918076316,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.007945850201056617,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.008179250728089874,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.008419507136449985,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.008666820810038552,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.008921399048185655,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.00918345523940905,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.009453209040277253,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.009730886559526601,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.010016720547586474,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.010310950591671706,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.010613823316605538,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.010925592591541558,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.01124651974275785,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.011576873772701751,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.01191693158546882,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.01226697821890496,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.012627307083526298,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.012998220208457083,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.013380028494591748,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.013773051975193296,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.014177620084146463,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.01459407193209057,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.015022756590663449,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.01546403338509471,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.015918272195393587,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.016385853766383896,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.016867170026845908,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.017362624418032636,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.017872632231835935,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.01839762095888586,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.018938030646875076,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.019494314269408626,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.020066938105688208,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.02065638213134938,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.021263140420779026,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.02188772156125057,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.02253064907922389,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.02319246187916732,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.02387371469526956,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.0245749785564202,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.025296841264848408,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.026039907888821164,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.02680480126981394,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.02759216254457902,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.0284026516825489,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.02923694803902533,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.030095750924617744,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.03097978019140827,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.03188977683633467,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.032826503622296964,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.033790745717508425,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.03478331135362682,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.035805032503217454,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.03685676557711592,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.037939392142275194,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.0390538196606987,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.040200982250078614,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.04138184146677709,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.04259738711180676,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.04384863806048602,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.04513664311646445,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.04646248189083427,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.04782726570706476,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.049232138532518246,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.0506782779373281,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.052166896081442794,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.05369924073066347,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.05527659630252612,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.056900284942905825,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.0585716676342446,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.06029214533633264,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.06206316016059833,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.06388619657889213,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.06576278266777673,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.06769449138936726,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.06968294190979434,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.07172980095639597,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.07383678421477494,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.07600565776689376,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.07823823957141147,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.0805364009875043,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.08290206834344639,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.08533722455126597,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.08784391076883054,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.09042422811075337,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.09308033940955678,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.09581447102856666,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.09862891472805987,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.10152602958622649,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.10450824397655929,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.10757805760332581,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.11073804359683119,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.11399085067022596,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.11733920533966873,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.1207859142097026,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.12433386632576314,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.12798603559578747,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.1317454832829566,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.1356153605716581,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.13959891120882234,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.14369947422284385,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.147920486722369,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.15226548677729398,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.1567381163843901,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.16134212452003957,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.16608137028264353,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.17095982612733338,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.17598158119569954,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.181150844743326,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.1864719496680061,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.19194935614159456,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.19758765534854233,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.20339157333424546,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.20936597496643627,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.21551586801293504,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.22184640733918107,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.2283628992290628,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.23507080583266554,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.24197574974466904,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.24908351871722823,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.25640007051129166,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.26393153789042023,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.27168423376129525,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.279664656465222,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.28787949522506656,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.296335635752189,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.3050401660180755,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.314000382195504,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.32322379477422725,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.3327181348562945,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.34249136063629426,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.35255166407194405,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.36290747775062415,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.37356748195760536,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.38454061195190087,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.39583606545583555,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.4074633103646156,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.41943209268235554,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.4317524446912202,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.4444346933605228,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.4574894690028346,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.4709277141843543,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.48476069289701385,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.499,
+     false,
+     "own return",
+     true
+    ]
+   ],
+   "eps_min_scan": null,
+   "eps_max_scan": null,
+   "sec": 504.2618532180786
+  }
+ },
+ "sec_prefill": 93.90144634246826,
+ "sec": 598.6180300712585
+}

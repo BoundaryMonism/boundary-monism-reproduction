@@ -1,0 +1,1279 @@
+{
+ "arm": "G_N10_J3:sub1",
+ "params": {
+  "N": 10,
+  "J": 3.0,
+  "T": 1.0,
+  "pattern": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "dynamics": "Glauber"
+ },
+ "n_states": 1024,
+ "provenance": {
+  "engine_sha256": "7a3def781ffaedf4335d8b5cbec3ade1c40f10f2481635a84158db6e7266128e",
+  "numpy": "2.5.3",
+  "time": "2026-12-06T18:17:11Z",
+  "driver_sha256": "8d10858a48c38b1478437c580f6c98be6105dbbccb6b190e3809fabf52739c63",
+  "analytic_sha256": "242dfb96153e9af9b4f5fdebe9883c974dddc9c71b9dd36eab7ec0d95357b147"
+ },
+ "items": {
+  "sub1|m1": {
+   "label": "m1",
+   "region": "s1",
+   "summary": {
+    "region": "s1",
+    "atoms": [
+     "s1"
+    ],
+    "env": [
+     "s2",
+     "s3",
+     "s4",
+     "s5",
+     "s6",
+     "s7",
+     "s8",
+     "s9",
+     "s10"
+    ],
+    "parents": [
+     "s2",
+     "s3",
+     "s4",
+     "s5",
+     "s6",
+     "s7",
+     "s8",
+     "s9",
+     "s10"
+    ],
+    "t0": 49.68112391459103,
+    "t_mix": 0.0,
+    "eps_star": 0.0,
+    "window": {
+     "t_L": 49.68112391459103,
+     "t_f": "nan",
+     "D_k": "nan",
+     "score": 1.0
+    },
+    "P_e": 0.007321061635941817,
+    "mass_r": [
+     0.4999999999999911,
+     0.5000000000000088
+    ],
+    "mass_pi": 0.4999999999999998,
+    "TV": {
+     "-": 0.9853578767281165,
+     "s2": 0.677029191136162,
+     "s2+s3": 0.24666948123373617,
+     "s2+s3+s4": 0.15948810235529093,
+     "s2+s3+s4+s5": 0.11938614412835102,
+     "s2+s3+s4+s5+s6": 0.09083970815167694,
+     "s2+s3+s4+s5+s6+s7": 0.06654246563345619,
+     "s2+s3+s4+s5+s6+s7+s8": 0.04410645854967925,
+     "s2+s3+s4+s5+s6+s7+s8+s9": 0.022293251604394215,
+     "s2+s3+s4+s5+s6+s7+s8+s9+s10": 0.0
+    },
+    "Qr_minus_Q": 0.49584009903677373,
+    "cut_minus_Q": {}
+   },
+   "grid": {
+    "0.01": {
+     "eps": 0.01,
+     "tau_hi": 3.906236485121238,
+     "t0": 49.68112391459103,
+     "P_e": 0.007321061635941817,
+     "mass_r": [
+      0.4999999999999911,
+      0.5000000000000088
+     ],
+     "TV0": 0.9853578767281165,
+     "D_k": "nan",
+     "floor": false,
+     "nondeg": true,
+     "margin": 0.2639114751534155,
+     "held": true,
+     "edge_margin": -0.2639114751534155,
+     "admitted": false,
+     "why": "tau_hi < t0",
+     "eta": 4.4787640263166395e-10,
+     "P2_admitted": false,
+     "P2_why": "tau_hi < t0",
+     "decided": true,
+     "blocked": true
+    },
+    "0.02": {
+     "eps": 0.02,
+     "tau_hi": 164.08711250268286,
+     "t0": 49.68112391459103,
+     "P_e": 0.007321061635941817,
+     "mass_r": [
+      0.4999999999999911,
+      0.5000000000000088
+     ],
+     "TV0": 0.9853578767281165,
+     "D_k": "nan",
+     "floor": false,
+     "nondeg": true,
+     "margin": 1.4044496810779088,
+     "held": true,
+     "edge_margin": 0.42923570540653033,
+     "n_spans": 62,
+     "dlaw": [
+      1.2612850712530936,
+      1.7946235159059594
+     ],
+     "own_return": false,
+     "tau_lo_by": {},
+     "gaps_top": {
+      "-": -1.4242523083740886,
+      "s2": 1.4784441014097012,
+      "s2+s3": 2.014730465633246,
+      "s2+s3+s4": 2.334738641202926,
+      "s2+s3+s4+s5": 2.4003074119473995,
+      "s2+s3+s4+s5+s6": 2.43174230185536,
+      "s2+s3+s4+s5+s6+s7": 2.4497416722086056,
+      "s2+s3+s4+s5+s6+s7+s8": 2.4625816006910837,
+      "s2+s3+s4+s5+s6+s7+s8+s9": 2.472775151456828,
+      "s2+s3+s4+s5+s6+s7+s8+s9+s10": 2.4813727512941073
+     },
+     "admitted": false,
+     "band": null,
+     "why": "band empty; own return",
+     "eta": 2.241673513481146e-09,
+     "P2_admitted": false,
+     "P2_why": "band empty; own return",
+     "decided": true,
+     "blocked": true
+    },
+    "0.05": {
+     "eps": 0.05,
+     "tau_hi": 675.5336982918401,
+     "t0": 49.68112391459103,
+     "P_e": 0.007321061635941817,
+     "mass_r": [
+      0.4999999999999911,
+      0.5000000000000088
+     ],
+     "TV0": 0.9853578767281165,
+     "D_k": "nan",
+     "floor": false,
+     "nondeg": true,
+     "margin": 0.3685936991294793,
+     "held": true,
+     "edge_margin": 1.3455264372806854,
+     "n_spans": 55,
+     "dlaw": [
+      1.2612850712530936,
+      1.941366514263065
+     ],
+     "own_return": false,
+     "tau_lo_by": {},
+     "gaps_top": {
+      "-": -0.4173838632989113,
+      "s2": 2.485312547791711,
+      "s2+s3": 3.0215989128367715,
+      "s2+s3+s4": 3.341607091998651,
+      "s2+s3+s4+s5": 3.407175860129467,
+      "s2+s3+s4+s5+s6": 3.4386107531337347,
+      "s2+s3+s4+s5+s6+s7": 3.4566101199334174,
+      "s2+s3+s4+s5+s6+s7+s8": 3.469450051959117,
+      "s2+s3+s4+s5+s6+s7+s8+s9": 3.4796436023460933,
+      "s2+s3+s4+s5+s6+s7+s8+s9+s10": 3.4882412030284407
+     },
+     "admitted": false,
+     "band": null,
+     "why": "band empty; own return",
+     "eta": 9.644625542648555e-09,
+     "P2_admitted": false,
+     "P2_why": "band empty; own return",
+     "decided": true,
+     "blocked": true
+    },
+    "0.1": {
+     "eps": 0.1,
+     "tau_hi": 1608.9255470713358,
+     "t0": 49.68112391459103,
+     "P_e": 0.007321061635941817,
+     "mass_r": [
+      0.4999999999999911,
+      0.5000000000000088
+     ],
+     "TV0": 0.9853578767281165,
+     "D_k": "nan",
+     "floor": false,
+     "nondeg": true,
+     "margin": 1.845769003823556,
+     "held": true,
+     "edge_margin": 2.0386736178406304,
+     "n_spans": 38,
+     "dlaw": [
+      1.2612850712530936,
+      1.9410791836278807
+     ],
+     "own_return": false,
+     "tau_lo_by": {
+      "a:-": 1608.9255470713358
+     },
+     "gaps_top": {
+      "-": -0.0825862292540892,
+      "s2": 2.8201101779642066,
+      "s2+s3": 3.356396547104068,
+      "s2+s3+s4": 3.6764047195303897,
+      "s2+s3+s4+s5": 3.7419734920729173,
+      "s2+s3+s4+s5+s6": 3.7734083735026713,
+      "s2+s3+s4+s5+s6+s7": 3.791407745761723,
+      "s2+s3+s4+s5+s6+s7+s8": 3.8042476784037618,
+      "s2+s3+s4+s5+s6+s7+s8+s9": 3.8144412254597206,
+      "s2+s3+s4+s5+s6+s7+s8+s9+s10": 3.8230388334153114
+     },
+     "band": [
+      1608.9255470713358,
+      1608.9255470713358
+     ],
+     "placement": "a",
+     "F": [],
+     "conditions": [],
+     "interaction": true,
+     "admitted": false,
+     "why": "own return",
+     "eta": 3.807801229882557e-08,
+     "P2_admitted": false,
+     "P2_why": "own return",
+     "decided": true,
+     "blocked": true
+    },
+    "0.2": {
+     "eps": 0.2,
+     "tau_hi": 3888.711639729385,
+     "t0": 49.68112391459103,
+     "P_e": 0.007321061635941817,
+     "mass_r": [
+      0.4999999999999911,
+      0.5000000000000088
+     ],
+     "TV0": 0.9853578767281165,
+     "D_k": "nan",
+     "floor": false,
+     "nondeg": true,
+     "margin": 1.757716206493769,
+     "held": true,
+     "edge_margin": 2.731820798400576,
+     "n_spans": 25,
+     "dlaw": [
+      0.9140459658957536,
+      1.9400377632877237
+     ],
+     "own_return": false,
+     "tau_lo_by": {
+      "a:-": 1302.32166003883
+     },
+     "gaps_top": {
+      "-": -0.002244763967250374,
+      "s2": 2.900451632486041,
+      "s2+s3": 3.4367380181826475,
+      "s2+s3+s4": 3.7567461803911426,
+      "s2+s3+s4+s5": 3.8223149531141063,
+      "s2+s3+s4+s5+s6": 3.853749846095914,
+      "s2+s3+s4+s5+s6+s7": 3.8717492042712838,
+      "s2+s3+s4+s5+s6+s7+s8": 3.884589146491856,
+      "s2+s3+s4+s5+s6+s7+s8+s9": 3.8947826904379257,
+      "s2+s3+s4+s5+s6+s7+s8+s9+s10": 3.90338029704066
+     },
+     "band": [
+      1302.32166003883,
+      3888.711639729385
+     ],
+     "placement": "a",
+     "F": [],
+     "conditions": [],
+     "interaction": true,
+     "admitted": false,
+     "why": "own return",
+     "eta": 5.769486843831828e-08,
+     "P2_admitted": false,
+     "P2_why": "own return",
+     "decided": true,
+     "blocked": true
+    }
+   },
+   "scan": [
+    [
+     0.005,
+     false,
+     "tau_hi < t0",
+     true
+    ],
+    [
+     0.005146869448282714,
+     false,
+     "tau_hi < t0",
+     true
+    ],
+    [
+     0.005298053023533204,
+     false,
+     "tau_hi < t0",
+     true
+    ],
+    [
+     0.005453677448440987,
+     false,
+     "tau_hi < t0",
+     true
+    ],
+    [
+     0.00561387316803387,
+     false,
+     "tau_hi < t0",
+     true
+    ],
+    [
+     0.005778774459017525,
+     false,
+     "tau_hi < t0",
+     true
+    ],
+    [
+     0.005948519542326755,
+     false,
+     "tau_hi < t0",
+     true
+    ],
+    [
+     0.006123250698982857,
+     false,
+     "tau_hi < t0",
+     true
+    ],
+    [
+     0.006303114389354129,
+     false,
+     "tau_hi < t0",
+     true
+    ],
+    [
+     0.006488261375919586,
+     false,
+     "tau_hi < t0",
+     true
+    ],
+    [
+     0.006678846849638658,
+     false,
+     "tau_hi < t0",
+     true
+    ],
+    [
+     0.006875030560032901,
+     false,
+     "tau_hi < t0",
+     true
+    ],
+    [
+     0.007076976949088668,
+     false,
+     "tau_hi < t0",
+     true
+    ],
+    [
+     0.007284855289093098,
+     false,
+     "tau_hi < t0",
+     true
+    ],
+    [
+     0.007498839824518802,
+     false,
+     "tau_hi < t0",
+     true
+    ],
+    [
+     0.007719109918076316,
+     false,
+     "tau_hi < t0",
+     true
+    ],
+    [
+     0.007945850201056617,
+     false,
+     "tau_hi < t0",
+     true
+    ],
+    [
+     0.008179250728089874,
+     false,
+     "tau_hi < t0",
+     true
+    ],
+    [
+     0.008419507136449985,
+     false,
+     "tau_hi < t0",
+     true
+    ],
+    [
+     0.008666820810038552,
+     false,
+     "tau_hi < t0",
+     true
+    ],
+    [
+     0.008921399048185655,
+     false,
+     "tau_hi < t0",
+     true
+    ],
+    [
+     0.00918345523940905,
+     false,
+     "tau_hi < t0",
+     true
+    ],
+    [
+     0.009453209040277253,
+     false,
+     "tau_hi < t0",
+     true
+    ],
+    [
+     0.009730886559526601,
+     false,
+     "tau_hi < t0",
+     true
+    ],
+    [
+     0.010016720547586474,
+     false,
+     "tau_hi < t0",
+     true
+    ],
+    [
+     0.010310950591671706,
+     false,
+     "tau_hi < t0",
+     true
+    ],
+    [
+     0.010613823316605538,
+     false,
+     "tau_hi < t0",
+     true
+    ],
+    [
+     0.010925592591541558,
+     false,
+     "tau_hi < t0",
+     true
+    ],
+    [
+     0.01124651974275785,
+     false,
+     "tau_hi < t0",
+     true
+    ],
+    [
+     0.011576873772701751,
+     false,
+     "tau_hi < t0",
+     true
+    ],
+    [
+     0.01191693158546882,
+     false,
+     "tau_hi < t0",
+     true
+    ],
+    [
+     0.01226697821890496,
+     false,
+     "tau_hi < t0",
+     true
+    ],
+    [
+     0.012627307083526298,
+     false,
+     "tau_hi < t0",
+     true
+    ],
+    [
+     0.012998220208457083,
+     false,
+     "tau_hi < t0",
+     true
+    ],
+    [
+     0.013380028494591748,
+     false,
+     "band empty; own return",
+     true
+    ],
+    [
+     0.013773051975193296,
+     false,
+     "band empty; own return",
+     true
+    ],
+    [
+     0.014177620084146463,
+     false,
+     "band empty; own return",
+     true
+    ],
+    [
+     0.01459407193209057,
+     false,
+     "band empty; own return",
+     true
+    ],
+    [
+     0.015022756590663449,
+     false,
+     "band empty; own return",
+     true
+    ],
+    [
+     0.01546403338509471,
+     false,
+     "band empty; own return",
+     true
+    ],
+    [
+     0.015918272195393587,
+     false,
+     "band empty; own return",
+     true
+    ],
+    [
+     0.016385853766383896,
+     false,
+     "band empty; own return",
+     true
+    ],
+    [
+     0.016867170026845908,
+     false,
+     "band empty; own return",
+     true
+    ],
+    [
+     0.017362624418032636,
+     false,
+     "band empty; own return",
+     true
+    ],
+    [
+     0.017872632231835935,
+     false,
+     "band empty; own return",
+     true
+    ],
+    [
+     0.01839762095888586,
+     false,
+     "band empty; own return",
+     true
+    ],
+    [
+     0.018938030646875076,
+     false,
+     "band empty; own return",
+     true
+    ],
+    [
+     0.019494314269408626,
+     false,
+     "band empty; own return",
+     true
+    ],
+    [
+     0.020066938105688208,
+     false,
+     "band empty; own return",
+     true
+    ],
+    [
+     0.02065638213134938,
+     false,
+     "band empty; own return",
+     true
+    ],
+    [
+     0.021263140420779026,
+     false,
+     "band empty; own return",
+     true
+    ],
+    [
+     0.02188772156125057,
+     false,
+     "band empty; own return",
+     true
+    ],
+    [
+     0.02253064907922389,
+     false,
+     "band empty; own return",
+     true
+    ],
+    [
+     0.02319246187916732,
+     false,
+     "band empty; own return",
+     true
+    ],
+    [
+     0.02387371469526956,
+     false,
+     "band empty; own return",
+     true
+    ],
+    [
+     0.0245749785564202,
+     false,
+     "band empty; own return",
+     true
+    ],
+    [
+     0.025296841264848408,
+     false,
+     "band empty; own return",
+     true
+    ],
+    [
+     0.026039907888821164,
+     false,
+     "band empty; own return",
+     true
+    ],
+    [
+     0.02680480126981394,
+     false,
+     "band empty; own return",
+     true
+    ],
+    [
+     0.02759216254457902,
+     false,
+     "band empty; own return",
+     true
+    ],
+    [
+     0.0284026516825489,
+     false,
+     "band empty; own return",
+     true
+    ],
+    [
+     0.02923694803902533,
+     false,
+     "band empty; own return",
+     true
+    ],
+    [
+     0.030095750924617744,
+     false,
+     "band empty; own return",
+     true
+    ],
+    [
+     0.03097978019140827,
+     false,
+     "band empty; own return",
+     true
+    ],
+    [
+     0.03188977683633467,
+     false,
+     "band empty; own return",
+     true
+    ],
+    [
+     0.032826503622296964,
+     false,
+     "band empty; own return",
+     true
+    ],
+    [
+     0.033790745717508425,
+     false,
+     "band empty; own return",
+     true
+    ],
+    [
+     0.03478331135362682,
+     false,
+     "band empty; own return",
+     true
+    ],
+    [
+     0.035805032503217454,
+     false,
+     "band empty; own return",
+     true
+    ],
+    [
+     0.03685676557711592,
+     false,
+     "band empty; own return",
+     true
+    ],
+    [
+     0.037939392142275194,
+     false,
+     "band empty; own return",
+     true
+    ],
+    [
+     0.0390538196606987,
+     false,
+     "band empty; own return",
+     true
+    ],
+    [
+     0.040200982250078614,
+     false,
+     "band empty; own return",
+     true
+    ],
+    [
+     0.04138184146677709,
+     false,
+     "band empty; own return",
+     true
+    ],
+    [
+     0.04259738711180676,
+     false,
+     "band empty; own return",
+     true
+    ],
+    [
+     0.04384863806048602,
+     false,
+     "band empty; own return",
+     true
+    ],
+    [
+     0.04513664311646445,
+     false,
+     "band empty; own return",
+     true
+    ],
+    [
+     0.04646248189083427,
+     false,
+     "band empty; own return",
+     true
+    ],
+    [
+     0.04782726570706476,
+     false,
+     "band empty; own return",
+     true
+    ],
+    [
+     0.049232138532518246,
+     false,
+     "band empty; own return",
+     true
+    ],
+    [
+     0.0506782779373281,
+     false,
+     "band empty; own return",
+     true
+    ],
+    [
+     0.052166896081442794,
+     false,
+     "band empty; own return",
+     true
+    ],
+    [
+     0.05369924073066347,
+     false,
+     "band empty; own return",
+     true
+    ],
+    [
+     0.05527659630252612,
+     false,
+     "band empty; own return",
+     true
+    ],
+    [
+     0.056900284942905825,
+     false,
+     "band empty; own return",
+     true
+    ],
+    [
+     0.0585716676342446,
+     false,
+     "band empty; own return",
+     true
+    ],
+    [
+     0.06029214533633264,
+     false,
+     "band empty; own return",
+     true
+    ],
+    [
+     0.06206316016059833,
+     false,
+     "band empty; own return",
+     true
+    ],
+    [
+     0.06388619657889213,
+     false,
+     "band empty; own return",
+     true
+    ],
+    [
+     0.06576278266777673,
+     false,
+     "band empty; own return",
+     true
+    ],
+    [
+     0.06769449138936726,
+     false,
+     "band empty; own return",
+     true
+    ],
+    [
+     0.06968294190979434,
+     false,
+     "band empty; own return",
+     true
+    ],
+    [
+     0.07172980095639597,
+     false,
+     "band empty; own return",
+     true
+    ],
+    [
+     0.07383678421477494,
+     false,
+     "band empty; own return",
+     true
+    ],
+    [
+     0.07600565776689376,
+     false,
+     "band empty; own return",
+     true
+    ],
+    [
+     0.07823823957141147,
+     false,
+     "band empty; own return",
+     true
+    ],
+    [
+     0.0805364009875043,
+     false,
+     "band empty; own return",
+     true
+    ],
+    [
+     0.08290206834344639,
+     false,
+     "band empty; own return",
+     true
+    ],
+    [
+     0.08533722455126597,
+     false,
+     "band empty; own return",
+     true
+    ],
+    [
+     0.08784391076883054,
+     false,
+     "band empty; own return",
+     true
+    ],
+    [
+     0.09042422811075337,
+     false,
+     "band empty; own return",
+     true
+    ],
+    [
+     0.09308033940955678,
+     false,
+     "band empty; own return",
+     true
+    ],
+    [
+     0.09581447102856666,
+     false,
+     "band empty; own return",
+     true
+    ],
+    [
+     0.09862891472805987,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.10152602958622649,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.10450824397655929,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.10757805760332581,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.11073804359683119,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.11399085067022596,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.11733920533966873,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.1207859142097026,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.12433386632576314,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.12798603559578747,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.1317454832829566,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.1356153605716581,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.13959891120882234,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.14369947422284385,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.147920486722369,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.15226548677729398,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.1567381163843901,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.16134212452003957,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.16608137028264353,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.17095982612733338,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.17598158119569954,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.181150844743326,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.1864719496680061,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.19194935614159456,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.19758765534854233,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.20339157333424546,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.20936597496643627,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.21551586801293504,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.22184640733918107,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.2283628992290628,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.23507080583266554,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.24197574974466904,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.24908351871722823,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.25640007051129166,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.26393153789042023,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.27168423376129525,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.279664656465222,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.28787949522506656,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.296335635752189,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.3050401660180755,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.314000382195504,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.32322379477422725,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.3327181348562945,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.34249136063629426,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.35255166407194405,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.36290747775062415,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.37356748195760536,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.38454061195190087,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.39583606545583555,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.4074633103646156,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.41943209268235554,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.4317524446912202,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.4444346933605228,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.4574894690028346,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.4709277141843543,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.48476069289701385,
+     false,
+     "own return",
+     true
+    ],
+    [
+     0.499,
+     false,
+     "own return",
+     true
+    ]
+   ],
+   "eps_min_scan": null,
+   "eps_max_scan": null,
+   "sec": 851.7656662464142
+  }
+ },
+ "sec_prefill": 93.60682797431946,
+ "sec": 945.8077337741852
+}

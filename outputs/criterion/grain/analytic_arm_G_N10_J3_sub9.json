@@ -1,0 +1,46 @@
+{
+ "arm": "G_N10_J3:sub9",
+ "provenance": {
+  "engine_sha256": "7a3def781ffaedf4335d8b5cbec3ade1c40f10f2481635a84158db6e7266128e",
+  "numpy": "2.5.3",
+  "time": "2026-12-06T18:56:22Z",
+  "driver_sha256": "8d10858a48c38b1478437c580f6c98be6105dbbccb6b190e3809fabf52739c63",
+  "analytic_sha256": "242dfb96153e9af9b4f5fdebe9883c974dddc9c71b9dd36eab7ec0d95357b147"
+ },
+ "checks": [
+  {
+   "name": "G_N10_J3:sub9 pi(tie)",
+   "got": 3.675119545391751e-05,
+   "want": 3.6751195453917524e-05,
+   "rel_tol": null,
+   "abs_tol": 1e-12,
+   "ok": true
+  },
+  {
+   "name": "G_N10_J3:sub9 pi(A+)",
+   "got": 0.49998162440227284,
+   "want": 0.49998162440227306,
+   "rel_tol": null,
+   "abs_tol": 1e-12,
+   "ok": true
+  },
+  {
+   "name": "G_N10_J3:sub9 ln leak m9 at 12 spans P1",
+   "got": 9.15931641642942e-09,
+   "want": 0.0,
+   "rel_tol": null,
+   "abs_tol": 1e-06,
+   "ok": true
+  },
+  {
+   "name": "G_N10_J3:sub9 ln leak m9 at 12 spans P2",
+   "got": 5.971268812743347e-09,
+   "want": 0.0,
+   "rel_tol": null,
+   "abs_tol": 1e-06,
+   "ok": true
+  }
+ ],
+ "all_ok": true,
+ "sec": 0.4300539493560791
+}

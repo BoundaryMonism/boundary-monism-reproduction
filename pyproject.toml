@@ -10,7 +10,7 @@ readme = "README.md"
 license = {text = "MIT"}
 authors = [{name = "Jeff Wozniak"}]
 requires-python = ">=3.11"
-dependencies = ["numpy==2.5.3", "scipy==1.18.1", "mpmath==1.4.1"]
+dependencies = ["numpy>=2.4,<2.6", "scipy>=1.17,<1.19", "mpmath>=1.4,<1.5", "matplotlib>=3.11,<3.12"]
 
 [project.optional-dependencies]
 test = ["pytest"]
@@ -21,3 +21,4 @@ where = ["src"]
 [tool.setuptools.package-data]
 "bmcrit.regulator" = ["design.json"]
 "bmcrit.ports" = ["rules_design.json", "wsim.c"]
+"bmcrit.subject_toy" = ["design.json", "design_variant.json"]

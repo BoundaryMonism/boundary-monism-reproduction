@@ -26,3 +26,12 @@ def root():
 
 def outputs(*parts):
     return os.path.join(root(), 'outputs', *parts)
+
+
+def run_dir(name):
+    """Where a model's driver writes fresh run outputs: BMCRIT_RUN_DIR/name if set, else runs/name in the repository
+    (untracked), else ~/.cache/bmcrit/runs/name. Created on first write by the caller."""
+    env = os.environ.get('BMCRIT_RUN_DIR')
+    if env: return os.path.join(os.path.abspath(env), name)
+    try: return os.path.join(root(), 'runs', name)
+    except FileNotFoundError: return os.path.join(os.path.expanduser('~'), '.cache', 'bmcrit', 'runs', name)

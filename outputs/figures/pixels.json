@@ -1,0 +1,39 @@
+{
+ "criterion": {
+  "fig1_modifications.png": {
+   "sha256": "fa845456f01e4e4f1df93b9ffabf752050bb47cf2b55069f1d12a2d144f0480a"
+  },
+  "fig2_ball.png": {
+   "sha256": "758828e8ac1f8e727564f0b2bf1049889ef2ee6a0ebd15382f6d389fae0f129d"
+  },
+  "fig3_ranges.png": {
+   "sha256": "917ac87ef83558562405c68d9f28bcf44cd23ee96717aca0491cc99fabefa452"
+  },
+  "fig4_grain.png": {
+   "sha256": "4fb603eed6b44f64a007657bc10ee55c6d07938dac5fa549e27bc73207de732e"
+  },
+  "fig5_toggle.png": {
+   "sha256": "59d7d72906a9d749efe0fccd4abaf6e6274c7919b8fadd62448db8697de74440"
+  },
+  "fig6_disjoint.png": {
+   "sha256": "9090ab643dfce1e2983022d3807145c19cdaae899b8bd929e634ff4e8c7de05c"
+  },
+  "fig7_regulator.png": {
+   "sha256": "6a1fde22c5da583637e6218f6b84ccce80d309288c586616c6c853787dbc7b80"
+  }
+ },
+ "self_record": {
+  "fig1_rule.png": {
+   "sha256": "3cc296db029d3a3af437f027779efac6fb6aac3d73011c3fd62a27bb3d2208aa"
+  },
+  "fig2_loop.png": {
+   "sha256": "c7cb9a12374a65f73f1176878ecbe7773fb7cf625453cc909e75529feb24c128"
+  },
+  "fig3_window.png": {
+   "sha256": "51b0a11c971c918dd4547b48ed667c463baefaac5359eaf27979e5a42f15203f"
+  },
+  "fig4_contrast.png": {
+   "sha256": "ae63a18b38c23c78b921f34d2532a2391968445cf2dfd8365f5aa602de923bdf"
+  }
+ }
+}

@@ -27,14 +27,15 @@ def _laws(arm):
     return {lam: json.load(open(os.path.join(d, 'work_lam%g.json' % lam))) for lam in [1.0] + loop2.LAMS}
 
 
-def two_setters(log=print):
+def two_setters(log=print, quick=False):
     from ..two_setters import loop2
     from .. import units
     C = Claims('self-record: two self-records')
     rng = load_json('self-record', 'two-setters', 'run', 'range_ref.json')
     # the working laws behind the failing candidate, solved afresh
     arm, lams = FRESH_LAWS; laws = _laws(arm); fresh = {}
-    for lam in lams:
+    if quick: fresh = {lam: laws[lam] for lam in lams}      # quick: the stored working laws
+    for lam in ([] if quick else lams):
         t = time.time(); fresh[lam] = loop2.working_law(dict(loop2.ARMS[arm]), lam)
         dj = float(np.max(np.abs(np.array(fresh[lam]['joint']) - np.array(laws[lam]['joint']))))
         log('  solved the %s working law at lambda = %g (%.0f s)' % (WORLD[arm], lam, time.time() - t))
@@ -43,9 +44,10 @@ def two_setters(log=print):
     J1, Jl = np.array(fresh[1.0]['joint']), np.array(fresh[0.001]['joint']); Kt = np.array(fresh[1.0]['Kt'])
     kt2 = J1.sum(1) @ Kt; spread = float(kt2.max() - kt2.min())
     wrong = max(-float((Jl.sum(0) - J1.sum(0)) @ kt2), 0.0)
-    C.num('reversed second setter: Sigma2 largest wrong-way change (lambda = 0.001)', 'Appendix B.7 table', wrong, '1.77', 'recomputed')
-    C.num('reversed second setter: Sigma2 spread of gains it can set', 'Appendix B.7 table', spread, '3.55', 'recomputed')
-    C.num('reversed second setter: Sigma2 wrong-way change over its spread', 'Appendix B.7 table', wrong / spread, '0.50', 'recomputed')
+    hw = 'stored' if quick else 'recomputed'
+    C.num('reversed second setter: Sigma2 largest wrong-way change (lambda = 0.001)', 'Appendix B.7 table', wrong, '1.77', hw)
+    C.num('reversed second setter: Sigma2 spread of gains it can set', 'Appendix B.7 table', spread, '3.55', hw)
+    C.num('reversed second setter: Sigma2 wrong-way change over its spread', 'Appendix B.7 table', wrong / spread, '0.50', hw)
     # direction for every candidate, from the working laws
     for arm in ('both_reg', 'reg_rev'):
         laws = _laws(arm)
@@ -84,14 +86,14 @@ def two_setters(log=print):
     # selection
     U = stored_units('self-record', 'two-setters')
     chains = {}; worst = 0.0; bad = []; n = 0
-    for u in RECOMPUTE:
+    for u in (RECOMPUTE[:1] if quick else RECOMPUTE):
         fam, a, reg = u.split(':')
         if a not in chains: chains[a] = units.setup(fam, a)
         t = time.time(); r = units.run_unit(u, chain=chains[a], log=lambda *x: None)
         cmp = regress.compare(r, U[u.replace(':', '_')]); worst = max(worst, cmp['max_rel']); n += cmp['n']
         if not cmp['pass']: bad.append(u)
         log('  recomputed %s (%.0f s)' % (u, time.time() - t))
-    C.add('recomputed regions equal the stored outputs (%d units, %d values)' % (len(RECOMPUTE), n), 'Appendix B.7 (source run)',
+    C.add('recomputed regions equal the stored outputs (%d units, %d values)' % (1 if quick else len(RECOMPUTE), n), 'Appendix B.7 (source run)',
           'max rel diff %.1e%s' % (worst, (' FAIL ' + ', '.join(bad)) if bad else ''), '< 1e-9', not bad, 'recomputed')
     for arm in ('both_reg', 'reg_rev'):
         pre = 'two_%s_' % arm
@@ -127,7 +129,7 @@ def two_setters(log=print):
 def _r(rs): return ', '.join('{' + ', '.join({'Sg': 'Sigma', 'Sg2': 'Sigma2'}.get(p, p) for p in r.split('+')) + '}' for r in rs) or 'none'
 
 
-def herce(log=print):
+def herce(log=print, quick=False):
     from ..herce import fetch, analysis
     C = Claims('self-record: Herce Castanon reanalysis')
     dest = fetch.default_dest(); src = None
@@ -157,4 +159,164 @@ def herce(log=print):
     same = all(abs(r[k]['Q_group'] - st[k]['Q_group']) <= 1e-12 * st[k]['Q_group'] and
                np.allclose(r[k]['ci95'], st[k]['ci95'], rtol=1e-12, atol=0) for k in ('human', 'blind', 'opt'))
     C.add('ratios and intervals equal the stored run', 'Appendix E.2 (source run)', 'equal' if same else 'differ', 'equal', same, how)
+    return C
+
+
+# ---------------------------------------------------------------------------------------------- the regulator's loop
+def _run(arm): return load_json('self-record', 'regulator', 'run', arm + '.json')
+
+
+def regulator_conditions(log=print, quick=False):
+    """Section 3.1, Appendix B.4 and B.5, Figure 2 and Figure 3b: the five loop conditions on the regulator and its
+    controls, from the stored runs; the working law at lambda = 1 and the stationary law are recomputed."""
+    from ..regulator import loop
+    from .. import linalg as LA
+    C = Claims('self-record: the regulator\'s loop conditions')
+    d = _run('design'); L = d['L2L3']
+    if not quick:
+        t = time.time(); w = loop.working_law(dict(loop.ARMS['design']), 1.0)
+        log('  solved the regulator\'s working law at lambda = 1 (%.0f s)' % (time.time() - t))
+        st = L['laws']['1.0']; dj = float(np.max(np.abs(np.array(w['sigma']) - np.array(st['sigma']))))
+        C.add('working law at lambda = 1 (Sigma\'s marginal) equals the stored one', 'Appendix B.6', 'max abs diff %.1e' % dj,
+              '< 1e-9', dj < 1e-9, 'recomputed')
+        C.num('mean gain at lambda = 1', 'Appendix B.4', w['mean_gain'], '3.561', 'recomputed')
+    tv = L['eps0.01']['tv']
+    for lam, p in (('0.001', '0.496'), ('0.01', '0.473'), ('0.1', '0.103'), ('0.5', '0.0073'), ('2.0', '0.0021'), ('10.0', '0.021')):
+        C.num('reading: TV of Sigma\'s marginal from lambda = 1, lambda = %s' % lam, 'Appendix B.4', tv[lam], p, 'stored')
+    for lam, p in (('0.001', '7.061'), ('1.0', '3.561'), ('10.0', '3.411')):
+        C.num('direction: mean gain at lambda = %s' % lam, 'Appendix B.4', L['laws'][lam]['mean_gain'], p, 'stored')
+    C.add('direction: largest wrong-way change', 'Appendix B.4; Section 3.1', L['eps0.1']['max_wrong'], 0, L['eps0.1']['max_wrong'] == 0, 'stored')
+    C.num('running: stationary mass where Sigma runs', 'Appendix B.4; Section 3.1', d['L4']['mass_running'], '0.385', 'stored')
+    C.num('holding: closure gap with the gain held at 0.01 and 7.07', 'Appendix B.4; Section 3.1', d['L5']['eps0.01']['max_diff'], '1.247', 'stored')
+    C.num('label\'s stationary mass', 'Appendix B.2', d['law']['P_broken'], '0.194', 'stored')
+    C.add('setting: gains reachable in the closed class', 'Appendix B.4', d['L1']['gains_in_closed_classes'], '[[0.01, 7.07]]',
+          d['L1']['gains_in_closed_classes'] == [[0.01, 7.07]], 'stored')
+    orc = _run('oracle')['L2L3']
+    C.add('oracle variant: largest TV of Sigma\'s marginal (reading fails)', 'Appendix B.4; Section 3.1',
+          '%.1e' % orc['invariance']['max_tv_all_lambda'], '8.8e-12', '%.1e' % orc['invariance']['max_tv_all_lambda'] == '8.8e-12', 'stored')
+    C.num('oracle variant: running mass', 'Appendix B.4', _run('oracle')['L4']['mass_running'], '0', 'stored')
+    for arm, p, nm in (('reversed', '3.51', 'reversed variant'), ('err_hi', '3.50', 'reversed error-size variant')):
+        C.num('%s: wrong-way change (direction fails)' % nm, 'Appendix B.4; Section 3.1', _run(arm)['L2L3']['eps0.1']['max_wrong'], p, 'stored')
+    e = _run('err_lo')
+    C.num('error-size variant: largest TV', 'Appendix B.4', e['L2L3']['eps0.01']['max_tv'], '0.496', 'stored')
+    C.num('error-size variant: body broken', 'Appendix B.4; Section 3.1', e['law']['P_broken'], '0.628', 'stored')
+    nd = _run('nodiff')['L5']['ref_eps0.01']['max_diff']
+    bn = max(v['max_diff'] for k, v in _run('benign')['L5'].items() if k.startswith('ref_eps') and 'max_diff' in v)
+    C.add('no-difference and benign worlds: closure gaps (holding fails)', 'Appendix B.4', '%.1e, at most %.1e' % (nd, bn),
+          '8.3e-4, at most 3.9e-5', ('%.1e' % nd, '%.1e' % bn) == ('8.3e-04', '3.9e-05'), 'stored')
+    br = {}
+    for line in open(outputs('self-record', 'regulator', 'analysis', 'need_broken.txt')):
+        p = line.split()
+        if p and p[0] == 'working': br['two working'] = float(p[1])
+        elif p and p[0] == 'held': br['two held %s' % p[1]] = float(p[2])
+    for line in open(outputs('self-record', 'regulator', 'analysis', 'oneregime_broken.txt')):
+        p = line.split()
+        if len(p) >= 3 and p[1] == 'working': br['%s working' % p[0]] = float(p[2])
+        elif len(p) >= 4 and p[1] == 'held': br['%s held %s' % (p[0], p[2])] = float(p[3])
+    for k, v in (('two working', '0.19'), ('noisy working', '0.29'), ('clear working', '0.04'), ('two held 7.07', '0.59'),
+                 ('two held 0.01', '0.62'), ('noisy held 7.07', '0.97'), ('noisy held 0.01', '0.32'), ('clear held 7.07', '0.03'),
+                 ('clear held 0.01', '0.85')):
+        C.num('fraction of time broken, %s' % k.replace('two', 'two-regime world,').replace('noisy', 'noisy-only world,').replace('clear', 'clear-only world,'),
+              'Section 3.3; Figure 3b', br.get(k), v, 'stored')
+    # the window of opposed demands (Section 3.3, Appendix D, Figure 3a): recomputed
+    from ..figures.self_record import fig3_window as W
+    import tempfile
+    with tempfile.TemporaryDirectory() as td:
+        W.make(td); win = json.load(open(os.path.join(td, 'fig3_window.json')))
+    a, b = win['full_variance_window']; c, dd = win['random_walk_window']
+    C.add('window of opposed demands (full variance)', 'Section 3.3; Figure 3a', '%.2f to %.2f' % (a, b), '0.19 to 0.86',
+          (round(a, 2), round(b, 2)) == (0.19, 0.86), 'recomputed')
+    C.add('window, slow-disturbance formula', 'Section 3.3; Figure 3a', '%.2f to %.2f' % (c, dd), '0.20 to 2.24',
+          (round(c, 2), round(dd, 2)) == (0.20, 2.24), 'recomputed')
+    for arm, sel in (('design_noisy', {0.01: [], 0.05: ['B+R+Y+Sg'], 0.1: ['B+R+Y+Sg']}), ('design_clear', {0.01: ['B+R+Y']})):
+        U = {k[len('loopv2_%s_' % arm):]: v['rows']['CR2'] for k, v in stored_units('criterion', 'regulator').items() if k.startswith('loopv2_%s_' % arm)}
+        got = selections(U, list(sel))
+        C.add('%s: selection' % arm.replace('design_', '').replace('noisy', 'noisy-only world').replace('clear', 'clear-only world'),
+              'Appendix B.5', {str(k): v for k, v in got.items()}, {str(k): v for k, v in sel.items()}, got == sel, 'stored')
+    return C
+
+
+# ---------------------------------------------------------------------------------------------- published-rule ports
+PORTS = [('sh', 'Sage-Husa', {0.01: [], 0.05: ['B+R+Y'], 0.1: ['B+R+Y']}, '0.78'),
+         ('rb', 'Bogacz, Eq. 55', {0.01: [], 0.05: [], 0.1: ['B+R+Y']}, '0.72'),
+         ('aif', 'Feldman-Friston', {0.01: [], 0.05: [], 0.1: ['B+R+Y']}, '0.74'),
+         ('bog', 'Bogacz, Eq. 17', {0.01: [], 0.05: [], 0.1: []}, '0.66'),
+         ('bog_yblind', 'Bogacz, Eq. 17, blind to the readings', {0.01: [], 0.05: ['B+R+Y'], 0.1: ['B+R+Y']}, '0.51'),
+         ('hgf', 'hierarchical Gaussian filter', {0.01: [], 0.05: [], 0.1: []}, '0.83'),
+         ('pd', 'Piray and Daw', {0.01: [], 0.05: [], 0.1: []}, '0.57')]
+
+
+def ports(log=print, quick=False):
+    """Criterion paper Table 5 and Section 8.8; self-record paper Table 2 and Section 3.2: selections under each ported
+    rule (per-value reading) and the fraction of time broken; one region recomputed from the chain."""
+    from .. import units
+    C = Claims('both papers: published learning rules in the regulator')
+    U = stored_units('criterion', 'ports')
+    if not quick:
+        t = time.time(); r = units.run_unit('ports:pd:B+Sg', log=lambda *a: None)
+        log('  recomputed ports:pd:B+Sg (%.0f s)' % (time.time() - t))
+        c = regress.compare(r, U['ports_pd_B+Sg'])
+        C.add('recomputed port region equals the stored output', 'Table 5 (source run)', 'max rel diff %.1e' % c['max_rel'], '< 1e-9', c['pass'], 'recomputed')
+    t0s = []
+    for arm, nm, want, broken in PORTS:
+        rows = {k[len('ports_%s_' % arm):]: v['rows']['CR2'] for k, v in U.items() if k.startswith('ports_%s_' % arm) and not k[len('ports_%s_' % arm):].startswith('yblind')}
+        got = selections(rows, [0.01, 0.05, 0.1])
+        C.add('%s: selection at 0.01 / 0.05 / 0.1' % nm, 'criterion Table 5; self-record Table 2',
+              ' / '.join(_r(got[e]) for e in (0.01, 0.05, 0.1)), ' / '.join(_r(want[e]) for e in (0.01, 0.05, 0.1)), got == want, 'stored')
+        rr = load_json('criterion', 'ports', 'run', arm + '.json')
+        C.num('%s: fraction of time broken with the rule working' % nm, 'self-record Table 2; criterion Section 8.8', rr['law']['P_broken'], broken, 'stored')
+        held = [k for k in rows if 'Sg' in k.split('+')]
+        empty = all(x['why'] in ('tau_hi < t0', 'no candidate range', 'degenerate') for k in held for x in rows[k])
+        C.add('%s: every region holding the rule\'s variable has an empty band' % nm, 'criterion Table 5; self-record Table 2',
+              'yes' if empty else 'no', 'yes', empty, 'stored')
+        if arm in ('sh', 'rb', 'aif', 'bog'):
+            t0s += [x['t0'] for k in held for x in rows[k] if x.get('t0')]
+    C.add('lower edge of the regions holding the rule\'s variable (four rules of Table 5)', 'criterion Section 8.8',
+          'at least %.0f' % min(t0s), 'at least 314', round(min(t0s)) >= 314 and round(min(t0s)) == 314, 'stored')
+    return C
+
+
+# ---------------------------------------------------------------------------------------------- active inference
+def active_inference(log=print, quick=False):
+    """Appendix F: Table F.1 and F.2, from the stored runs; the geometry is recomputed, and one simulated case."""
+    from ..active_inference import geometry as G, run_loop as RL
+    C = Claims('self-record: deep parametric active inference')
+    D = lambda a: load_json('self-record', 'active-inference', 'run', a + '.json')
+    if not quick:
+        t = time.time(); g = G.main(None); g.pop('sha256', None)
+        st = D('geometry'); st.pop('sha256', None)
+        c = regress.compare({'a': g}, {'a': st}, keys=('a',))
+        log('  recomputed the geometry (%.0f s)' % (time.time() - t))
+        C.add('recomputed geometry equals the stored run (%d values)' % c['n'], 'Appendix F.3 (source run)', 'max rel diff %.1e' % c['max_rel'], '< 1e-9', c['pass'], 'recomputed')
+        st = D('code_fixed_hi'); cf = st['config']; k = cf['lams'].index(0.5); t = time.time()
+        res, per, _ = RL.run_one('code_fixed_hi', 0.5, cf['N'], cf['T'], cf['burn'], cf['seed_base'] + k)
+        log('  simulated one case, 4,000 replicas (%.0f s)' % (time.time() - t))
+        ok = all(res[x] == st['rows']['0.5'][x] for x in ('gbar', 'bal_acc'))
+        C.add('simulation with the precision held high, lambda = 0.5: mean gain and balanced accuracy equal the stored run',
+              'Appendix F.2 (source run)', '%.6f, %.6f' % (res['gbar'], res['bal_acc']), 'equal', ok, 'recomputed')
+    v = load_json('self-record', 'active-inference', 'run', 'verdicts.json')
+    code = v['code']['margins']
+    C.num('released code: largest shift in total variation', 'Table F.1', code['max_tv']['tv'], '0.169', 'stored')
+    C.num('released code: largest wrong-way change (lambda = 0)', 'Table F.1', code['max_wrong_way']['W'], '0.254', 'stored')
+    C.num('released code: running mass at lambda = 0.5', 'Table F.1', code['run_mass']['0.5'][0], '0.204', 'stored')
+    for lam, p in (('0.0', '1.32'), ('0.5', '1.57'), ('0.7', '1.62')):
+        C.num('released code: mean gain at lambda = %s' % lam, 'Appendix F.2', code['gbar'][lam], p, 'stored')
+    verd = [v['code'][k] for k in ('reading@0.01', 'reading@0.05', 'reading@0.1', 'direction@0.01', 'direction@0.05', 'direction@0.1')]
+    C.add('released code: reading holds and direction fails at every eps', 'Table F.1', verd, ['holds'] * 3 + ['fails'] * 3,
+          verd == ['holds'] * 3 + ['fails'] * 3, 'stored')
+    b = v['belief']['margins']
+    C.num('expected-precision variant: largest shift in total variation', 'Table F.1', b['max_tv']['tv'], '0.055', 'stored')
+    verd = [v['belief'][k] for k in ('reading@0.01', 'reading@0.05', 'reading@0.1')]
+    C.add('expected-precision variant: reading holds, holds, fails', 'Table F.1', verd, ['holds', 'holds', 'fails'], verd == ['holds', 'holds', 'fails'], 'stored')
+    g = D('geometry')['categorical']
+    for s0, rec, post, ratio in (('0.2', '0.164', ('0.033', '0.058', '0.082'), '2.5'), ('0.5', '0.158', ('0.034', '0.068', '0.135'), '4.0')):
+        rows = {x['gamma']: x for x in g[s0]}
+        recs = [x['d_rec_exact'] for x in g[s0]]
+        C.add('s = %s: records\' distance at every gamma from 0.1 to 10' % s0, 'Table F.2', '%.3f to %.3f' % (min(recs), max(recs)), rec,
+              round(min(recs), 3) == round(max(recs), 3) == float(rec), 'stored')
+        got = [rows[x]['d_post_meandata'] for x in (0.5, 1.0, 2.0)]
+        C.add('s = %s: posterior-belief distance at gamma = 0.5 / 1 / 2' % s0, 'Table F.2', ' / '.join('%.3f' % x for x in got), ' / '.join(post),
+              [round(x, 3) for x in got] == [float(x) for x in post], 'stored',
+              known='the stored value at gamma = 1 is 0.057497, which rounds to 0.057; the table prints 0.058' if s0 == '0.2' else None)
+        C.num('s = %s: posterior-belief ratio, gamma = 2 over 0.5' % s0, 'Table F.2', got[2] / got[0], ratio, 'stored')
     return C

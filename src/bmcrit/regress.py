@@ -21,6 +21,7 @@ import math
 REL = 1e-9
 FLOOR = 1.0
 REL_T0 = 1e-6
+SKIP = {'sec', 'unit_sec', 'cpu_sec', 'sec_prefill', 'sec_primary', 'sec_total', 'time', 'provenance'}   # run timings and stamps
 BIG = 1e6
 
 
@@ -40,6 +41,7 @@ def _walk(a, b, path, out):
     if isinstance(b, dict):
         if not isinstance(a, dict): out['mismatch'].append((path, 'type')); return
         for k in set(a) | set(b):
+            if k in SKIP: continue
             if k not in a or k not in b: out['mismatch'].append((path + '/' + str(k), 'missing')); continue
             _walk(a[k], b[k], path + '/' + str(k), out)
     elif isinstance(b, (list, tuple)):

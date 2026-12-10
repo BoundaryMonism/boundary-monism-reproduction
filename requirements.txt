@@ -1,3 +1,17 @@
-numpy==2.5.3
-scipy==1.18.1
+# The versions the stored runs and the figures used (Python 3.12 or later). NumPy 2.5 and SciPy 1.18 need Python 3.12;
+# on Python 3.11 the newest compatible releases are pinned instead, and the regression tolerances still apply.
+numpy==2.5.3; python_version >= "3.12"
+numpy==2.4.6; python_version < "3.12"
+scipy==1.18.1; python_version >= "3.12"
+scipy==1.17.1; python_version < "3.12"
 mpmath==1.4.1
+matplotlib==3.11.2
+contourpy==1.4.0
+cycler==0.12.1
+fonttools==4.67.0
+kiwisolver==1.5.1
+packaging==26.3
+pillow==12.3.0
+pyparsing==3.3.3
+python-dateutil==2.9.0.post0
+six==1.17.0

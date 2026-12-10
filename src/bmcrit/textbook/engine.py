@@ -1,7 +1,7 @@
 """The criterion on the textbook cases (fluctuating barrier, Hasselmann-type slow variable, slaving).
 
 The chains are built by cases.py; the laws the clauses compare (replaced law, drive laws, gate, lower edge, span grid)
-come from laws.py. Everything else is here.
+come from dense/criterion.py. Everything else is here.
 
 Closure exponents come from two independent propagators, each evaluated on its own log grid in t and interpolated by a
 cubic spline of ln(leak_a) in ln t (leak_a = P_{mu_a}(L_t != a)):
@@ -20,7 +20,7 @@ import numpy as np, scipy.linalg as la
 from scipy.interpolate import CubicSpline
 from scipy.optimize import brentq
 from . import cases as K
-from . import laws as C
+from ..dense import criterion as C
 
 GRID = [0.01, 0.02, 0.05, 0.1, 0.2]
 TMIN, TMAX = 1e-5, 2e5
@@ -226,9 +226,9 @@ def full_blocks(Qm, B):
 
 
 def flaw_blocks(B, F):
-    C.USE_EXPM = True
     Dr = C.drive(B)
-    fl = C.FLaw(B, Dr, F)
+    with C.numerics(USE_EXPM=True):          # blocks kept as generators; the propagators here exponentiate them
+        fl = C.FLaw(B, Dr, F)
     labS = fl.labS
     out = []
     for _, G, _, mus in fl.blocks:

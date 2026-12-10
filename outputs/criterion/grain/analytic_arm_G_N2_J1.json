@@ -1,0 +1,188 @@
+{
+ "arm": "G_N2_J1",
+ "provenance": {
+  "engine_sha256": "7a3def781ffaedf4335d8b5cbec3ade1c40f10f2481635a84158db6e7266128e",
+  "numpy": "2.5.3",
+  "time": "2026-12-06T18:46:23Z",
+  "driver_sha256": "8d10858a48c38b1478437c580f6c98be6105dbbccb6b190e3809fabf52739c63",
+  "analytic_sha256": "242dfb96153e9af9b4f5fdebe9883c974dddc9c71b9dd36eab7ec0d95357b147"
+ },
+ "checks": [
+  {
+   "name": "G_N2_J1 pi(tie)",
+   "got": 0.2689414213699951,
+   "want": 0.2689414213699951,
+   "rel_tol": null,
+   "abs_tol": 1e-12,
+   "ok": true
+  },
+  {
+   "name": "G_N2_J1 pi(A+)",
+   "got": 0.36552928931500245,
+   "want": 0.36552928931500245,
+   "rel_tol": null,
+   "abs_tol": 1e-12,
+   "ok": true
+  },
+  {
+   "name": "G_N2_J1 t_L (window) = lumped 1/lambda_1",
+   "got": 1.8591409142295232,
+   "want": 1.8591409142295219,
+   "rel_tol": 1e-09,
+   "abs_tol": null,
+   "ok": true
+  },
+  {
+   "name": "G_N2_J1 D_k <= lumped bound",
+   "got": 1.0000000000000002,
+   "want": 1.3132616875182224,
+   "ok": true
+  },
+  {
+   "name": "G_N2_J1 N=2 D_k = beta J",
+   "got": 1.0000000000000002,
+   "want": 1.0,
+   "rel_tol": 1e-09,
+   "abs_tol": null,
+   "ok": true
+  },
+  {
+   "name": "G_N2_J1 N=2 t0 = 1/2",
+   "got": 0.4999999999999999,
+   "want": 0.5,
+   "rel_tol": 1e-09,
+   "abs_tol": null,
+   "ok": true
+  },
+  {
+   "name": "G_N2_J1 tau_hi M 0.01 P1",
+   "got": 0.018813622436501976,
+   "want": 0.018813622436513425,
+   "rel_tol": 1e-05,
+   "abs_tol": null,
+   "ok": true
+  },
+  {
+   "name": "G_N2_J1 tau_hi M 0.02 P1",
+   "got": 0.03808364023430526,
+   "want": 0.038083640234701795,
+   "rel_tol": 1e-05,
+   "abs_tol": null,
+   "ok": true
+  },
+  {
+   "name": "G_N2_J1 tau_hi M 0.05 P1",
+   "got": 0.09882401874630094,
+   "want": 0.09882401874826062,
+   "rel_tol": 1e-05,
+   "abs_tol": null,
+   "ok": true
+  },
+  {
+   "name": "G_N2_J1 tau_hi M 0.1 P1",
+   "got": 0.21114747506523696,
+   "want": 0.21114747506943343,
+   "rel_tol": 1e-05,
+   "abs_tol": null,
+   "ok": true
+  },
+  {
+   "name": "G_N2_J1 tau_hi M 0.2 P1",
+   "got": 0.49049564178933314,
+   "want": 0.4904956417788699,
+   "rel_tol": 1e-05,
+   "abs_tol": null,
+   "ok": true
+  },
+  {
+   "name": "G_N2_J1 ln leak M at 12 spans P1",
+   "got": 1.4470258324905672e-09,
+   "want": 0.0,
+   "rel_tol": null,
+   "abs_tol": 1e-06,
+   "ok": true
+  },
+  {
+   "name": "G_N2_J1 ln leak M under cut 1|1 at 12 spans P1",
+   "got": 1.0510111669859157e-09,
+   "want": 0.0,
+   "rel_tol": null,
+   "abs_tol": 1e-06,
+   "ok": true
+  },
+  {
+   "name": "G_N2_J1 tau_hi M 0.01 P2",
+   "got": 0.01881362243614247,
+   "want": 0.018813622436513425,
+   "rel_tol": 1e-05,
+   "abs_tol": null,
+   "ok": true
+  },
+  {
+   "name": "G_N2_J1 tau_hi M 0.02 P2",
+   "got": 0.03808364023468442,
+   "want": 0.038083640234701795,
+   "rel_tol": 1e-05,
+   "abs_tol": null,
+   "ok": true
+  },
+  {
+   "name": "G_N2_J1 tau_hi M 0.05 P2",
+   "got": 0.09882401874821743,
+   "want": 0.09882401874826062,
+   "rel_tol": 1e-05,
+   "abs_tol": null,
+   "ok": true
+  },
+  {
+   "name": "G_N2_J1 tau_hi M 0.1 P2",
+   "got": 0.2111474750567354,
+   "want": 0.21114747506943343,
+   "rel_tol": 1e-05,
+   "abs_tol": null,
+   "ok": true
+  },
+  {
+   "name": "G_N2_J1 tau_hi M 0.2 P2",
+   "got": 0.490495641817639,
+   "want": 0.4904956417788699,
+   "rel_tol": 1e-05,
+   "abs_tol": null,
+   "ok": true
+  },
+  {
+   "name": "G_N2_J1 ln leak M at 12 spans P2",
+   "got": 2.4307534873813097e-09,
+   "want": 0.0,
+   "rel_tol": null,
+   "abs_tol": 1e-06,
+   "ok": true
+  },
+  {
+   "name": "G_N2_J1 ln leak M under cut 1|1 at 12 spans P2",
+   "got": 3.4470820642340527e-09,
+   "want": 0.0,
+   "rel_tol": null,
+   "abs_tol": 1e-06,
+   "ok": true
+  },
+  {
+   "name": "G_N2_J1 ln leak m1 at 12 spans P1",
+   "got": 1.447436503987376e-09,
+   "want": 0.0,
+   "rel_tol": null,
+   "abs_tol": 1e-06,
+   "ok": true
+  },
+  {
+   "name": "G_N2_J1 ln leak m1 at 12 spans P2",
+   "got": 2.4303424828175935e-09,
+   "want": 0.0,
+   "rel_tol": null,
+   "abs_tol": 1e-06,
+   "ok": true
+  }
+ ],
+ "all_ok": true,
+ "sec": 0.0180361270904541
+}

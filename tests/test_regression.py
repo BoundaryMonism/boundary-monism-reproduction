@@ -1,9 +1,9 @@
-"""Regression: the packaged engine reproduces the stored unit outputs to rounding.
+"""Regression: the packaged engine reproduces every stored unit output to rounding.
 
-Every stored unit output under outputs/*/*/units/ is a test case: the unit is recomputed from its chain and both
-readings' rows are compared with the stored rows (verdicts equal; numeric values within 1e-9 relative, see
-bmcrit.regress). Units whose stored run took more than BMCRIT_MAX_SEC seconds (default 60) are skipped unless
-BMCRIT_FULL=1; the full set takes several hours on one core."""
+Every stored unit output under outputs/*/*/units/ is a test case: the unit is recomputed from its chain and compared
+with the stored output (both readings' rows, or the per-value re-decisions for the minimal subject model and the two
+objects; verdicts equal, numbers within 1e-9 relative, see bmcrit.regress). By default only the units in FAST run;
+BMCRIT_FULL=1 runs all of them (about a day on one core; split across machines with BMCRIT_SHARD=i/n)."""
 import os, glob, json
 import numpy as np
 import pytest
@@ -13,30 +13,37 @@ from bmcrit.paths import outputs
 
 FILES = sorted(glob.glob(os.path.join(outputs(), '*', '*', 'units', '*.json')))
 FULL = os.environ.get('BMCRIT_FULL') == '1'
-MAX_SEC = float(os.environ.get('BMCRIT_MAX_SEC', '60'))
-FAMS = units.FAMILIES
-
-
-FILES = [f for f in FILES if os.path.basename(f).split('_')[0] in FAMS]
+FAST = {'redund_int.dup_X+U1+U2', 'redund_leak.single_X+D', 'two_reg_rev_B+Sg+Sg2', 'loopv2_design_clear_B+Sg', 'bb_F1_well'}
+SHARD = os.environ.get('BMCRIT_SHARD')
 
 
 def unit_of(name):
-    fam = next(f for f in FAMS if name.startswith(f + '_'))
+    fam = next(f for f in units.FAMILIES if name.startswith(f + '_'))
     rest = name[len(fam) + 1:]; arm, reg = rest.rsplit('_', 1)
-    return '%s:%s:%s' % (fam, arm, reg)
+    return fam, arm, reg
+
+
+def selected(files):
+    out = [f for f in files if FULL or os.path.basename(f)[:-5] in FAST]
+    if SHARD:
+        i, n = map(int, SHARD.split('/')); out = out[i::n]
+    return out
 
 
 def test_stored_units_present():
-    assert len(FILES) >= 200
+    assert len(FILES) == 243
 
 
-@pytest.mark.parametrize('path', FILES, ids=[os.path.basename(f)[:-5] for f in FILES])
+@pytest.mark.parametrize('path', selected(FILES), ids=lambda p: os.path.basename(p)[:-5])
 def test_unit_reproduces_stored(path):
-    st = json.load(open(path))
-    if not FULL and st['provenance'].get('sec', 0) > MAX_SEC:
-        pytest.skip('stored run took %s s; set BMCRIT_FULL=1' % st['provenance'].get('sec'))
-    r = units.run_unit(unit_of(os.path.basename(path)[:-5]), log=lambda *a: None)
-    cmp = regress.compare(r, st)
+    st = json.load(open(path)); name = os.path.basename(path)[:-5]
+    fam, arm, reg = unit_of(name)
+    if fam == 'toy':
+        r = units.run_toy(arm, reg, name=name); cmp = regress.compare(r, st, keys=('decisions',))
+    elif fam == 'bb':
+        r = units.run_bb(arm, reg, name=name); cmp = regress.compare(r, st, keys=('regions',))
+    else:
+        r = units.run_unit('%s:%s:%s' % (fam, arm, reg), log=lambda *a: None); cmp = regress.compare(r, st)
     assert cmp['pass'], cmp
 
 
