@@ -237,12 +237,19 @@ def toggle(log=print, quick=False):
     from ..toggle.compat import curve_rule
     C = Claims('criterion: toggle switch')
     t = time.time(); pairs = []
-    for R, lab, reg in ([('R2', 'LU', 'U')] if quick else [('R2', 'LU', 'U'), ('R1', 'LO', 'U+V+OU'), ('R1', 'LU', 'U+V+OU+OV')]):
+    for R, lab, reg in ([('R2', 'LU', 'U')] if quick else [('R2', 'LU', 'U'), ('R1', 'LO', 'OU+U+V'), ('R1', 'LU', 'U+V+OU+OV')]):
         with curve_rule():
             new = json.loads(json.dumps(rerun.u_stats(R, lab, reg), default=float))
         pairs.append(('%s %s %s' % (R, lab, reg), new, load_json('criterion', 'toggle', 'stats_%s_%s_%s.json' % (R, lab, reg))))
     log('  recomputed %d region statistics (%.0f s)' % (len(pairs), time.time() - t))
-    _cmp_all(C, 'recomputed region statistics equal the stored run', 'Section 8.4 (source run)', pairs, 'recomputed')
+    # R1's regions have nearly degenerate fast operator modes; their eigenvalues come from an iterative eigensolver
+    # with a random start, so the statistics vary by a few 1e-6 relative from run to run; the verdicts are equal
+    worst = 0.0; bad = []; n = 0
+    for name, a_, b_ in pairs:
+        c = regress.compare({'s': a_}, {'s': b_}, keys=('s',)); n += c['n']; worst = max(worst, c['max_rel'])
+        if c['mismatch'] or c['max_rel'] > 1e-4: bad.append(name)
+    C.add('recomputed region statistics equal the stored run (%d values)' % n, 'Section 8.4 (source run)',
+          'max rel diff %.1e%s' % (worst, ('; FAIL ' + ', '.join(bad)) if bad else ''), '< 1e-4, verdicts equal (iterative eigensolver)', not bad, 'recomputed')
     t = time.time(); tl = tail.masses()
     log('  recomputed the stationary laws of R1 and R2 (%.0f s)' % (time.time() - t))
     for R, cap, t70 in (('R1', '7.8e-9', '9.9e-6'), ('R2', '6.5e-10', '9.6e-7')):
