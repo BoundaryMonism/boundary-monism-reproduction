@@ -1,0 +1,118 @@
+{
+ "unit": "err_lo.region.B+Y+I+D",
+ "arm": "err_lo",
+ "mode": "region",
+ "law": {
+  "N": 48600,
+  "P_broken": 0.6280554477132441,
+  "stationary": {
+   "residual": 6.601228339904077e-14,
+   "rel_residual": 7.933603429715136e-17,
+   "gmres_info": 0,
+   "pivot": 21877,
+   "S2_l1_diff": 4.572948010249626e-12,
+   "S2_rel_residual": 3.399068502600191e-17
+  }
+ },
+ "tau_hi": {
+  "0.01": 3.0463511190077894,
+  "resid_0.01": 8.79296635503124e-14,
+  "0.05": 16.3434445170316,
+  "resid_0.05": 3.455014052633487e-13,
+  "0.1": 34.91311633154561,
+  "resid_0.1": -9.547918011776346e-14
+ },
+ "provenance": {
+  "unit": "err_lo.region.B+Y+I+D",
+  "code_sha256": {
+   "crit.py": "9bd2a2ee495279ac5f3f0c7fd6cb62123a13484f250ff8109f4d16a381a14636",
+   "kry.py": "4beccc49036c5cc0e304538a21f02ab3cd58ff7db0cfb6803b21344776741844",
+   "linalg.py": "196afff5b545b216862e19408bb3d7ad720f6457816ff693853843b323704588",
+   "loop.py": "ee3ec8031463031e48baf54dc0bfbb7932556489d83a35be003dfa950b3acd9b",
+   "model.py": "56b3760d1739bbc995046c68daf9494a83982734f5ac67193bf86b4aa649d043",
+   "design.json": "f520732cc4b9151a2cb8516bab51f3b633654ce5475047430d771443a79cc705",
+   "regfull/regfull.py": "195bc1ba5f40f214b82b7b353da486808a54621fbf13b8b2f5792560a8d1dcbb"
+  },
+  "inputs_sha256": "9f39e87ace20ac312b606ee32c46134a547b6fc5f2889fdc229a3840d18ba052",
+  "smoke": null,
+  "numpy": "2.5.3",
+  "scipy": "1.18.1",
+  "python": "3.12.16",
+  "started": "2026-12-08T00:54:38Z",
+  "threads": {
+   "OMP_NUM_THREADS": "1",
+   "OPENBLAS_NUM_THREADS": "1",
+   "MKL_NUM_THREADS": "1"
+  }
+ },
+ "parts": [
+  "B",
+  "Y",
+  "I",
+  "D"
+ ],
+ "nS": 900,
+ "rows": [
+  {
+   "eps": 0.01,
+   "admitted": false,
+   "why": "tau_hi < t0",
+   "tau_hi": 3.0463511190077894,
+   "t0": 1000.0000000933242
+  },
+  {
+   "eps": 0.05,
+   "admitted": false,
+   "why": "tau_hi < t0",
+   "tau_hi": 16.3434445170316,
+   "t0": 1000.0000000933242
+  },
+  {
+   "eps": 0.1,
+   "admitted": false,
+   "why": "tau_hi < t0",
+   "tau_hi": 34.91311633154561,
+   "t0": 1000.0000000933242
+  }
+ ],
+ "info": {
+  "region": [
+   "B",
+   "Y",
+   "I",
+   "D"
+  ],
+  "edge": {
+   "t_mix": 1000.0000000933242,
+   "eps_star": 2.0000000000791496,
+   "per_value": [
+    {
+     "a": 0,
+     "n": 810,
+     "l1": 0.0033124472956849033,
+     "l2": 0.01724272682581338,
+     "t_mix": 71.78606845879834,
+     "eps_star": 0.25751192127084593
+    },
+    {
+     "a": 1,
+     "n": 90,
+     "l1": 0.002000000000042634,
+     "l2": 0.0029999999999493097,
+     "t_mix": 1000.0000000933242,
+     "eps_star": 2.0000000000791496
+    }
+   ],
+   "D_k": 1.1988244374556238,
+   "t_L": 186.2262017146468,
+   "t_f": 56.15623043670563,
+   "mass_pi_min": 0.37194455228675577
+  }
+ },
+ "closures": null,
+ "baseline_A1_t0_bound": 1000.0,
+ "baseline_A1_holds": true,
+ "baseline_A2_Qr_D_invariance": 2.7326619811330065e-16,
+ "sec": 23.8,
+ "peak_rss_mb": 181.0
+}

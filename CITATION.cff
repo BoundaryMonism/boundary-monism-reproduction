@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this code or these outputs, please cite the papers below and this repository."
+title: "Reproduction repository for the individuation criterion and the self-record papers"
+type: software
+authors:
+  - family-names: Wozniak
+    given-names: Jeff
+license: MIT
+version: 0.1.0
+# DOI of the archived repository: to be filled at release
+doi: 10.0000/placeholder
+references:
+  - type: article
+    title: "A Dynamical Criterion for Individuation in Markov Chains"
+    authors:
+      - family-names: Wozniak
+        given-names: Jeff
+    year: 2026
+    # DOI: to be filled at publication
+    doi: 10.0000/placeholder-criterion
+  - type: article
+    title: "The Self-Record: A Testable Criterion for Subjects of Experience"
+    authors:
+      - family-names: Wozniak
+        given-names: Jeff
+    year: 2026
+    # DOI: to be filled at publication
+    doi: 10.0000/placeholder-self-record
