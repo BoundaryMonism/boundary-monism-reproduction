@@ -1,0 +1,109 @@
+{
+ "all": {
+  "total": 91,
+  "recomputed": 78,
+  "agree": 71,
+  "disagree": 7
+ },
+ "carried": {
+  "total": 51,
+  "recomputed": 51,
+  "agree": 44,
+  "disagree": 7
+ },
+ "carried_disagreements": {
+  "against_statement_values_from_unstable_stationary_or_propagator": [
+   "two-tilt TV_0",
+   "two-tilt band",
+   "two-tilt P_e",
+   "two-tilt field removal",
+   "trap 1e-6 Delta_law"
+  ],
+  "tie_rule_undecided": [
+   "Q1 N2 named conditions",
+   "T4g M3 memory named conditions"
+  ]
+ },
+ "regenerated_vs_second_engine": "compare_holders.py: 0 verdict differences over 65 case-eps cells; bands, P_e, TV, field removal and named conditions agree to the printed digits (out/compare_holders.txt)",
+ "groups": {
+  "gate TV_F": {
+   "total": 14,
+   "agree": 13,
+   "disagree": 1,
+   "not_recomputed": 0,
+   "not_carried": {
+    "agree": 3,
+    "items": [
+     "17b {B,R} TV 0.000463",
+     "subject toy {B,R} 0.2650",
+     "subject toy {B,R,D} C frozen 0.00857"
+    ]
+   },
+   "disagreements": [
+    "two-tilt TV_0: 0.2929 recomputed against 0.283 stated"
+   ]
+  },
+  "two-tilt ball": {
+   "total": 10,
+   "agree": 7,
+   "disagree": 3,
+   "not_recomputed": 0,
+   "not_carried": {
+    "agree": 0,
+    "items": []
+   },
+   "disagreements": [
+    "band",
+    "P_e",
+    "field removal at top"
+   ]
+  },
+  "named-condition lists": {
+   "total": 29,
+   "agree": 21,
+   "disagree": 2,
+   "not_recomputed": 6,
+   "not_carried": {
+    "agree": 3,
+    "not_recomputed": 6,
+    "items": [
+     "17b F=empty at three eps",
+     "subject toy lists (6, not recomputed)"
+    ]
+   },
+   "disagreements": [
+    "Q1 N2 {h1,h4} ties {h2,h3}",
+    "T4g M3 memory {h1} ties four ways"
+   ]
+  },
+  "own return from t0": {
+   "total": 17,
+   "agree": 9,
+   "disagree": 1,
+   "not_recomputed": 7,
+   "not_carried": {
+    "agree": 0,
+    "not_recomputed": 7,
+    "items": [
+     "subject toy Delta_law ranges (7, not recomputed)"
+    ]
+   },
+   "disagreements": [
+    "trap at 1e-6 Delta_law: exactly 0 recomputed against 0.008 stated"
+   ]
+  },
+  "17b variant": {
+   "total": 21,
+   "agree": 21,
+   "disagree": 0,
+   "not_recomputed": 0,
+   "not_carried": {
+    "agree": 21,
+    "items": [
+     "all"
+    ]
+   },
+   "disagreements": []
+  }
+ }
+}

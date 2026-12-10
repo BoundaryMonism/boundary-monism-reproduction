@@ -73,3 +73,22 @@ def test_figures_pixel_identical(tmp_path):
         for f in draw(paper, str(tmp_path / paper)):
             px = np.ascontiguousarray(mi.imread(f))
             assert hashlib.sha256(px.tobytes()).hexdigest() == ref[paper][f.rsplit('/', 1)[1]]['sha256'], f
+
+
+def test_numerics_floor_and_curves():
+    """Appendix D: floor sensitivity and closure-curve statistics from the stored outputs equal the stored tables."""
+    from bmcrit import numerics as N, regress
+    r = N.tables(); st = N.stored()
+    for k in ('textbook', 'two objects', 'toggle', 'grain', 'regulator', 'holders'):
+        assert r['floor'][k]['n_admitted'] == st['floor'][k]['n_admitted']
+        assert len(r['floor'][k]['lost_ln10']) == len(st['floor'][k]['lost_ln10'])
+    c = regress.compare({'a': r['monotone']}, {'a': {k: st['monotone'][k] for k in r['monotone']}}, keys=('a',))
+    assert c['pass'], c
+
+
+def test_designs():
+    from bmcrit.designs import similarity as S
+    st = load('self-record', 'designs', 'similarity.json')
+    assert round(S.fisher_rao_ratio(2.0), 2) == 1.25 and round(S.fisher_rao_ratio(5.0), 2) == 1.35
+    assert S.sd_ln_shift_ratio(100)[1] == st['precision_check']['100'][1]
+

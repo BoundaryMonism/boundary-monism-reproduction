@@ -200,10 +200,6 @@ def full_qsd(B):
 
 
 
-if __name__ == '__main__':
-    r = regenerate()
-    for x in r['records']: print(json.dumps(x))
-
 
 def regenerate(names=None, log=print):
     """records (one per case and grid eps), Figure 2's curves and the 120-digit check, for the cases in names

@@ -24,9 +24,13 @@ SLICES = {
     'disjointness': ('Criterion paper, Section 8.6: disjointness', models.disjointness),
     'subject_toy': ('The minimal subject model under the per-value reading', models.subject_toy),
     'figures': ('Both papers: every figure redrawn from the stored outputs', models.figures),
+    'redundancy': ('Criterion paper, Section 8.7: two integral controllers on one plant', models.redundancy),
+    'blankets': ('Criterion paper, Section 9 and Appendix E.5: Markov blankets on the regulator', models.blankets),
+    'numerics': ('Criterion paper, Appendix D: numerics and declared constants', models.numerics),
     'regulator_conditions': ('Self-record paper, Section 3.1 and Appendix B: the regulator\'s loop conditions', self_record.regulator_conditions),
     'ports': ('Both papers: published learning rules in the regulator', self_record.ports),
     'active_inference': ('Self-record paper, Appendix F: deep parametric active inference', self_record.active_inference),
+    'designs': ('Self-record paper, Appendix E: the proposed experiments\' designs', self_record.designs),
 }
 
 
@@ -55,6 +59,7 @@ def main(argv=None):
         log = lambda *a: print(*a, file=real, flush=True)
         with contextlib.redirect_stdout(io.StringIO()):      # the models' own progress lines
             C = fn(log=log, quick=quick)
+        for c in C.items: c.setdefault('check', nm)
         show(C.items); allc += C.items
         print('  -- %d claims, %d pass, %.0f s' % (len(C.items), sum(c['ok'] for c in C.items), time.time() - t), flush=True)
     nf = sum(not c['ok'] and not c.get('known') for c in allc); nd = sum(not c['ok'] and bool(c.get('known')) for c in allc)

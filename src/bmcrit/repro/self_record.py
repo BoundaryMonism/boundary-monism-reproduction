@@ -320,3 +320,55 @@ def active_inference(log=print, quick=False):
               known='the stored value at gamma = 1 is 0.057497, which rounds to 0.057; the table prints 0.058' if s0 == '0.2' else None)
         C.num('s = %s: posterior-belief ratio, gamma = 2 over 0.5' % s0, 'Table F.2', got[2] / got[0], ratio, 'stored')
     return C
+
+
+# ---------------------------------------------------------------------------------------------- Appendix E designs
+def designs(log=print, quick=False):
+    """Appendix E.2: the similarity design's power and trial costs. The Fisher-Rao ratios, the sample sizes from the
+    stored standard deviations and the precision check's standard deviations are recomputed; the full run also
+    recomputes the threshold's standard deviation and the linked design's fit with location and order terms."""
+    from ..designs import similarity as S, power as P
+    C = Claims('self-record: designs')
+    st = load_json('self-record', 'designs', 'similarity.json')
+    t = time.time()
+    fr = [S.fisher_rao_ratio(k) for k in (1e-4, 2.0, 5.0)]
+    C.num('precision ratio a 10% change in distance needs, nearby pairs', 'Appendix E.2', fr[0], '1.21', 'recomputed')
+    C.num('the same, pairs two posterior standard deviations apart (about)', 'Appendix E.2', fr[1], '1.25', 'recomputed', tol=0.005)
+    C.num('the same, pairs five posterior standard deviations apart (about)', 'Appendix E.2', fr[2], '1.35', 'recomputed', tol=0.005)
+    lk = st['linked_with_location_order_terms']; fb = st['fallback_reference_pair']
+    how = 'stored'
+    if not quick:
+        m, s = S.run_lo(fit_terms=True)
+        same = (m, s) == (lk['mean_lnk'], lk['sd_lnk'])
+        C.add('linked design with location and order terms: mean and SD of ln k equal the stored run', 'Appendix E.2 (source run)',
+              'equal' if same else '%r %r' % (m, s), 'equal', same, 'recomputed'); how = 'recomputed'
+    C.num('per-observer SD of ln k, linked design with location and order terms', 'Appendix E.2', lk['sd_lnk'], '0.065', how)
+    C.num('mean error of ln k', 'Appendix E.2', lk['mean_lnk'], '0.01', how)
+    C.num('per-observer SD of ln k, fallback design', 'Appendix E.2', fb['sd_lnk'], '0.142', 'stored')
+    ln11 = math.log(1.1); tot = lambda a, b: float(math.sqrt(a * a + b * b))
+    for name, sd, tau, n in (('linked', lk['sd_lnk'], 0.15, 34), ('linked', lk['sd_lnk'], 0.10, 19),
+                             ('fallback', fb['sd_lnk'], 0.15, 53), ('fallback', fb['sd_lnk'], 0.10, 38)):
+        C.add('observers for 90%% power, %s design, sigma_r = %.2f' % (name, tau), 'Appendix E.2',
+              P.n_for(tot(sd, tau), ln11), n, P.n_for(tot(sd, tau), ln11) == n, 'recomputed from the stored SD')
+    th = st['threshold_sd_ln']
+    if not quick:
+        x = S.sd_ln_threshold(140)
+        C.add('SD of ln threshold, 140 trials, equals the stored run', 'Appendix E.2 (source run)', x, th['140'], x == th['140'], 'recomputed')
+    C.num('SD of ln threshold from 140 trials per condition', 'Appendix E.2', th['140'], '0.095', 'recomputed' if not quick else 'stored')
+    sr = round(math.sqrt(2) * th['140'], 3)
+    C.num('sigma_r from 140 trials per condition (about)', 'Appendix E.2', sr, '0.13', 'from the stored SD', tol=0.006)
+    C.add('observers for 90% power at that sigma_r (about)', 'Appendix E.2', P.n_for(tot(lk['sd_lnk'], sr), ln11), 29,
+          P.n_for(tot(lk['sd_lnk'], sr), ln11) == 29, 'recomputed from the stored SDs, sigma_r = sqrt(2) x SD rounded to 0.135')
+    C.num('sigma_r from 280 trials per condition (about)', 'Appendix E.2', math.sqrt(2) * th['280'], '0.09', 'stored', tol=0.005)
+    pc = st['precision_check']
+    for n, paper in (('100', '0.21'), ('200', '0.14'), ('400', '0.10')):
+        m, s, _ = S.sd_ln_shift_ratio(int(n))
+        C.add('precision check: SD of the log ratio of criterion shifts, %s trials, equals the stored run' % n,
+              'Appendix E.2 (source run)', s, pc[n][1], s == pc[n][1], 'recomputed')
+        C.num('precision check: SD of the log ratio of criterion shifts, %s biased trials per condition and prior' % n,
+              'Appendix E.2', s, paper, 'recomputed')
+    rng = load_json('self-record', 'designs', 'mlds_fit.json')['summary']['transparency_ranges']
+    C.num('scale range assumed: the low end of the example data\'s fitted ranges (noise units)', 'Appendix E.2', min(rng), '5',
+          'stored fit of the example data', tol=0.2)
+    log('  designs (%.0f s)' % (time.time() - t))
+    return C

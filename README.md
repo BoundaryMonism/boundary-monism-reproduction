@@ -1,6 +1,7 @@
 # Reproduction repository: the individuation criterion and the self-record
 
-This repository holds the code and the stored run outputs behind two papers:
+This repository holds the code and the stored run outputs behind published results, and is meant to serve later
+papers as well. It currently backs two papers:
 
 1. *A Dynamical Criterion for Individuation in Markov Chains* (the criterion paper), in `papers/criterion/`.
 2. *The Self-Record: A Testable Criterion for Subjects of Experience* (the self-record paper), in `papers/self-record/`.
@@ -45,6 +46,9 @@ difference between a stored value and the printed one, with its explanation; it 
 | `toggle` | criterion, Section 8.4, Appendix D.4 | three regions' statistics; both regimes' stationary laws and the mass at the cap | the scoring, selections and own-return margins |
 | `two_objects` | criterion, Section 8.5 | every case's verdicts from the stored propagations; two fresh propagations | the scoring against the predictions |
 | `disjointness` | criterion, Section 8.6, Figure 6 | the free spins under every declaration; the slowest-bit triangle at the grid tolerances | the selections and overlaps over all arms |
+| `redundancy` | criterion, Section 8.7 (two integral controllers) | two regions (quick: one) | the selections and own-return failures |
+| `blankets` | criterion, Section 9, Appendix E.5 | the flow-dependence partitions and conditional informations of the regulator and its error-size variant | |
+| `numerics` | criterion, Section 3.2, Appendix D | floor sensitivity and every closure curve's statistics; the holder and designed curves and ratios from their chains (full run) | Table D2, the lower-edge controls, the span cap, the second engine's counts |
 | `subject_toy` | (the per-value evaluation) | the minimal subject model's stationary law | the per-value re-decisions |
 | `figures` | both papers, every figure | all eleven figures, compared pixel by pixel with the published images | |
 | `two_setters` | self-record, Appendix B.7 | the two working laws behind the failing candidate; direction for every candidate; four regions | the selection |
@@ -52,6 +56,7 @@ difference between a stored value and the printed one, with its explanation; it 
 | `ports` | criterion Table 5, Section 8.8; self-record Table 2 | one region | the selections, time broken and empty bands under every rule |
 | `active_inference` | self-record, Appendix F | the geometry; one simulated case | Tables F.1 and F.2 |
 | `herce` | self-record, Section 4.1, Appendix E.2 | the prior-use ratio from the OSF data (downloaded and hash-checked) | |
+| `designs` | self-record, Section 4.1, Appendix E | the Fisher–Rao ratios, sample sizes and the precision check; the threshold and linked-design fits (full run) | the fallback design's standard deviation, the fit of the example data |
 
 The Herce Castañón data are downloaded from OSF (doi 10.17605/OSF.IO/QYNJG) and checked against stored hashes. If OSF
 cannot be reached, point `BMCRIT_HERCE_FALLBACK` at a folder holding the same five files; the check says which source
@@ -66,9 +71,10 @@ all 243 stored unit outputs, which takes about a day on one core (`BMCRIT_SHARD=
 ```
 src/bmcrit/              the package
   engine.py              the criterion on one region of a large chain (own return and interaction read value by value)
+  region.py              a region's laws on a large chain: replaced law, cut laws, parents, drive, lower edge
   units.py               one evaluation of one region of one model (FAMILY:ARM:REGION)
   linalg.py, kry.py      stationary laws and propagators for large sparse chains
-  regulator/             the regulator and its variants, and the loop conditions
+  regulator/             the regulator and its variants, the loop conditions, and the comparison with Markov blankets
   two_setters/           the regulator with two self-records on one gain
   redundancy/            a body held by redundant controllers
   ports/                 published learning rules in the self-record's place
@@ -82,6 +88,8 @@ src/bmcrit/              the package
   two_objects/           two objects in a bowl
   active_inference/      deep parametric active inference through the loop conditions
   herce/                 fetch and reanalysis of Herce Castañón et al.'s data
+  designs/               power and trial costs of the self-record paper's proposed experiments
+  numerics.py            the criterion paper's Appendix D tables from the stored outputs
   figures/               the code of every figure in both papers
   repro/                 the reproduction checks
   check.py               runs the checks

@@ -1,5 +1,9 @@
-"""Reproduce the self-record paper's checked results: python papers/self-record/reproduce.py [two_setters] [herce]"""
+"""Reproduce the self-record paper's results: python papers/self-record/reproduce.py [--quick] [CHECK ...]"""
 import sys
 from bmcrit.check import main
 
-sys.exit(main(sys.argv[1:] or ['two_setters', 'herce']))
+CHECKS = ['regulator_conditions', 'regulator', 'two_setters', 'ports', 'herce', 'designs', 'active_inference', 'figures']
+
+if __name__ == '__main__':
+    args = sys.argv[1:]
+    sys.exit(main(args if [a for a in args if a != '--quick'] else args + CHECKS))

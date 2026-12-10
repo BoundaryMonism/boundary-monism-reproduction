@@ -1,0 +1,3522 @@
+{
+ "results": {
+  "400": {
+   "holder fixed bowl 0.01": {
+    "why": "admitted",
+    "band": [
+     0.12825302615436113,
+     119.40857537184799
+    ],
+    "cond": [],
+    "uncapped_n": 689
+   },
+   "holder fixed bowl 0.02": {
+    "why": "admitted",
+    "band": [
+     0.12825302615436113,
+     241.2902763747037
+    ],
+    "cond": [],
+    "uncapped_n": 382
+   },
+   "holder fixed bowl 0.05": {
+    "why": "admitted",
+    "band": [
+     0.12825302615436113,
+     622.7809001345958
+    ],
+    "cond": [],
+    "uncapped_n": 175
+   },
+   "holder fixed bowl 0.1": {
+    "why": "admitted",
+    "band": [
+     0.12825302615436113,
+     1319.0026751131106
+    ],
+    "cond": [],
+    "uncapped_n": 98
+   },
+   "holder fixed bowl 0.2": {
+    "why": "admitted",
+    "band": [
+     0.12825302615436113,
+     3019.50667380617
+    ],
+    "cond": [],
+    "uncapped_n": 57
+   },
+   "holder strong tilt 1e-6 0.01": {
+    "why": "no placement at tau_hi",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 1168
+   },
+   "holder strong tilt 1e-6 0.02": {
+    "why": "no placement at tau_hi",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 632
+   },
+   "holder strong tilt 1e-6 0.05": {
+    "why": "no placement at tau_hi",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 278
+   },
+   "holder strong tilt 1e-6 0.1": {
+    "why": "no placement at tau_hi",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 151
+   },
+   "holder strong tilt 1e-6 0.2": {
+    "why": "no placement at tau_hi",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 85
+   },
+   "holder strong tilt 1e-3 0.01": {
+    "why": "no placement at tau_hi",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 482
+   },
+   "holder strong tilt 1e-3 0.02": {
+    "why": "no placement at tau_hi",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 278
+   },
+   "holder strong tilt 1e-3 0.05": {
+    "why": "no placement at tau_hi",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 133
+   },
+   "holder strong tilt 1e-3 0.1": {
+    "why": "no placement at tau_hi",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 76
+   },
+   "holder strong tilt 1e-3 0.2": {
+    "why": "no placement at tau_hi",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 45
+   },
+   "holder strong tilt 30 0.01": {
+    "why": "admitted",
+    "band": [
+     7.651777213464405,
+     62.58914338346604
+    ],
+    "cond": [],
+    "uncapped_n": 635
+   },
+   "holder strong tilt 30 0.02": {
+    "why": "admitted",
+    "band": [
+     9.263907418398627,
+     126.47855020336155
+    ],
+    "cond": [],
+    "uncapped_n": 355
+   },
+   "holder strong tilt 30 0.05": {
+    "why": "admitted",
+    "band": [
+     24.591648003104236,
+     326.4528651236434
+    ],
+    "cond": [],
+    "uncapped_n": 165
+   },
+   "holder strong tilt 30 0.1": {
+    "why": "admitted",
+    "band": [
+     93.43018437406967,
+     691.4067167062399
+    ],
+    "cond": [],
+    "uncapped_n": 93
+   },
+   "holder strong tilt 30 0.2": {
+    "why": "admitted",
+    "band": [
+     441.72965761970414,
+     1582.7972279734972
+    ],
+    "cond": [],
+    "uncapped_n": 54
+   },
+   "holder strong tilt 3000 0.01": {
+    "why": "admitted",
+    "band": [
+     0.10433431115949461,
+     96.50739296657599
+    ],
+    "cond": [],
+    "uncapped_n": 688
+   },
+   "holder strong tilt 3000 0.02": {
+    "why": "admitted",
+    "band": [
+     0.10433431115949461,
+     195.0136561092068
+    ],
+    "cond": [],
+    "uncapped_n": 382
+   },
+   "holder strong tilt 3000 0.05": {
+    "why": "admitted",
+    "band": [
+     0.10433431115949461,
+     503.3389868150997
+    ],
+    "cond": [],
+    "uncapped_n": 175
+   },
+   "holder strong tilt 3000 0.1": {
+    "why": "admitted",
+    "band": [
+     0.10433431115949461,
+     1066.0338359686093
+    ],
+    "cond": [],
+    "uncapped_n": 98
+   },
+   "holder strong tilt 3000 0.2": {
+    "why": "admitted",
+    "band": [
+     0.10433431115949461,
+     2440.401709981244
+    ],
+    "cond": [],
+    "uncapped_n": 57
+   },
+   "holder weak tilt 1e-6 0.01": {
+    "why": "admitted",
+    "band": [
+     0.12640656901541344,
+     126.17284369275437
+    ],
+    "cond": [
+     "t"
+    ],
+    "uncapped_n": 696
+   },
+   "holder weak tilt 1e-6 0.02": {
+    "why": "admitted",
+    "band": [
+     0.12640656901541344,
+     255.2569935040813
+    ],
+    "cond": [
+     "t"
+    ],
+    "uncapped_n": 386
+   },
+   "holder weak tilt 1e-6 0.05": {
+    "why": "admitted",
+    "band": [
+     0.12640656901541344,
+     661.3259161205167
+    ],
+    "cond": [
+     "t"
+    ],
+    "uncapped_n": 177
+   },
+   "holder weak tilt 1e-6 0.1": {
+    "why": "admitted",
+    "band": [
+     0.12640656901541344,
+     1411.0518085064534
+    ],
+    "cond": [],
+    "uncapped_n": 99
+   },
+   "holder weak tilt 1e-6 0.2": {
+    "why": "admitted",
+    "band": [
+     0.12640656901541344,
+     3299.848392372816
+    ],
+    "cond": [],
+    "uncapped_n": 57
+   },
+   "holder trap 1e-6 0.01": {
+    "why": "no placement at tau_hi",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 1079
+   },
+   "holder trap 1e-6 0.02": {
+    "why": "no placement at tau_hi",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 578
+   },
+   "holder trap 1e-6 0.05": {
+    "why": "no placement at tau_hi",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 255
+   },
+   "holder trap 1e-6 0.1": {
+    "why": "no placement at tau_hi",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 139
+   },
+   "holder trap 1e-6 0.2": {
+    "why": "no placement at tau_hi",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 78
+   },
+   "holder trap 1e-3 0.01": {
+    "why": "no placement at tau_hi",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 385
+   },
+   "holder trap 1e-3 0.02": {
+    "why": "no placement at tau_hi",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 230
+   },
+   "holder trap 1e-3 0.05": {
+    "why": "no placement at tau_hi",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 114
+   },
+   "holder trap 1e-3 0.1": {
+    "why": "no placement at tau_hi",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 67
+   },
+   "holder trap 1e-3 0.2": {
+    "why": "no placement at tau_hi",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 40
+   },
+   "holder flame fixed 0.01": {
+    "why": "tau_hi < edge",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 0
+   },
+   "holder flame fixed 0.02": {
+    "why": "admitted",
+    "band": [
+     1.6350006569017148,
+     2.9868192701053666
+    ],
+    "cond": [],
+    "uncapped_n": 32
+   },
+   "holder flame fixed 0.05": {
+    "why": "admitted",
+    "band": [
+     1.6350006569017148,
+     9.114715144072571
+    ],
+    "cond": [],
+    "uncapped_n": 37
+   },
+   "holder flame fixed 0.1": {
+    "why": "admitted",
+    "band": [
+     1.6350006569017148,
+     19.98075853787231
+    ],
+    "cond": [],
+    "uncapped_n": 28
+   },
+   "holder flame supply 0.01": {
+    "why": "tau_hi < edge",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 0
+   },
+   "holder flame supply 0.02": {
+    "why": "own return",
+    "band": [
+     2.4156044309352214,
+     2.774770188525384
+    ],
+    "cond": [],
+    "uncapped_n": 29
+   },
+   "holder flame supply 0.05": {
+    "why": "own return",
+    "band": [
+     3.0594801512118672,
+     8.523597247352626
+    ],
+    "cond": [],
+    "uncapped_n": 36
+   },
+   "holder bound pair 0.01": {
+    "why": "tau_hi < edge",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 0
+   },
+   "holder bound pair 0.02": {
+    "why": "tau_hi < edge",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 0
+   },
+   "holder bound pair 0.05": {
+    "why": "admitted",
+    "band": [
+     4.94488428168129,
+     5.819738832308618
+    ],
+    "cond": [],
+    "uncapped_n": 5
+   },
+   "holder bound pair 0.1": {
+    "why": "admitted",
+    "band": [
+     4.94488428168129,
+     12.170416917277505
+    ],
+    "cond": [],
+    "uncapped_n": 11
+   },
+   "holder bound pair 0.2": {
+    "why": "admitted",
+    "band": [
+     4.94488428168129,
+     26.921761309967867
+    ],
+    "cond": [],
+    "uncapped_n": 11
+   },
+   "holder two-tilt 0.01": {
+    "why": "admitted",
+    "band": [
+     10.99062122373371,
+     65.58072296329735
+    ],
+    "cond": [
+     "t"
+    ],
+    "uncapped_n": 641
+   },
+   "holder two-tilt 0.02": {
+    "why": "admitted",
+    "band": [
+     17.59971181253911,
+     132.65483269322036
+    ],
+    "cond": [
+     "t"
+    ],
+    "uncapped_n": 358
+   },
+   "holder two-tilt 0.05": {
+    "why": "admitted",
+    "band": [
+     53.79254900597626,
+     343.49110004397767
+    ],
+    "cond": [
+     "t"
+    ],
+    "uncapped_n": 166
+   },
+   "holder two-tilt 0.1": {
+    "why": "admitted",
+    "band": [
+     159.3174276647111,
+     732.0592763752683
+    ],
+    "cond": [
+     "t"
+    ],
+    "uncapped_n": 94
+   },
+   "holder two-tilt 0.2": {
+    "why": "admitted",
+    "band": [
+     571.4116641263116,
+     1706.22608649454
+    ],
+    "cond": [
+     "t"
+    ],
+    "uncapped_n": 54
+   },
+   "row M4_fed_rs2 u1 u2 u3 0.01": {
+    "why": "admitted",
+    "band": [
+     0.5333337546774255,
+     0.8859090412520324
+    ],
+    "cond": [],
+    "uncapped_n": 292
+   },
+   "row M4_fed_rs2 u1 u2 u3 0.02": {
+    "why": "admitted",
+    "band": [
+     0.04903109486308481,
+     1.8055008543902789
+    ],
+    "cond": [
+     "F"
+    ],
+    "uncapped_n": 184
+   },
+   "row M4_fed_rs2 u1 u2 u3 0.05": {
+    "why": "admitted",
+    "band": [
+     0.04903109486308481,
+     4.689937898315222
+    ],
+    "cond": [],
+    "uncapped_n": 95
+   },
+   "row M4_fed_rs2 u1 u2 u3 0.1": {
+    "why": "admitted",
+    "band": [
+     0.04903109486308481,
+     9.955263532519552
+    ],
+    "cond": [],
+    "uncapped_n": 57
+   },
+   "row M4_fed_rs2 u1 u2 u3 0.2": {
+    "why": "admitted",
+    "band": [
+     0.04903109486308481,
+     22.81570532233252
+    ],
+    "cond": [],
+    "uncapped_n": 35
+   },
+   "row M4_loop u1 u2 u3 0.01": {
+    "why": "tau_hi < edge",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 0
+   },
+   "row M4_loop u1 u2 u3 0.02": {
+    "why": "tau_hi < edge",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 0
+   },
+   "row M4_loop u1 u2 u3 0.05": {
+    "why": "own return",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 34
+   },
+   "row M4_loop u1 u2 u3 0.1": {
+    "why": "own return",
+    "band": [
+     10.638979316161931,
+     10.638979316161931
+    ],
+    "cond": [],
+    "uncapped_n": 31
+   },
+   "row M4_loop u1 u2 u3 0.2": {
+    "why": "own return",
+    "band": [
+     8.364705902043179,
+     29.972253585847792
+    ],
+    "cond": [],
+    "uncapped_n": 23
+   },
+   "row M4_slaved u1 u2 u3 0.01": {
+    "why": "tau_hi < edge",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 0
+   },
+   "row M4_slaved u1 u2 u3 0.02": {
+    "why": "tau_hi < edge",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 0
+   },
+   "row M4_slaved u1 u2 u3 0.05": {
+    "why": "held",
+    "band": [
+     0.6385598865136946,
+     2.742812302249115
+    ],
+    "cond": [
+     "D"
+    ],
+    "uncapped_n": 31
+   },
+   "row M4_slaved u1 u2 u3 0.1": {
+    "why": "no placement at tau_hi",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 45
+   },
+   "row M4_slaved u1 u2 u3 0.2": {
+    "why": "no placement at tau_hi",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 33
+   },
+   "row M3_follower m1 m2 0.01": {
+    "why": "no placement at tau_hi",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 119
+   },
+   "row M3_follower m1 m2 0.02": {
+    "why": "no placement at tau_hi",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 96
+   },
+   "row M3_follower m1 m2 0.05": {
+    "why": "no placement at tau_hi",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 60
+   },
+   "row M3_follower m1 m2 0.1": {
+    "why": "no placement at tau_hi",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 39
+   },
+   "row M3_follower m1 m2 0.2": {
+    "why": "no placement at tau_hi",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 26
+   },
+   "row M3_follower h1 h2 h3 h4 0.01": {
+    "why": "admitted",
+    "band": [
+     0.5033689734995428,
+     0.5912204054571712
+    ],
+    "cond": [],
+    "uncapped_n": 18
+   },
+   "row M3_follower h1 h2 h3 h4 0.02": {
+    "why": "admitted",
+    "band": [
+     0.5033689734995428,
+     1.7449216539758254
+    ],
+    "cond": [],
+    "uncapped_n": 64
+   },
+   "row M3_follower h1 h2 h3 h4 0.05": {
+    "why": "admitted",
+    "band": [
+     0.5033689734995428,
+     6.323149370086622
+    ],
+    "cond": [],
+    "uncapped_n": 53
+   },
+   "row M3_follower h1 h2 h3 h4 0.1": {
+    "why": "admitted",
+    "band": [
+     0.5033689734995428,
+     14.978094023004571
+    ],
+    "cond": [],
+    "uncapped_n": 37
+   },
+   "row M3_follower h1 h2 h3 h4 0.2": {
+    "why": "admitted",
+    "band": [
+     0.5033689734995428,
+     36.07277615472021
+    ],
+    "cond": [],
+    "uncapped_n": 25
+   },
+   "row M2_Jp0 a1 a2 a3 a4 0.01": {
+    "why": "admitted",
+    "band": [
+     0.5033689734995431,
+     0.5912204054572386
+    ],
+    "cond": [],
+    "uncapped_n": 18
+   },
+   "row M2_Jp0 a1 a2 a3 a4 0.02": {
+    "why": "admitted",
+    "band": [
+     0.5033689734995431,
+     1.744921653976007
+    ],
+    "cond": [],
+    "uncapped_n": 64
+   },
+   "row M2_Jp0 a1 a2 a3 a4 0.05": {
+    "why": "admitted",
+    "band": [
+     0.5033689734995431,
+     6.323149370087181
+    ],
+    "cond": [],
+    "uncapped_n": 53
+   },
+   "row M2_Jp0 a1 a2 a3 a4 0.1": {
+    "why": "admitted",
+    "band": [
+     0.5033689734995431,
+     14.97809402300561
+    ],
+    "cond": [],
+    "uncapped_n": 37
+   },
+   "row M2_Jp0 a1 a2 a3 a4 0.2": {
+    "why": "admitted",
+    "band": [
+     0.5033689734995431,
+     36.07277615472203
+    ],
+    "cond": [],
+    "uncapped_n": 25
+   },
+   "row M2_Jp0 b1 b2 b3 b4 0.01": {
+    "why": "admitted",
+    "band": [
+     0.5033689734995431,
+     0.5912204054571956
+    ],
+    "cond": [],
+    "uncapped_n": 18
+   },
+   "row M2_Jp0 b1 b2 b3 b4 0.02": {
+    "why": "admitted",
+    "band": [
+     0.5033689734995431,
+     1.7449216539759902
+    ],
+    "cond": [],
+    "uncapped_n": 64
+   },
+   "row M2_Jp0 b1 b2 b3 b4 0.05": {
+    "why": "admitted",
+    "band": [
+     0.5033689734995431,
+     6.323149370086896
+    ],
+    "cond": [],
+    "uncapped_n": 53
+   },
+   "row M2_Jp0 b1 b2 b3 b4 0.1": {
+    "why": "admitted",
+    "band": [
+     0.5033689734995431,
+     14.978094023004717
+    ],
+    "cond": [],
+    "uncapped_n": 37
+   },
+   "row M2_Jp0 b1 b2 b3 b4 0.2": {
+    "why": "admitted",
+    "band": [
+     0.5033689734995431,
+     36.07277615471945
+    ],
+    "cond": [],
+    "uncapped_n": 25
+   },
+   "row A2 B 0.01": {
+    "why": "own return",
+    "band": [
+     1.1141611845511117,
+     30.719248958008563
+    ],
+    "cond": [],
+    "uncapped_n": 335
+   },
+   "row A2 B 0.02": {
+    "why": "own return",
+    "band": [
+     1.1141611845511117,
+     62.556839864396544
+    ],
+    "cond": [],
+    "uncapped_n": 205
+   },
+   "row A2 B 0.05": {
+    "why": "own return",
+    "band": [
+     1.1141611845511117,
+     162.20873439861558
+    ],
+    "cond": [],
+    "uncapped_n": 104
+   },
+   "row A2 B 0.1": {
+    "why": "own return",
+    "band": [
+     1.1141611845511117,
+     344.0738041352237
+    ],
+    "cond": [],
+    "uncapped_n": 62
+   },
+   "row A2 B 0.2": {
+    "why": "own return",
+    "band": [
+     1.1141611845511117,
+     788.274616926037
+    ],
+    "cond": [],
+    "uncapped_n": 37
+   },
+   "row P1_blocks a1 a2 a3 a4 a5 a6 0.01": {
+    "why": "admitted",
+    "band": [
+     1.6123714005888805,
+     5.76809620190695
+    ],
+    "cond": [],
+    "uncapped_n": 130
+   },
+   "row P1_blocks a1 a2 a3 a4 a5 a6 0.02": {
+    "why": "admitted",
+    "band": [
+     1.6123714005888805,
+     12.80407261007061
+    ],
+    "cond": [],
+    "uncapped_n": 106
+   },
+   "row P1_blocks a1 a2 a3 a4 a5 a6 0.05": {
+    "why": "admitted",
+    "band": [
+     1.6123714005888805,
+     34.86801980067285
+    ],
+    "cond": [],
+    "uncapped_n": 65
+   },
+   "row P1_blocks a1 a2 a3 a4 a5 a6 0.1": {
+    "why": "admitted",
+    "band": [
+     1.6123714005888805,
+     75.12801233673727
+    ],
+    "cond": [],
+    "uncapped_n": 42
+   },
+   "row P1_blocks a1 a2 a3 a4 a5 a6 0.2": {
+    "why": "admitted",
+    "band": [
+     1.6123714005888805,
+     173.4153669887317
+    ],
+    "cond": [],
+    "uncapped_n": 27
+   },
+   "row P1_blocks b1 b2 b3 0.01": {
+    "why": "tau_hi < edge",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 0
+   },
+   "row P1_blocks b1 b2 b3 0.02": {
+    "why": "tau_hi < edge",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 0
+   },
+   "row P1_blocks b1 b2 b3 0.05": {
+    "why": "tau_hi < edge",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 0
+   },
+   "row P1_blocks b1 b2 b3 0.1": {
+    "why": "tau_hi < edge",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 0
+   },
+   "row P1_blocks b1 b2 b3 0.2": {
+    "why": "admitted",
+    "band": [
+     0.7515486725615479,
+     1.6518613437494059
+    ],
+    "cond": [],
+    "uncapped_n": 6
+   },
+   "row P2_modulated u1 u2 u3 0.01": {
+    "why": "admitted",
+    "band": [
+     0.5045667914322534,
+     0.9546649790165468
+    ],
+    "cond": [],
+    "uncapped_n": 66
+   },
+   "row P2_modulated u1 u2 u3 0.02": {
+    "why": "admitted",
+    "band": [
+     0.5045667914322534,
+     2.5291993084256825
+    ],
+    "cond": [],
+    "uncapped_n": 83
+   },
+   "row P2_modulated u1 u2 u3 0.05": {
+    "why": "admitted",
+    "band": [
+     0.5045667914322534,
+     7.581672228848701
+    ],
+    "cond": [],
+    "uncapped_n": 57
+   },
+   "row P2_modulated u1 u2 u3 0.1": {
+    "why": "admitted",
+    "band": [
+     0.5045667914322534,
+     16.803999148723992
+    ],
+    "cond": [],
+    "uncapped_n": 38
+   },
+   "row P2_modulated u1 u2 u3 0.2": {
+    "why": "admitted",
+    "band": [
+     0.5045667914322534,
+     39.329306230220006
+    ],
+    "cond": [],
+    "uncapped_n": 25
+   },
+   "row N1_loop u1 u2 u3 u4 u5 0.01": {
+    "why": "tau_hi < edge",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 0
+   },
+   "row N1_loop u1 u2 u3 u4 u5 0.02": {
+    "why": "own return",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 23
+   },
+   "row N1_loop u1 u2 u3 u4 u5 0.05": {
+    "why": "own return",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 32
+   },
+   "row N1_loop u1 u2 u3 u4 u5 0.1": {
+    "why": "own return",
+    "band": [
+     9.63882081629968,
+     9.63882081629968
+    ],
+    "cond": [],
+    "uncapped_n": 25
+   },
+   "row N1_loop u1 u2 u3 u4 u5 0.2": {
+    "why": "own return",
+    "band": [
+     7.48956837233227,
+     22.363731326690196
+    ],
+    "cond": [],
+    "uncapped_n": 18
+   },
+   "row N2_follower u1 u2 u3 0.01": {
+    "why": "tau_hi < edge",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 0
+   },
+   "row N2_follower u1 u2 u3 0.02": {
+    "why": "tau_hi < edge",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 0
+   },
+   "row N2_follower u1 u2 u3 0.05": {
+    "why": "held",
+    "band": [
+     0.2783309554587193,
+     0.8246021873513925
+    ],
+    "cond": [
+     "h1",
+     "h4"
+    ],
+    "uncapped_n": 24
+   },
+   "row N2_follower u1 u2 u3 0.1": {
+    "why": "no placement at tau_hi",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 37
+   },
+   "row N2_follower u1 u2 u3 0.2": {
+    "why": "no placement at tau_hi",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 27
+   },
+   "row N2b_follower_weak u1 u2 u3 0.01": {
+    "why": "tau_hi < edge",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 0
+   },
+   "row N2b_follower_weak u1 u2 u3 0.02": {
+    "why": "tau_hi < edge",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 0
+   },
+   "row N2b_follower_weak u1 u2 u3 0.05": {
+    "why": "tau_hi < edge",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 0
+   },
+   "row N2b_follower_weak u1 u2 u3 0.1": {
+    "why": "tau_hi < edge",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 0
+   },
+   "row N2b_follower_weak u1 u2 u3 0.2": {
+    "why": "held",
+    "band": [
+     0.4313992362048207,
+     1.7754745587224037
+    ],
+    "cond": [
+     "h1"
+    ],
+    "uncapped_n": 9
+   },
+   "row A5 B 0.01": {
+    "why": "admitted",
+    "band": [
+     0.392618506721462,
+     4922.156775695377
+    ],
+    "cond": [],
+    "uncapped_n": 950
+   },
+   "row A5 B 0.02": {
+    "why": "admitted",
+    "band": [
+     0.392618506721462,
+     9945.99308192179
+    ],
+    "cond": [],
+    "uncapped_n": 514
+   },
+   "row A5 B 0.05": {
+    "why": "admitted",
+    "band": [
+     0.392618506721462,
+     25670.63779932184
+    ],
+    "cond": [],
+    "uncapped_n": 229
+   },
+   "row A5 B 0.1": {
+    "why": "admitted",
+    "band": [
+     0.392618506721462,
+     54368.17155297785
+    ],
+    "cond": [],
+    "uncapped_n": 126
+   },
+   "row A5 B 0.2": {
+    "why": "admitted",
+    "band": [
+     0.392618506721462,
+     124461.16865348947
+    ],
+    "cond": [],
+    "uncapped_n": 71
+   },
+   "row M3_memory m1 m2 0.01": {
+    "why": "admitted",
+    "band": [
+     0.4997533714519365,
+     19.805621696952223
+    ],
+    "cond": [
+     "h1"
+    ],
+    "uncapped_n": 371
+   },
+   "row M3_memory m1 m2 0.02": {
+    "why": "admitted",
+    "band": [
+     0.4997533714519365,
+     39.80764719560124
+    ],
+    "cond": [
+     "h1"
+    ],
+    "uncapped_n": 223
+   },
+   "row M3_memory m1 m2 0.05": {
+    "why": "admitted",
+    "band": [
+     0.4997533714519365,
+     101.34174241043348
+    ],
+    "cond": [
+     "h1"
+    ],
+    "uncapped_n": 110
+   },
+   "row M3_memory m1 m2 0.1": {
+    "why": "admitted",
+    "band": [
+     0.4997533714519365,
+     211.70299245267972
+    ],
+    "cond": [],
+    "uncapped_n": 65
+   },
+   "row M3_memory m1 m2 0.2": {
+    "why": "admitted",
+    "band": [
+     0.4997533714519365,
+     478.9655983655045
+    ],
+    "cond": [],
+    "uncapped_n": 39
+   }
+  },
+  "200": {
+   "holder fixed bowl 0.01": {
+    "why": "admitted",
+    "band": [
+     0.12825302615436113,
+     119.40857537184799
+    ],
+    "cond": [],
+    "uncapped_n": 689
+   },
+   "holder fixed bowl 0.02": {
+    "why": "admitted",
+    "band": [
+     0.12825302615436113,
+     241.2902763747037
+    ],
+    "cond": [],
+    "uncapped_n": 382
+   },
+   "holder fixed bowl 0.05": {
+    "why": "admitted",
+    "band": [
+     0.12825302615436113,
+     622.7809001345958
+    ],
+    "cond": [],
+    "uncapped_n": 175
+   },
+   "holder fixed bowl 0.1": {
+    "why": "admitted",
+    "band": [
+     0.12825302615436113,
+     1319.0026751131106
+    ],
+    "cond": [],
+    "uncapped_n": 98
+   },
+   "holder fixed bowl 0.2": {
+    "why": "admitted",
+    "band": [
+     0.12825302615436113,
+     3019.50667380617
+    ],
+    "cond": [],
+    "uncapped_n": 57
+   },
+   "holder strong tilt 1e-6 0.01": {
+    "why": "no placement at tau_hi",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 1168
+   },
+   "holder strong tilt 1e-6 0.02": {
+    "why": "no placement at tau_hi",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 632
+   },
+   "holder strong tilt 1e-6 0.05": {
+    "why": "no placement at tau_hi",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 278
+   },
+   "holder strong tilt 1e-6 0.1": {
+    "why": "no placement at tau_hi",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 151
+   },
+   "holder strong tilt 1e-6 0.2": {
+    "why": "no placement at tau_hi",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 85
+   },
+   "holder strong tilt 1e-3 0.01": {
+    "why": "no placement at tau_hi",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 482
+   },
+   "holder strong tilt 1e-3 0.02": {
+    "why": "no placement at tau_hi",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 278
+   },
+   "holder strong tilt 1e-3 0.05": {
+    "why": "no placement at tau_hi",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 133
+   },
+   "holder strong tilt 1e-3 0.1": {
+    "why": "no placement at tau_hi",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 76
+   },
+   "holder strong tilt 1e-3 0.2": {
+    "why": "no placement at tau_hi",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 45
+   },
+   "holder strong tilt 30 0.01": {
+    "why": "admitted",
+    "band": [
+     7.733016437143646,
+     62.58914338346604
+    ],
+    "cond": [],
+    "uncapped_n": 635
+   },
+   "holder strong tilt 30 0.02": {
+    "why": "admitted",
+    "band": [
+     9.336376286158268,
+     126.47855020336155
+    ],
+    "cond": [],
+    "uncapped_n": 355
+   },
+   "holder strong tilt 30 0.05": {
+    "why": "admitted",
+    "band": [
+     24.591648003104236,
+     326.4528651236434
+    ],
+    "cond": [],
+    "uncapped_n": 165
+   },
+   "holder strong tilt 30 0.1": {
+    "why": "admitted",
+    "band": [
+     93.43018437406967,
+     691.4067167062399
+    ],
+    "cond": [],
+    "uncapped_n": 93
+   },
+   "holder strong tilt 30 0.2": {
+    "why": "admitted",
+    "band": [
+     441.72965761970414,
+     1582.7972279734972
+    ],
+    "cond": [],
+    "uncapped_n": 54
+   },
+   "holder strong tilt 3000 0.01": {
+    "why": "admitted",
+    "band": [
+     0.10433431115949461,
+     96.50739296657599
+    ],
+    "cond": [],
+    "uncapped_n": 688
+   },
+   "holder strong tilt 3000 0.02": {
+    "why": "admitted",
+    "band": [
+     0.10433431115949461,
+     195.0136561092068
+    ],
+    "cond": [],
+    "uncapped_n": 382
+   },
+   "holder strong tilt 3000 0.05": {
+    "why": "admitted",
+    "band": [
+     0.10433431115949461,
+     503.3389868150997
+    ],
+    "cond": [],
+    "uncapped_n": 175
+   },
+   "holder strong tilt 3000 0.1": {
+    "why": "admitted",
+    "band": [
+     0.10433431115949461,
+     1066.0338359686093
+    ],
+    "cond": [],
+    "uncapped_n": 98
+   },
+   "holder strong tilt 3000 0.2": {
+    "why": "admitted",
+    "band": [
+     0.10433431115949461,
+     2440.401709981244
+    ],
+    "cond": [],
+    "uncapped_n": 57
+   },
+   "holder weak tilt 1e-6 0.01": {
+    "why": "admitted",
+    "band": [
+     0.12640656901541344,
+     126.17284369275437
+    ],
+    "cond": [
+     "t"
+    ],
+    "uncapped_n": 696
+   },
+   "holder weak tilt 1e-6 0.02": {
+    "why": "admitted",
+    "band": [
+     0.12640656901541344,
+     255.2569935040813
+    ],
+    "cond": [
+     "t"
+    ],
+    "uncapped_n": 386
+   },
+   "holder weak tilt 1e-6 0.05": {
+    "why": "admitted",
+    "band": [
+     0.12640656901541344,
+     661.3259161205167
+    ],
+    "cond": [
+     "t"
+    ],
+    "uncapped_n": 177
+   },
+   "holder weak tilt 1e-6 0.1": {
+    "why": "admitted",
+    "band": [
+     0.12640656901541344,
+     1411.0518085064534
+    ],
+    "cond": [],
+    "uncapped_n": 99
+   },
+   "holder weak tilt 1e-6 0.2": {
+    "why": "admitted",
+    "band": [
+     0.12640656901541344,
+     3299.848392372816
+    ],
+    "cond": [],
+    "uncapped_n": 57
+   },
+   "holder trap 1e-6 0.01": {
+    "why": "no placement at tau_hi",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 1079
+   },
+   "holder trap 1e-6 0.02": {
+    "why": "no placement at tau_hi",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 578
+   },
+   "holder trap 1e-6 0.05": {
+    "why": "no placement at tau_hi",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 255
+   },
+   "holder trap 1e-6 0.1": {
+    "why": "no placement at tau_hi",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 139
+   },
+   "holder trap 1e-6 0.2": {
+    "why": "no placement at tau_hi",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 78
+   },
+   "holder trap 1e-3 0.01": {
+    "why": "no placement at tau_hi",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 385
+   },
+   "holder trap 1e-3 0.02": {
+    "why": "no placement at tau_hi",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 230
+   },
+   "holder trap 1e-3 0.05": {
+    "why": "no placement at tau_hi",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 114
+   },
+   "holder trap 1e-3 0.1": {
+    "why": "no placement at tau_hi",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 67
+   },
+   "holder trap 1e-3 0.2": {
+    "why": "no placement at tau_hi",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 40
+   },
+   "holder flame fixed 0.01": {
+    "why": "tau_hi < edge",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 0
+   },
+   "holder flame fixed 0.02": {
+    "why": "admitted",
+    "band": [
+     1.6350006569017148,
+     2.9868192701053666
+    ],
+    "cond": [],
+    "uncapped_n": 32
+   },
+   "holder flame fixed 0.05": {
+    "why": "admitted",
+    "band": [
+     1.6350006569017148,
+     9.114715144072571
+    ],
+    "cond": [],
+    "uncapped_n": 37
+   },
+   "holder flame fixed 0.1": {
+    "why": "admitted",
+    "band": [
+     1.6350006569017148,
+     19.98075853787231
+    ],
+    "cond": [],
+    "uncapped_n": 28
+   },
+   "holder flame supply 0.01": {
+    "why": "tau_hi < edge",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 0
+   },
+   "holder flame supply 0.02": {
+    "why": "own return",
+    "band": [
+     2.4156044309352214,
+     2.774770188525384
+    ],
+    "cond": [],
+    "uncapped_n": 29
+   },
+   "holder flame supply 0.05": {
+    "why": "own return",
+    "band": [
+     3.0594801512118672,
+     8.523597247352626
+    ],
+    "cond": [],
+    "uncapped_n": 36
+   },
+   "holder bound pair 0.01": {
+    "why": "tau_hi < edge",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 0
+   },
+   "holder bound pair 0.02": {
+    "why": "tau_hi < edge",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 0
+   },
+   "holder bound pair 0.05": {
+    "why": "admitted",
+    "band": [
+     4.94488428168129,
+     5.819738832308618
+    ],
+    "cond": [],
+    "uncapped_n": 5
+   },
+   "holder bound pair 0.1": {
+    "why": "admitted",
+    "band": [
+     4.94488428168129,
+     12.170416917277505
+    ],
+    "cond": [],
+    "uncapped_n": 11
+   },
+   "holder bound pair 0.2": {
+    "why": "admitted",
+    "band": [
+     4.94488428168129,
+     26.921761309967867
+    ],
+    "cond": [],
+    "uncapped_n": 11
+   },
+   "holder two-tilt 0.01": {
+    "why": "admitted",
+    "band": [
+     10.941405411440408,
+     65.58072296329735
+    ],
+    "cond": [
+     "t"
+    ],
+    "uncapped_n": 641
+   },
+   "holder two-tilt 0.02": {
+    "why": "admitted",
+    "band": [
+     18.151995827916327,
+     132.65483269322036
+    ],
+    "cond": [
+     "t"
+    ],
+    "uncapped_n": 358
+   },
+   "holder two-tilt 0.05": {
+    "why": "admitted",
+    "band": [
+     53.79254900597626,
+     343.49110004397767
+    ],
+    "cond": [
+     "t"
+    ],
+    "uncapped_n": 166
+   },
+   "holder two-tilt 0.1": {
+    "why": "admitted",
+    "band": [
+     159.3174276647111,
+     732.0592763752683
+    ],
+    "cond": [
+     "t"
+    ],
+    "uncapped_n": 94
+   },
+   "holder two-tilt 0.2": {
+    "why": "admitted",
+    "band": [
+     571.4116641263116,
+     1706.22608649454
+    ],
+    "cond": [
+     "t"
+    ],
+    "uncapped_n": 54
+   },
+   "row M4_fed_rs2 u1 u2 u3 0.01": {
+    "why": "admitted",
+    "band": [
+     0.5403055181502008,
+     0.8859090412520324
+    ],
+    "cond": [],
+    "uncapped_n": 292
+   },
+   "row M4_fed_rs2 u1 u2 u3 0.02": {
+    "why": "admitted",
+    "band": [
+     0.04903109486308481,
+     1.8055008543902789
+    ],
+    "cond": [
+     "F"
+    ],
+    "uncapped_n": 184
+   },
+   "row M4_fed_rs2 u1 u2 u3 0.05": {
+    "why": "admitted",
+    "band": [
+     0.04903109486308481,
+     4.689937898315222
+    ],
+    "cond": [],
+    "uncapped_n": 95
+   },
+   "row M4_fed_rs2 u1 u2 u3 0.1": {
+    "why": "admitted",
+    "band": [
+     0.04903109486308481,
+     9.955263532519552
+    ],
+    "cond": [],
+    "uncapped_n": 57
+   },
+   "row M4_fed_rs2 u1 u2 u3 0.2": {
+    "why": "admitted",
+    "band": [
+     0.04903109486308481,
+     22.81570532233252
+    ],
+    "cond": [],
+    "uncapped_n": 35
+   },
+   "row M4_loop u1 u2 u3 0.01": {
+    "why": "tau_hi < edge",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 0
+   },
+   "row M4_loop u1 u2 u3 0.02": {
+    "why": "tau_hi < edge",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 0
+   },
+   "row M4_loop u1 u2 u3 0.05": {
+    "why": "own return",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 34
+   },
+   "row M4_loop u1 u2 u3 0.1": {
+    "why": "own return",
+    "band": [
+     10.638979316161931,
+     10.638979316161931
+    ],
+    "cond": [],
+    "uncapped_n": 31
+   },
+   "row M4_loop u1 u2 u3 0.2": {
+    "why": "own return",
+    "band": [
+     8.364705902043179,
+     29.972253585847792
+    ],
+    "cond": [],
+    "uncapped_n": 23
+   },
+   "row M4_slaved u1 u2 u3 0.01": {
+    "why": "tau_hi < edge",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 0
+   },
+   "row M4_slaved u1 u2 u3 0.02": {
+    "why": "tau_hi < edge",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 0
+   },
+   "row M4_slaved u1 u2 u3 0.05": {
+    "why": "held",
+    "band": [
+     0.6385598865136946,
+     2.742812302249115
+    ],
+    "cond": [
+     "D"
+    ],
+    "uncapped_n": 31
+   },
+   "row M4_slaved u1 u2 u3 0.1": {
+    "why": "no placement at tau_hi",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 45
+   },
+   "row M4_slaved u1 u2 u3 0.2": {
+    "why": "no placement at tau_hi",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 33
+   },
+   "row M3_follower m1 m2 0.01": {
+    "why": "no placement at tau_hi",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 119
+   },
+   "row M3_follower m1 m2 0.02": {
+    "why": "no placement at tau_hi",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 96
+   },
+   "row M3_follower m1 m2 0.05": {
+    "why": "no placement at tau_hi",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 60
+   },
+   "row M3_follower m1 m2 0.1": {
+    "why": "no placement at tau_hi",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 39
+   },
+   "row M3_follower m1 m2 0.2": {
+    "why": "no placement at tau_hi",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 26
+   },
+   "row M3_follower h1 h2 h3 h4 0.01": {
+    "why": "admitted",
+    "band": [
+     0.5033689734995428,
+     0.5912204054571712
+    ],
+    "cond": [],
+    "uncapped_n": 18
+   },
+   "row M3_follower h1 h2 h3 h4 0.02": {
+    "why": "admitted",
+    "band": [
+     0.5033689734995428,
+     1.7449216539758254
+    ],
+    "cond": [],
+    "uncapped_n": 64
+   },
+   "row M3_follower h1 h2 h3 h4 0.05": {
+    "why": "admitted",
+    "band": [
+     0.5033689734995428,
+     6.323149370086622
+    ],
+    "cond": [],
+    "uncapped_n": 53
+   },
+   "row M3_follower h1 h2 h3 h4 0.1": {
+    "why": "admitted",
+    "band": [
+     0.5033689734995428,
+     14.978094023004571
+    ],
+    "cond": [],
+    "uncapped_n": 37
+   },
+   "row M3_follower h1 h2 h3 h4 0.2": {
+    "why": "admitted",
+    "band": [
+     0.5033689734995428,
+     36.07277615472021
+    ],
+    "cond": [],
+    "uncapped_n": 25
+   },
+   "row M2_Jp0 a1 a2 a3 a4 0.01": {
+    "why": "admitted",
+    "band": [
+     0.5033689734995431,
+     0.5912204054572386
+    ],
+    "cond": [],
+    "uncapped_n": 18
+   },
+   "row M2_Jp0 a1 a2 a3 a4 0.02": {
+    "why": "admitted",
+    "band": [
+     0.5033689734995431,
+     1.744921653976007
+    ],
+    "cond": [],
+    "uncapped_n": 64
+   },
+   "row M2_Jp0 a1 a2 a3 a4 0.05": {
+    "why": "admitted",
+    "band": [
+     0.5033689734995431,
+     6.323149370087181
+    ],
+    "cond": [],
+    "uncapped_n": 53
+   },
+   "row M2_Jp0 a1 a2 a3 a4 0.1": {
+    "why": "admitted",
+    "band": [
+     0.5033689734995431,
+     14.97809402300561
+    ],
+    "cond": [],
+    "uncapped_n": 37
+   },
+   "row M2_Jp0 a1 a2 a3 a4 0.2": {
+    "why": "admitted",
+    "band": [
+     0.5033689734995431,
+     36.07277615472203
+    ],
+    "cond": [],
+    "uncapped_n": 25
+   },
+   "row M2_Jp0 b1 b2 b3 b4 0.01": {
+    "why": "admitted",
+    "band": [
+     0.5033689734995431,
+     0.5912204054571956
+    ],
+    "cond": [],
+    "uncapped_n": 18
+   },
+   "row M2_Jp0 b1 b2 b3 b4 0.02": {
+    "why": "admitted",
+    "band": [
+     0.5033689734995431,
+     1.7449216539759902
+    ],
+    "cond": [],
+    "uncapped_n": 64
+   },
+   "row M2_Jp0 b1 b2 b3 b4 0.05": {
+    "why": "admitted",
+    "band": [
+     0.5033689734995431,
+     6.323149370086896
+    ],
+    "cond": [],
+    "uncapped_n": 53
+   },
+   "row M2_Jp0 b1 b2 b3 b4 0.1": {
+    "why": "admitted",
+    "band": [
+     0.5033689734995431,
+     14.978094023004717
+    ],
+    "cond": [],
+    "uncapped_n": 37
+   },
+   "row M2_Jp0 b1 b2 b3 b4 0.2": {
+    "why": "admitted",
+    "band": [
+     0.5033689734995431,
+     36.07277615471945
+    ],
+    "cond": [],
+    "uncapped_n": 25
+   },
+   "row A2 B 0.01": {
+    "why": "own return",
+    "band": [
+     1.1141611845511117,
+     30.719248958008563
+    ],
+    "cond": [],
+    "uncapped_n": 335
+   },
+   "row A2 B 0.02": {
+    "why": "own return",
+    "band": [
+     1.1141611845511117,
+     62.556839864396544
+    ],
+    "cond": [],
+    "uncapped_n": 205
+   },
+   "row A2 B 0.05": {
+    "why": "own return",
+    "band": [
+     1.1141611845511117,
+     162.20873439861558
+    ],
+    "cond": [],
+    "uncapped_n": 104
+   },
+   "row A2 B 0.1": {
+    "why": "own return",
+    "band": [
+     1.1141611845511117,
+     344.0738041352237
+    ],
+    "cond": [],
+    "uncapped_n": 62
+   },
+   "row A2 B 0.2": {
+    "why": "own return",
+    "band": [
+     1.1141611845511117,
+     788.274616926037
+    ],
+    "cond": [],
+    "uncapped_n": 37
+   },
+   "row P1_blocks a1 a2 a3 a4 a5 a6 0.01": {
+    "why": "admitted",
+    "band": [
+     1.6123714005888805,
+     5.76809620190695
+    ],
+    "cond": [],
+    "uncapped_n": 130
+   },
+   "row P1_blocks a1 a2 a3 a4 a5 a6 0.02": {
+    "why": "admitted",
+    "band": [
+     1.6123714005888805,
+     12.80407261007061
+    ],
+    "cond": [],
+    "uncapped_n": 106
+   },
+   "row P1_blocks a1 a2 a3 a4 a5 a6 0.05": {
+    "why": "admitted",
+    "band": [
+     1.6123714005888805,
+     34.86801980067285
+    ],
+    "cond": [],
+    "uncapped_n": 65
+   },
+   "row P1_blocks a1 a2 a3 a4 a5 a6 0.1": {
+    "why": "admitted",
+    "band": [
+     1.6123714005888805,
+     75.12801233673727
+    ],
+    "cond": [],
+    "uncapped_n": 42
+   },
+   "row P1_blocks a1 a2 a3 a4 a5 a6 0.2": {
+    "why": "admitted",
+    "band": [
+     1.6123714005888805,
+     173.4153669887317
+    ],
+    "cond": [],
+    "uncapped_n": 27
+   },
+   "row P1_blocks b1 b2 b3 0.01": {
+    "why": "tau_hi < edge",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 0
+   },
+   "row P1_blocks b1 b2 b3 0.02": {
+    "why": "tau_hi < edge",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 0
+   },
+   "row P1_blocks b1 b2 b3 0.05": {
+    "why": "tau_hi < edge",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 0
+   },
+   "row P1_blocks b1 b2 b3 0.1": {
+    "why": "tau_hi < edge",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 0
+   },
+   "row P1_blocks b1 b2 b3 0.2": {
+    "why": "admitted",
+    "band": [
+     0.7515486725615479,
+     1.6518613437494059
+    ],
+    "cond": [],
+    "uncapped_n": 6
+   },
+   "row P2_modulated u1 u2 u3 0.01": {
+    "why": "admitted",
+    "band": [
+     0.5045667914322534,
+     0.9546649790165468
+    ],
+    "cond": [],
+    "uncapped_n": 66
+   },
+   "row P2_modulated u1 u2 u3 0.02": {
+    "why": "admitted",
+    "band": [
+     0.5045667914322534,
+     2.5291993084256825
+    ],
+    "cond": [],
+    "uncapped_n": 83
+   },
+   "row P2_modulated u1 u2 u3 0.05": {
+    "why": "admitted",
+    "band": [
+     0.5045667914322534,
+     7.581672228848701
+    ],
+    "cond": [],
+    "uncapped_n": 57
+   },
+   "row P2_modulated u1 u2 u3 0.1": {
+    "why": "admitted",
+    "band": [
+     0.5045667914322534,
+     16.803999148723992
+    ],
+    "cond": [],
+    "uncapped_n": 38
+   },
+   "row P2_modulated u1 u2 u3 0.2": {
+    "why": "admitted",
+    "band": [
+     0.5045667914322534,
+     39.329306230220006
+    ],
+    "cond": [],
+    "uncapped_n": 25
+   },
+   "row N1_loop u1 u2 u3 u4 u5 0.01": {
+    "why": "tau_hi < edge",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 0
+   },
+   "row N1_loop u1 u2 u3 u4 u5 0.02": {
+    "why": "own return",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 23
+   },
+   "row N1_loop u1 u2 u3 u4 u5 0.05": {
+    "why": "own return",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 32
+   },
+   "row N1_loop u1 u2 u3 u4 u5 0.1": {
+    "why": "own return",
+    "band": [
+     9.63882081629968,
+     9.63882081629968
+    ],
+    "cond": [],
+    "uncapped_n": 25
+   },
+   "row N1_loop u1 u2 u3 u4 u5 0.2": {
+    "why": "own return",
+    "band": [
+     7.48956837233227,
+     22.363731326690196
+    ],
+    "cond": [],
+    "uncapped_n": 18
+   },
+   "row N2_follower u1 u2 u3 0.01": {
+    "why": "tau_hi < edge",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 0
+   },
+   "row N2_follower u1 u2 u3 0.02": {
+    "why": "tau_hi < edge",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 0
+   },
+   "row N2_follower u1 u2 u3 0.05": {
+    "why": "held",
+    "band": [
+     0.2783309554587193,
+     0.8246021873513925
+    ],
+    "cond": [
+     "h1",
+     "h4"
+    ],
+    "uncapped_n": 24
+   },
+   "row N2_follower u1 u2 u3 0.1": {
+    "why": "no placement at tau_hi",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 37
+   },
+   "row N2_follower u1 u2 u3 0.2": {
+    "why": "no placement at tau_hi",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 27
+   },
+   "row N2b_follower_weak u1 u2 u3 0.01": {
+    "why": "tau_hi < edge",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 0
+   },
+   "row N2b_follower_weak u1 u2 u3 0.02": {
+    "why": "tau_hi < edge",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 0
+   },
+   "row N2b_follower_weak u1 u2 u3 0.05": {
+    "why": "tau_hi < edge",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 0
+   },
+   "row N2b_follower_weak u1 u2 u3 0.1": {
+    "why": "tau_hi < edge",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 0
+   },
+   "row N2b_follower_weak u1 u2 u3 0.2": {
+    "why": "held",
+    "band": [
+     0.4313992362048207,
+     1.7754745587224037
+    ],
+    "cond": [
+     "h1"
+    ],
+    "uncapped_n": 9
+   },
+   "row A5 B 0.01": {
+    "why": "admitted",
+    "band": [
+     0.392618506721462,
+     4922.156775695377
+    ],
+    "cond": [],
+    "uncapped_n": 950
+   },
+   "row A5 B 0.02": {
+    "why": "admitted",
+    "band": [
+     0.392618506721462,
+     9945.99308192179
+    ],
+    "cond": [],
+    "uncapped_n": 514
+   },
+   "row A5 B 0.05": {
+    "why": "admitted",
+    "band": [
+     0.392618506721462,
+     25670.63779932184
+    ],
+    "cond": [],
+    "uncapped_n": 229
+   },
+   "row A5 B 0.1": {
+    "why": "admitted",
+    "band": [
+     0.392618506721462,
+     54368.17155297785
+    ],
+    "cond": [],
+    "uncapped_n": 126
+   },
+   "row A5 B 0.2": {
+    "why": "admitted",
+    "band": [
+     0.392618506721462,
+     124461.16865348947
+    ],
+    "cond": [],
+    "uncapped_n": 71
+   },
+   "row M3_memory m1 m2 0.01": {
+    "why": "admitted",
+    "band": [
+     0.4997533714519365,
+     19.805621696952223
+    ],
+    "cond": [
+     "h1"
+    ],
+    "uncapped_n": 371
+   },
+   "row M3_memory m1 m2 0.02": {
+    "why": "admitted",
+    "band": [
+     0.4997533714519365,
+     39.80764719560124
+    ],
+    "cond": [
+     "h1"
+    ],
+    "uncapped_n": 223
+   },
+   "row M3_memory m1 m2 0.05": {
+    "why": "admitted",
+    "band": [
+     0.4997533714519365,
+     101.34174241043348
+    ],
+    "cond": [
+     "h1"
+    ],
+    "uncapped_n": 110
+   },
+   "row M3_memory m1 m2 0.1": {
+    "why": "admitted",
+    "band": [
+     0.4997533714519365,
+     211.70299245267972
+    ],
+    "cond": [],
+    "uncapped_n": 65
+   },
+   "row M3_memory m1 m2 0.2": {
+    "why": "admitted",
+    "band": [
+     0.4997533714519365,
+     478.9655983655045
+    ],
+    "cond": [],
+    "uncapped_n": 39
+   }
+  },
+  "800": {
+   "holder fixed bowl 0.01": {
+    "why": "admitted",
+    "band": [
+     0.12825302615436113,
+     119.40857537184799
+    ],
+    "cond": [],
+    "uncapped_n": 689
+   },
+   "holder fixed bowl 0.02": {
+    "why": "admitted",
+    "band": [
+     0.12825302615436113,
+     241.2902763747037
+    ],
+    "cond": [],
+    "uncapped_n": 382
+   },
+   "holder fixed bowl 0.05": {
+    "why": "admitted",
+    "band": [
+     0.12825302615436113,
+     622.7809001345958
+    ],
+    "cond": [],
+    "uncapped_n": 175
+   },
+   "holder fixed bowl 0.1": {
+    "why": "admitted",
+    "band": [
+     0.12825302615436113,
+     1319.0026751131106
+    ],
+    "cond": [],
+    "uncapped_n": 98
+   },
+   "holder fixed bowl 0.2": {
+    "why": "admitted",
+    "band": [
+     0.12825302615436113,
+     3019.50667380617
+    ],
+    "cond": [],
+    "uncapped_n": 57
+   },
+   "holder strong tilt 1e-6 0.01": {
+    "why": "no placement at tau_hi",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 1168
+   },
+   "holder strong tilt 1e-6 0.02": {
+    "why": "no placement at tau_hi",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 632
+   },
+   "holder strong tilt 1e-6 0.05": {
+    "why": "no placement at tau_hi",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 278
+   },
+   "holder strong tilt 1e-6 0.1": {
+    "why": "no placement at tau_hi",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 151
+   },
+   "holder strong tilt 1e-6 0.2": {
+    "why": "no placement at tau_hi",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 85
+   },
+   "holder strong tilt 1e-3 0.01": {
+    "why": "no placement at tau_hi",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 482
+   },
+   "holder strong tilt 1e-3 0.02": {
+    "why": "no placement at tau_hi",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 278
+   },
+   "holder strong tilt 1e-3 0.05": {
+    "why": "no placement at tau_hi",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 133
+   },
+   "holder strong tilt 1e-3 0.1": {
+    "why": "no placement at tau_hi",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 76
+   },
+   "holder strong tilt 1e-3 0.2": {
+    "why": "no placement at tau_hi",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 45
+   },
+   "holder strong tilt 30 0.01": {
+    "why": "admitted",
+    "band": [
+     7.668124218654128,
+     62.58914338346604
+    ],
+    "cond": [],
+    "uncapped_n": 635
+   },
+   "holder strong tilt 30 0.02": {
+    "why": "admitted",
+    "band": [
+     9.263907418398627,
+     126.47855020336155
+    ],
+    "cond": [],
+    "uncapped_n": 355
+   },
+   "holder strong tilt 30 0.05": {
+    "why": "admitted",
+    "band": [
+     24.591648003104236,
+     326.4528651236434
+    ],
+    "cond": [],
+    "uncapped_n": 165
+   },
+   "holder strong tilt 30 0.1": {
+    "why": "admitted",
+    "band": [
+     93.43018437406967,
+     691.4067167062399
+    ],
+    "cond": [],
+    "uncapped_n": 93
+   },
+   "holder strong tilt 30 0.2": {
+    "why": "admitted",
+    "band": [
+     441.72965761970414,
+     1582.7972279734972
+    ],
+    "cond": [],
+    "uncapped_n": 54
+   },
+   "holder strong tilt 3000 0.01": {
+    "why": "admitted",
+    "band": [
+     0.10433431115949461,
+     96.50739296657599
+    ],
+    "cond": [],
+    "uncapped_n": 688
+   },
+   "holder strong tilt 3000 0.02": {
+    "why": "admitted",
+    "band": [
+     0.10433431115949461,
+     195.0136561092068
+    ],
+    "cond": [],
+    "uncapped_n": 382
+   },
+   "holder strong tilt 3000 0.05": {
+    "why": "admitted",
+    "band": [
+     0.10433431115949461,
+     503.3389868150997
+    ],
+    "cond": [],
+    "uncapped_n": 175
+   },
+   "holder strong tilt 3000 0.1": {
+    "why": "admitted",
+    "band": [
+     0.10433431115949461,
+     1066.0338359686093
+    ],
+    "cond": [],
+    "uncapped_n": 98
+   },
+   "holder strong tilt 3000 0.2": {
+    "why": "admitted",
+    "band": [
+     0.10433431115949461,
+     2440.401709981244
+    ],
+    "cond": [],
+    "uncapped_n": 57
+   },
+   "holder weak tilt 1e-6 0.01": {
+    "why": "admitted",
+    "band": [
+     0.12640656901541344,
+     126.17284369275437
+    ],
+    "cond": [
+     "t"
+    ],
+    "uncapped_n": 696
+   },
+   "holder weak tilt 1e-6 0.02": {
+    "why": "admitted",
+    "band": [
+     0.12640656901541344,
+     255.2569935040813
+    ],
+    "cond": [
+     "t"
+    ],
+    "uncapped_n": 386
+   },
+   "holder weak tilt 1e-6 0.05": {
+    "why": "admitted",
+    "band": [
+     0.12640656901541344,
+     661.3259161205167
+    ],
+    "cond": [
+     "t"
+    ],
+    "uncapped_n": 177
+   },
+   "holder weak tilt 1e-6 0.1": {
+    "why": "admitted",
+    "band": [
+     0.12640656901541344,
+     1411.0518085064534
+    ],
+    "cond": [],
+    "uncapped_n": 99
+   },
+   "holder weak tilt 1e-6 0.2": {
+    "why": "admitted",
+    "band": [
+     0.12640656901541344,
+     3299.848392372816
+    ],
+    "cond": [],
+    "uncapped_n": 57
+   },
+   "holder trap 1e-6 0.01": {
+    "why": "no placement at tau_hi",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 1079
+   },
+   "holder trap 1e-6 0.02": {
+    "why": "no placement at tau_hi",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 578
+   },
+   "holder trap 1e-6 0.05": {
+    "why": "no placement at tau_hi",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 255
+   },
+   "holder trap 1e-6 0.1": {
+    "why": "no placement at tau_hi",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 139
+   },
+   "holder trap 1e-6 0.2": {
+    "why": "no placement at tau_hi",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 78
+   },
+   "holder trap 1e-3 0.01": {
+    "why": "no placement at tau_hi",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 385
+   },
+   "holder trap 1e-3 0.02": {
+    "why": "no placement at tau_hi",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 230
+   },
+   "holder trap 1e-3 0.05": {
+    "why": "no placement at tau_hi",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 114
+   },
+   "holder trap 1e-3 0.1": {
+    "why": "no placement at tau_hi",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 67
+   },
+   "holder trap 1e-3 0.2": {
+    "why": "no placement at tau_hi",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 40
+   },
+   "holder flame fixed 0.01": {
+    "why": "tau_hi < edge",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 0
+   },
+   "holder flame fixed 0.02": {
+    "why": "admitted",
+    "band": [
+     1.6350006569017148,
+     2.9868192701053666
+    ],
+    "cond": [],
+    "uncapped_n": 32
+   },
+   "holder flame fixed 0.05": {
+    "why": "admitted",
+    "band": [
+     1.6350006569017148,
+     9.114715144072571
+    ],
+    "cond": [],
+    "uncapped_n": 37
+   },
+   "holder flame fixed 0.1": {
+    "why": "admitted",
+    "band": [
+     1.6350006569017148,
+     19.98075853787231
+    ],
+    "cond": [],
+    "uncapped_n": 28
+   },
+   "holder flame supply 0.01": {
+    "why": "tau_hi < edge",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 0
+   },
+   "holder flame supply 0.02": {
+    "why": "own return",
+    "band": [
+     2.4156044309352214,
+     2.774770188525384
+    ],
+    "cond": [],
+    "uncapped_n": 29
+   },
+   "holder flame supply 0.05": {
+    "why": "own return",
+    "band": [
+     3.0594801512118672,
+     8.523597247352626
+    ],
+    "cond": [],
+    "uncapped_n": 36
+   },
+   "holder bound pair 0.01": {
+    "why": "tau_hi < edge",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 0
+   },
+   "holder bound pair 0.02": {
+    "why": "tau_hi < edge",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 0
+   },
+   "holder bound pair 0.05": {
+    "why": "admitted",
+    "band": [
+     4.94488428168129,
+     5.819738832308618
+    ],
+    "cond": [],
+    "uncapped_n": 5
+   },
+   "holder bound pair 0.1": {
+    "why": "admitted",
+    "band": [
+     4.94488428168129,
+     12.170416917277505
+    ],
+    "cond": [],
+    "uncapped_n": 11
+   },
+   "holder bound pair 0.2": {
+    "why": "admitted",
+    "band": [
+     4.94488428168129,
+     26.921761309967867
+    ],
+    "cond": [],
+    "uncapped_n": 11
+   },
+   "holder two-tilt 0.01": {
+    "why": "admitted",
+    "band": [
+     10.937773334217157,
+     65.58072296329735
+    ],
+    "cond": [
+     "t"
+    ],
+    "uncapped_n": 641
+   },
+   "holder two-tilt 0.02": {
+    "why": "admitted",
+    "band": [
+     17.59971181253911,
+     132.65483269322036
+    ],
+    "cond": [
+     "t"
+    ],
+    "uncapped_n": 358
+   },
+   "holder two-tilt 0.05": {
+    "why": "admitted",
+    "band": [
+     53.79254900597626,
+     343.49110004397767
+    ],
+    "cond": [
+     "t"
+    ],
+    "uncapped_n": 166
+   },
+   "holder two-tilt 0.1": {
+    "why": "admitted",
+    "band": [
+     159.3174276647111,
+     732.0592763752683
+    ],
+    "cond": [
+     "t"
+    ],
+    "uncapped_n": 94
+   },
+   "holder two-tilt 0.2": {
+    "why": "admitted",
+    "band": [
+     571.4116641263116,
+     1706.22608649454
+    ],
+    "cond": [
+     "t"
+    ],
+    "uncapped_n": 54
+   },
+   "row M4_fed_rs2 u1 u2 u3 0.01": {
+    "why": "admitted",
+    "band": [
+     0.5333337546774255,
+     0.8859090412520324
+    ],
+    "cond": [],
+    "uncapped_n": 292
+   },
+   "row M4_fed_rs2 u1 u2 u3 0.02": {
+    "why": "admitted",
+    "band": [
+     0.04903109486308481,
+     1.8055008543902789
+    ],
+    "cond": [
+     "F"
+    ],
+    "uncapped_n": 184
+   },
+   "row M4_fed_rs2 u1 u2 u3 0.05": {
+    "why": "admitted",
+    "band": [
+     0.04903109486308481,
+     4.689937898315222
+    ],
+    "cond": [],
+    "uncapped_n": 95
+   },
+   "row M4_fed_rs2 u1 u2 u3 0.1": {
+    "why": "admitted",
+    "band": [
+     0.04903109486308481,
+     9.955263532519552
+    ],
+    "cond": [],
+    "uncapped_n": 57
+   },
+   "row M4_fed_rs2 u1 u2 u3 0.2": {
+    "why": "admitted",
+    "band": [
+     0.04903109486308481,
+     22.81570532233252
+    ],
+    "cond": [],
+    "uncapped_n": 35
+   },
+   "row M4_loop u1 u2 u3 0.01": {
+    "why": "tau_hi < edge",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 0
+   },
+   "row M4_loop u1 u2 u3 0.02": {
+    "why": "tau_hi < edge",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 0
+   },
+   "row M4_loop u1 u2 u3 0.05": {
+    "why": "own return",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 34
+   },
+   "row M4_loop u1 u2 u3 0.1": {
+    "why": "own return",
+    "band": [
+     10.638979316161931,
+     10.638979316161931
+    ],
+    "cond": [],
+    "uncapped_n": 31
+   },
+   "row M4_loop u1 u2 u3 0.2": {
+    "why": "own return",
+    "band": [
+     8.364705902043179,
+     29.972253585847792
+    ],
+    "cond": [],
+    "uncapped_n": 23
+   },
+   "row M4_slaved u1 u2 u3 0.01": {
+    "why": "tau_hi < edge",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 0
+   },
+   "row M4_slaved u1 u2 u3 0.02": {
+    "why": "tau_hi < edge",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 0
+   },
+   "row M4_slaved u1 u2 u3 0.05": {
+    "why": "held",
+    "band": [
+     0.6385598865136946,
+     2.742812302249115
+    ],
+    "cond": [
+     "D"
+    ],
+    "uncapped_n": 31
+   },
+   "row M4_slaved u1 u2 u3 0.1": {
+    "why": "no placement at tau_hi",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 45
+   },
+   "row M4_slaved u1 u2 u3 0.2": {
+    "why": "no placement at tau_hi",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 33
+   },
+   "row M3_follower m1 m2 0.01": {
+    "why": "no placement at tau_hi",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 119
+   },
+   "row M3_follower m1 m2 0.02": {
+    "why": "no placement at tau_hi",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 96
+   },
+   "row M3_follower m1 m2 0.05": {
+    "why": "no placement at tau_hi",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 60
+   },
+   "row M3_follower m1 m2 0.1": {
+    "why": "no placement at tau_hi",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 39
+   },
+   "row M3_follower m1 m2 0.2": {
+    "why": "no placement at tau_hi",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 26
+   },
+   "row M3_follower h1 h2 h3 h4 0.01": {
+    "why": "admitted",
+    "band": [
+     0.5033689734995428,
+     0.5912204054571712
+    ],
+    "cond": [],
+    "uncapped_n": 18
+   },
+   "row M3_follower h1 h2 h3 h4 0.02": {
+    "why": "admitted",
+    "band": [
+     0.5033689734995428,
+     1.7449216539758254
+    ],
+    "cond": [],
+    "uncapped_n": 64
+   },
+   "row M3_follower h1 h2 h3 h4 0.05": {
+    "why": "admitted",
+    "band": [
+     0.5033689734995428,
+     6.323149370086622
+    ],
+    "cond": [],
+    "uncapped_n": 53
+   },
+   "row M3_follower h1 h2 h3 h4 0.1": {
+    "why": "admitted",
+    "band": [
+     0.5033689734995428,
+     14.978094023004571
+    ],
+    "cond": [],
+    "uncapped_n": 37
+   },
+   "row M3_follower h1 h2 h3 h4 0.2": {
+    "why": "admitted",
+    "band": [
+     0.5033689734995428,
+     36.07277615472021
+    ],
+    "cond": [],
+    "uncapped_n": 25
+   },
+   "row M2_Jp0 a1 a2 a3 a4 0.01": {
+    "why": "admitted",
+    "band": [
+     0.5033689734995431,
+     0.5912204054572386
+    ],
+    "cond": [],
+    "uncapped_n": 18
+   },
+   "row M2_Jp0 a1 a2 a3 a4 0.02": {
+    "why": "admitted",
+    "band": [
+     0.5033689734995431,
+     1.744921653976007
+    ],
+    "cond": [],
+    "uncapped_n": 64
+   },
+   "row M2_Jp0 a1 a2 a3 a4 0.05": {
+    "why": "admitted",
+    "band": [
+     0.5033689734995431,
+     6.323149370087181
+    ],
+    "cond": [],
+    "uncapped_n": 53
+   },
+   "row M2_Jp0 a1 a2 a3 a4 0.1": {
+    "why": "admitted",
+    "band": [
+     0.5033689734995431,
+     14.97809402300561
+    ],
+    "cond": [],
+    "uncapped_n": 37
+   },
+   "row M2_Jp0 a1 a2 a3 a4 0.2": {
+    "why": "admitted",
+    "band": [
+     0.5033689734995431,
+     36.07277615472203
+    ],
+    "cond": [],
+    "uncapped_n": 25
+   },
+   "row M2_Jp0 b1 b2 b3 b4 0.01": {
+    "why": "admitted",
+    "band": [
+     0.5033689734995431,
+     0.5912204054571956
+    ],
+    "cond": [],
+    "uncapped_n": 18
+   },
+   "row M2_Jp0 b1 b2 b3 b4 0.02": {
+    "why": "admitted",
+    "band": [
+     0.5033689734995431,
+     1.7449216539759902
+    ],
+    "cond": [],
+    "uncapped_n": 64
+   },
+   "row M2_Jp0 b1 b2 b3 b4 0.05": {
+    "why": "admitted",
+    "band": [
+     0.5033689734995431,
+     6.323149370086896
+    ],
+    "cond": [],
+    "uncapped_n": 53
+   },
+   "row M2_Jp0 b1 b2 b3 b4 0.1": {
+    "why": "admitted",
+    "band": [
+     0.5033689734995431,
+     14.978094023004717
+    ],
+    "cond": [],
+    "uncapped_n": 37
+   },
+   "row M2_Jp0 b1 b2 b3 b4 0.2": {
+    "why": "admitted",
+    "band": [
+     0.5033689734995431,
+     36.07277615471945
+    ],
+    "cond": [],
+    "uncapped_n": 25
+   },
+   "row A2 B 0.01": {
+    "why": "own return",
+    "band": [
+     1.1141611845511117,
+     30.719248958008563
+    ],
+    "cond": [],
+    "uncapped_n": 335
+   },
+   "row A2 B 0.02": {
+    "why": "own return",
+    "band": [
+     1.1141611845511117,
+     62.556839864396544
+    ],
+    "cond": [],
+    "uncapped_n": 205
+   },
+   "row A2 B 0.05": {
+    "why": "own return",
+    "band": [
+     1.1141611845511117,
+     162.20873439861558
+    ],
+    "cond": [],
+    "uncapped_n": 104
+   },
+   "row A2 B 0.1": {
+    "why": "own return",
+    "band": [
+     1.1141611845511117,
+     344.0738041352237
+    ],
+    "cond": [],
+    "uncapped_n": 62
+   },
+   "row A2 B 0.2": {
+    "why": "own return",
+    "band": [
+     1.1141611845511117,
+     788.274616926037
+    ],
+    "cond": [],
+    "uncapped_n": 37
+   },
+   "row P1_blocks a1 a2 a3 a4 a5 a6 0.01": {
+    "why": "admitted",
+    "band": [
+     1.6123714005888805,
+     5.76809620190695
+    ],
+    "cond": [],
+    "uncapped_n": 130
+   },
+   "row P1_blocks a1 a2 a3 a4 a5 a6 0.02": {
+    "why": "admitted",
+    "band": [
+     1.6123714005888805,
+     12.80407261007061
+    ],
+    "cond": [],
+    "uncapped_n": 106
+   },
+   "row P1_blocks a1 a2 a3 a4 a5 a6 0.05": {
+    "why": "admitted",
+    "band": [
+     1.6123714005888805,
+     34.86801980067285
+    ],
+    "cond": [],
+    "uncapped_n": 65
+   },
+   "row P1_blocks a1 a2 a3 a4 a5 a6 0.1": {
+    "why": "admitted",
+    "band": [
+     1.6123714005888805,
+     75.12801233673727
+    ],
+    "cond": [],
+    "uncapped_n": 42
+   },
+   "row P1_blocks a1 a2 a3 a4 a5 a6 0.2": {
+    "why": "admitted",
+    "band": [
+     1.6123714005888805,
+     173.4153669887317
+    ],
+    "cond": [],
+    "uncapped_n": 27
+   },
+   "row P1_blocks b1 b2 b3 0.01": {
+    "why": "tau_hi < edge",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 0
+   },
+   "row P1_blocks b1 b2 b3 0.02": {
+    "why": "tau_hi < edge",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 0
+   },
+   "row P1_blocks b1 b2 b3 0.05": {
+    "why": "tau_hi < edge",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 0
+   },
+   "row P1_blocks b1 b2 b3 0.1": {
+    "why": "tau_hi < edge",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 0
+   },
+   "row P1_blocks b1 b2 b3 0.2": {
+    "why": "admitted",
+    "band": [
+     0.7515486725615479,
+     1.6518613437494059
+    ],
+    "cond": [],
+    "uncapped_n": 6
+   },
+   "row P2_modulated u1 u2 u3 0.01": {
+    "why": "admitted",
+    "band": [
+     0.5045667914322534,
+     0.9546649790165468
+    ],
+    "cond": [],
+    "uncapped_n": 66
+   },
+   "row P2_modulated u1 u2 u3 0.02": {
+    "why": "admitted",
+    "band": [
+     0.5045667914322534,
+     2.5291993084256825
+    ],
+    "cond": [],
+    "uncapped_n": 83
+   },
+   "row P2_modulated u1 u2 u3 0.05": {
+    "why": "admitted",
+    "band": [
+     0.5045667914322534,
+     7.581672228848701
+    ],
+    "cond": [],
+    "uncapped_n": 57
+   },
+   "row P2_modulated u1 u2 u3 0.1": {
+    "why": "admitted",
+    "band": [
+     0.5045667914322534,
+     16.803999148723992
+    ],
+    "cond": [],
+    "uncapped_n": 38
+   },
+   "row P2_modulated u1 u2 u3 0.2": {
+    "why": "admitted",
+    "band": [
+     0.5045667914322534,
+     39.329306230220006
+    ],
+    "cond": [],
+    "uncapped_n": 25
+   },
+   "row N1_loop u1 u2 u3 u4 u5 0.01": {
+    "why": "tau_hi < edge",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 0
+   },
+   "row N1_loop u1 u2 u3 u4 u5 0.02": {
+    "why": "own return",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 23
+   },
+   "row N1_loop u1 u2 u3 u4 u5 0.05": {
+    "why": "own return",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 32
+   },
+   "row N1_loop u1 u2 u3 u4 u5 0.1": {
+    "why": "own return",
+    "band": [
+     9.63882081629968,
+     9.63882081629968
+    ],
+    "cond": [],
+    "uncapped_n": 25
+   },
+   "row N1_loop u1 u2 u3 u4 u5 0.2": {
+    "why": "own return",
+    "band": [
+     7.48956837233227,
+     22.363731326690196
+    ],
+    "cond": [],
+    "uncapped_n": 18
+   },
+   "row N2_follower u1 u2 u3 0.01": {
+    "why": "tau_hi < edge",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 0
+   },
+   "row N2_follower u1 u2 u3 0.02": {
+    "why": "tau_hi < edge",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 0
+   },
+   "row N2_follower u1 u2 u3 0.05": {
+    "why": "held",
+    "band": [
+     0.2783309554587193,
+     0.8246021873513925
+    ],
+    "cond": [
+     "h1",
+     "h4"
+    ],
+    "uncapped_n": 24
+   },
+   "row N2_follower u1 u2 u3 0.1": {
+    "why": "no placement at tau_hi",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 37
+   },
+   "row N2_follower u1 u2 u3 0.2": {
+    "why": "no placement at tau_hi",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 27
+   },
+   "row N2b_follower_weak u1 u2 u3 0.01": {
+    "why": "tau_hi < edge",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 0
+   },
+   "row N2b_follower_weak u1 u2 u3 0.02": {
+    "why": "tau_hi < edge",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 0
+   },
+   "row N2b_follower_weak u1 u2 u3 0.05": {
+    "why": "tau_hi < edge",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 0
+   },
+   "row N2b_follower_weak u1 u2 u3 0.1": {
+    "why": "tau_hi < edge",
+    "band": null,
+    "cond": null,
+    "uncapped_n": 0
+   },
+   "row N2b_follower_weak u1 u2 u3 0.2": {
+    "why": "held",
+    "band": [
+     0.4313992362048207,
+     1.7754745587224037
+    ],
+    "cond": [
+     "h1"
+    ],
+    "uncapped_n": 9
+   },
+   "row A5 B 0.01": {
+    "why": "admitted",
+    "band": [
+     0.392618506721462,
+     4922.156775695377
+    ],
+    "cond": [],
+    "uncapped_n": 950
+   },
+   "row A5 B 0.02": {
+    "why": "admitted",
+    "band": [
+     0.392618506721462,
+     9945.99308192179
+    ],
+    "cond": [],
+    "uncapped_n": 514
+   },
+   "row A5 B 0.05": {
+    "why": "admitted",
+    "band": [
+     0.392618506721462,
+     25670.63779932184
+    ],
+    "cond": [],
+    "uncapped_n": 229
+   },
+   "row A5 B 0.1": {
+    "why": "admitted",
+    "band": [
+     0.392618506721462,
+     54368.17155297785
+    ],
+    "cond": [],
+    "uncapped_n": 126
+   },
+   "row A5 B 0.2": {
+    "why": "admitted",
+    "band": [
+     0.392618506721462,
+     124461.16865348947
+    ],
+    "cond": [],
+    "uncapped_n": 71
+   },
+   "row M3_memory m1 m2 0.01": {
+    "why": "admitted",
+    "band": [
+     0.4997533714519365,
+     19.805621696952223
+    ],
+    "cond": [
+     "h1"
+    ],
+    "uncapped_n": 371
+   },
+   "row M3_memory m1 m2 0.02": {
+    "why": "admitted",
+    "band": [
+     0.4997533714519365,
+     39.80764719560124
+    ],
+    "cond": [
+     "h1"
+    ],
+    "uncapped_n": 223
+   },
+   "row M3_memory m1 m2 0.05": {
+    "why": "admitted",
+    "band": [
+     0.4997533714519365,
+     101.34174241043348
+    ],
+    "cond": [
+     "h1"
+    ],
+    "uncapped_n": 110
+   },
+   "row M3_memory m1 m2 0.1": {
+    "why": "admitted",
+    "band": [
+     0.4997533714519365,
+     211.70299245267972
+    ],
+    "cond": [],
+    "uncapped_n": 65
+   },
+   "row M3_memory m1 m2 0.2": {
+    "why": "admitted",
+    "band": [
+     0.4997533714519365,
+     478.9655983655045
+    ],
+    "cond": [],
+    "uncapped_n": 39
+   }
+  }
+ },
+ "diffs": {
+  "200": [
+   {
+    "key": "holder strong tilt 30 0.01",
+    "cap400": {
+     "why": "admitted",
+     "band": [
+      7.651777213464405,
+      62.58914338346604
+     ],
+     "cond": [],
+     "uncapped_n": 635
+    },
+    "other": {
+     "why": "admitted",
+     "band": [
+      7.733016437143646,
+      62.58914338346604
+     ],
+     "cond": [],
+     "uncapped_n": 635
+    }
+   },
+   {
+    "key": "holder strong tilt 30 0.02",
+    "cap400": {
+     "why": "admitted",
+     "band": [
+      9.263907418398627,
+      126.47855020336155
+     ],
+     "cond": [],
+     "uncapped_n": 355
+    },
+    "other": {
+     "why": "admitted",
+     "band": [
+      9.336376286158268,
+      126.47855020336155
+     ],
+     "cond": [],
+     "uncapped_n": 355
+    }
+   },
+   {
+    "key": "holder two-tilt 0.01",
+    "cap400": {
+     "why": "admitted",
+     "band": [
+      10.99062122373371,
+      65.58072296329735
+     ],
+     "cond": [
+      "t"
+     ],
+     "uncapped_n": 641
+    },
+    "other": {
+     "why": "admitted",
+     "band": [
+      10.941405411440408,
+      65.58072296329735
+     ],
+     "cond": [
+      "t"
+     ],
+     "uncapped_n": 641
+    }
+   },
+   {
+    "key": "holder two-tilt 0.02",
+    "cap400": {
+     "why": "admitted",
+     "band": [
+      17.59971181253911,
+      132.65483269322036
+     ],
+     "cond": [
+      "t"
+     ],
+     "uncapped_n": 358
+    },
+    "other": {
+     "why": "admitted",
+     "band": [
+      18.151995827916327,
+      132.65483269322036
+     ],
+     "cond": [
+      "t"
+     ],
+     "uncapped_n": 358
+    }
+   },
+   {
+    "key": "row M4_fed_rs2 u1 u2 u3 0.01",
+    "cap400": {
+     "why": "admitted",
+     "band": [
+      0.5333337546774255,
+      0.8859090412520324
+     ],
+     "cond": [],
+     "uncapped_n": 292
+    },
+    "other": {
+     "why": "admitted",
+     "band": [
+      0.5403055181502008,
+      0.8859090412520324
+     ],
+     "cond": [],
+     "uncapped_n": 292
+    }
+   }
+  ],
+  "800": [
+   {
+    "key": "holder strong tilt 30 0.01",
+    "cap400": {
+     "why": "admitted",
+     "band": [
+      7.651777213464405,
+      62.58914338346604
+     ],
+     "cond": [],
+     "uncapped_n": 635
+    },
+    "other": {
+     "why": "admitted",
+     "band": [
+      7.668124218654128,
+      62.58914338346604
+     ],
+     "cond": [],
+     "uncapped_n": 635
+    }
+   },
+   {
+    "key": "holder two-tilt 0.01",
+    "cap400": {
+     "why": "admitted",
+     "band": [
+      10.99062122373371,
+      65.58072296329735
+     ],
+     "cond": [
+      "t"
+     ],
+     "uncapped_n": 641
+    },
+    "other": {
+     "why": "admitted",
+     "band": [
+      10.937773334217157,
+      65.58072296329735
+     ],
+     "cond": [
+      "t"
+     ],
+     "uncapped_n": 641
+    }
+   }
+  ]
+ },
+ "cap_binds_at_400": [
+  "holder fixed bowl 0.01",
+  "holder strong tilt 1e-6 0.01",
+  "holder strong tilt 1e-6 0.02",
+  "holder strong tilt 1e-3 0.01",
+  "holder strong tilt 30 0.01",
+  "holder strong tilt 3000 0.01",
+  "holder weak tilt 1e-6 0.01",
+  "holder trap 1e-6 0.01",
+  "holder trap 1e-6 0.02",
+  "holder two-tilt 0.01",
+  "row A5 B 0.01",
+  "row A5 B 0.02"
+ ]
+}

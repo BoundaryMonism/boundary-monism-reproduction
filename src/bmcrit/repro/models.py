@@ -406,3 +406,169 @@ def figures(log=print, quick=False, papers=('criterion', 'self_record')):
                 got = ('mean abs diff %.2e' % float(np.abs(px - o).mean())) if o.shape == px.shape else 'size %s vs %s' % (px.shape, o.shape)
             C.add('%s, %s' % (paper.replace('_', '-'), b[:-4]), 'Figure %s' % b[3], got, 'the published image', h == want['sha256'], 'recomputed')
     return C
+
+
+# ---------------------------------------------------------------------------------------------- Appendix D
+def numerics(log=print, quick=False):
+    """Appendix D: closure-curve monotonicity, floor sensitivity and the designed cases' band-top ratio recomputed
+    from the stored outputs (and, in the full run, from the holder and designed chains); Table D2, the lower-edge
+    controls, the span cap and the second engine's counts read from the stored outputs of those computations."""
+    from .. import numerics as N
+    C = Claims('criterion: numerics')
+    st = N.stored()
+    t = time.time()
+    r = N.tables(recompute=not quick, log=log)
+    log('  floor and %d closure curves (%.0f s)' % (len(r['monotone']), time.time() - t))
+    how = 'recomputed from the stored outputs' if quick else 'recomputed from the stored outputs and the chains'
+    # (b) closure curves
+    mono = dict(st['monotone']); mono.update(r['monotone'])
+    _cmp_all(C, 'closure-curve statistics equal the stored run', 'Appendix D.2 (source run)',
+             [(k, r['monotone'][k], st['monotone'][k]) for k in r['monotone']], how)
+    bad = [k for k, v in mono.items() if v['rel_largest_rise'] > 1e-6 or any(c > 1 for c in v['crossings'].values())]
+    C.add('closure curves with no rise above 1e-6 relative and at most one crossing of each grid level', 'Appendix D.2; Section 3.1',
+          '%d of %d' % (len(mono) - len(bad), len(mono)), '93 of 93', len(mono) == 93 and not bad,
+          how + ('' if not quick else '; %d holder and designed curves from the stored run' % (len(mono) - len(r['monotone']))))
+    # (a) floor
+    fl = r['floor']
+    same = all(fl[k]['n_admitted'] == st['floor'][k]['n_admitted'] and len(fl[k]['lost_ln4']) == len(st['floor'][k]['lost_ln4'])
+               and len(fl[k]['lost_ln10']) == len(st['floor'][k]['lost_ln10']) for k in fl if k != 'disjoint')
+    C.add('admissions per family and admissions lost at ln 4 and ln 10 equal the stored run', 'Appendix D.4 (source run)',
+          'equal' if same else 'differ', 'equal', same, 'recomputed from the stored outputs')
+    l4 = fl['grain']['lost_ln4']
+    ok4 = len(l4) == 2 and all(x['case'].endswith('_J1') and x['eps'] == 0.2 for x in l4) and \
+        sum(len(f['lost_ln4']) for f in fl.values()) == 2
+    C.add('floor ln 4: admissions removed', 'Appendix D.4', '%d (%s)' % (sum(len(f['lost_ln4']) for f in fl.values()),
+          ', '.join('%s at %g' % (x['case'], x['eps']) for x in l4)), '2, both grains at beta J = 1 and eps = 0.2', ok4,
+          'recomputed from the stored outputs')
+    g10 = fl['grain']['lost_ln10']
+    okg = len(g10) == 17 and all(int(x['case'].split('_J')[1].replace('p', '.').split('.')[0] or 0) <= 2 for x in g10)
+    C.add('floor ln 10: grain admissions removed (beta J <= 2)', 'Appendix D.4', len(g10), 17, okg, 'recomputed from the stored outputs')
+    t10 = fl['toggle']['lost_ln10']
+    okt = bool(t10) and all(x['case'].startswith('R2') and x['eps'] == 0.2 for x in t10)
+    C.add('floor ln 10: toggle switch admissions removed', 'Appendix D.4', sorted({'%s at %g' % (x['case'], x['eps']) for x in t10}),
+          'R2 at 0.2 (the selection there)', okt, 'recomputed from the stored outputs')
+    others = {k: len(fl[k]['lost_ln10']) for k in ('textbook', 'two objects', 'regulator', 'holders', 'disjoint')}
+    C.add('floor ln 10: no admission lost on the textbook cases, two objects, regulator, holder cases, disjointness',
+          'Appendix D.4', sum(others.values()), 0, not any(others.values()), 'recomputed from the stored outputs')
+    dr = st['floor']['designed rows']
+    C.add('floor ln 10: designed cases, admissions removed (the three-spin block at 0.2)', 'Appendix D.4', len(dr['lost_ln10']), 1,
+          len(dr['lost_ln10']) == 1, 'stored')
+    # (c) designed ratio
+    d = r.get('designed') or st['designed']
+    if 'designed' in r:
+        _cmp_all(C, 'designed-case ratios equal the stored run', 'Section 3.2 (source run)', [('designed', r['designed']['rows'], st['designed']['rows'])], 'recomputed')
+    lo, hi = d['ratio_range']
+    C.add('designed cases: tau_hi / (t_exit ln(1/(1-eps))) at eps = 0.05', 'Section 3.2', '%.2f to %.2f' % (lo, hi), '0.53 to 2.00',
+          (round(lo, 2), round(hi, 2)) == (0.53, 2.00), 'recomputed' if 'designed' in r else 'stored')
+    # Table D2
+    q = [json.loads(l) for l in open(outputs('criterion', 'numerics', 'qsd_compare.jsonl'))]
+    rt = [x['ratio_texit'] for x in q if x.get('ratio_texit')]
+    C.add('ratio of projected to full-chain exit time, range', 'Section 3.2; Table D2', '%.3g to %.3g' % (min(rt), max(rt)),
+          '0.024 to 1.67', ('%.2g' % min(rt), '%.3g' % max(rt)) == ('0.024', '1.67'), 'stored')
+    qr = load_json('criterion', 'numerics', 'qsd_regulator.json')['design']['regions']['B+R+Y+Sg']
+    ratios = [1 / x['l1'] / (1 / f['runs'][0]['lam']) for x, f in zip(qr['per_value'], load_json('criterion', 'numerics', 'qsd_regulator.json')['design']['full'])]
+    C.add('regulator, selected region: exit-time ratio (broken value; intact value)', 'Table D2',
+          '%.2f; %.2f' % (ratios[1], ratios[0]), '1.00; 0.69', ('%.2f' % ratios[1], '%.2f' % ratios[0]) == ('1.00', '0.69'), 'stored')
+    # lower-edge controls
+    b = load_json('criterion', 'numerics', 't0_control_ball.json')
+    adm = lambda case: all(x['adm_full'] for x in b if x['case'] == case)
+    emp = lambda case: not any(x['adm_full'] for x in b if x['case'] == case)
+    ok = all(adm(c) for c in ('fixed bowl', 'strong tilt 30', 'strong tilt 3000')) and emp('weak tilt 1e-6') and emp('two-tilt')
+    t0w = [x['t0_full'] for x in b if x['case'] == 'weak tilt 1e-6'][0]; t0t = [x['t0_full'] for x in b if x['case'] == 'two-tilt'][0]
+    C.add('lower edge from the full killed chain: fixed bowl and fast tilts admitted, weak slow tilt and two-tilt ball empty',
+          'Appendix D.3', 'yes' if ok else 'no', 'yes', ok, 'stored')
+    C.add('full-chain lower edge, weak slow tilt and two-tilt ball', 'Appendix D.3; Section 3.2', '%.2g; %.2g' % (t0w, t0t),
+          '1.7e4; 9.7e3', ('%.2g' % t0w, '%.2g' % t0t) == ('1.7e+04', '9.7e+03'), 'stored')
+    g = load_json('criterion', 'numerics', 't0_control_grain.json')
+    nch = sum(x['adm_proj'] != x['adm_full'] for x in g); nwh = sum(x['why_proj'] != x['why_full'] for x in g)
+    C.add('grain subsets under the full-chain lower edge: verdicts, admissions changed, deciding clause changed', 'Appendix D.3',
+          [len(g), nch, nwh], [300, 0, 23], [len(g), nch, nwh] == [300, 0, 23], 'stored')
+    # span cap
+    cs = load_json('criterion', 'numerics', 'cap_sensitivity.json')
+    same_v = all(x['cap400']['why'] == x['other']['why'] and x['cap400']['cond'] == x['other']['cond'] for v in cs['diffs'].values() for x in v)
+    mv = max(abs(x['other']['band'][0] / x['cap400']['band'][0] - 1) for v in cs['diffs'].values() for x in v)
+    got = [len(cs['results']['400']),
+           cs['cap_binds_at_400'] if isinstance(cs['cap_binds_at_400'], int) else len(cs['cap_binds_at_400']),
+           len(cs['diffs']['200']), len(cs['diffs']['800'])]
+    C.add('span cap: evaluations, cap binds at 400, band ends moved at 200 and at 800', 'Appendix D.4', got, [137, 12, 5, 2],
+          got == [137, 12, 5, 2], 'stored')
+    C.add('span caps 200 and 800: verdicts and fixed conditions unchanged; largest move of a band\'s lower end', 'Appendix D.4',
+          'unchanged; %.1f%%' % (100 * mv), 'unchanged; about 3%', same_v and mv < 0.04, 'stored')
+    se = load_json('criterion', 'numerics', 'second_engine_counts.json')
+    tie = se['carried_disagreements']['tie_rule_undecided']
+    C.add('second engine: verdicts and values recomputed; disagreements from tied frozen sets', 'Section 8.9; Appendix D.5',
+          [se['carried']['recomputed'], len(tie)], [51, 2], [se['carried']['recomputed'], len(tie)] == [51, 2],
+          'stored (the second engine is not part of this repository)')
+    return C
+
+
+# ---------------------------------------------------------------------------------------------- redundant controllers
+def redundancy(log=print, quick=False):
+    """Section 8.7's second redundancy model: a plant X held by two integral controllers U1 and U2 (leaky, with equal
+    or unequal gains, or pure). Selections from the stored per-region outputs; one region recomputed from the chain
+    (two in the full run)."""
+    from .. import units
+    from .common import stored_units, selections
+    C = Claims('criterion: redundant controllers')
+    U = stored_units('criterion', 'redundancy')
+    todo = ['redund:int.dup:X+U1+U2'] + ([] if quick else ['redund:leak.single:X+D'])
+    pairs = []
+    for u in todo:
+        fam, a, reg = u.split(':'); t = time.time()
+        r = units.run_unit(u, chain=units.setup(fam, a), log=lambda *x: None)
+        pairs.append((u, r['rows'], U[u.replace(':', '_')]['rows']))
+        log('  recomputed %s (%.0f s)' % (u, time.time() - t))
+    _cmp_all(C, 'recomputed regions equal the stored outputs', 'Section 8.7 (source run)', pairs, 'recomputed')
+    E = [0.01, 0.05, 0.1]
+    def sel(arm):
+        pre = 'redund_%s_' % arm
+        return selections({k[len(pre):]: v['rows']['CR2'] for k, v in U.items() if k.startswith(pre)}, E)
+    fmt = lambda s: '; '.join('%g: %s' % (e, '/'.join(s[e]) or 'none') for e in E)
+    for arm, what in (('leak.dup', 'two leaky integral controllers, equal gains'), ('leak.asym', 'two leaky integral controllers, unequal gains')):
+        s = sel(arm); want = {0.01: s[0.01], 0.05: ['X+U1+U2'], 0.1: ['X+U1+U2']}
+        C.add('%s: {X, U1, U2} selected at 0.05 and 0.1' % what, 'Section 8.7', fmt(s), '0.05: X+U1+U2; 0.1: X+U1+U2',
+              s[0.05] == ['X+U1+U2'] and s[0.1] == ['X+U1+U2'], 'stored')
+        one = [k for k in U if k.startswith('redund_%s_' % arm) and k.split('_')[-1] in ('X+U1', 'X+U2')]
+        fails = all(any(x['why'] == 'own return' for x in U[k]['rows']['CR2'] if x['eps'] in (0.05, 0.1)) for k in one)
+        C.add('%s: each one-copy region fails own return' % what, 'Section 8.7', 'yes' if fails else 'no', 'yes', fails, 'stored')
+    s = sel('int.dup')
+    pair = {x['eps']: x for x in U['redund_int.dup_X+U1+U2']['rows']['CR2']}
+    ok = not any(s[e] for e in E) and all(pair[e]['why'] == 'tau_hi < t0' for e in E)
+    C.add('two pure integral controllers: nothing selected; the pair\'s lower edge lies above tau_hi', 'Section 8.7',
+          fmt(s) + '; pair: ' + ', '.join(sorted({pair[e]['why'] for e in E})), 'none; tau_hi < t0', ok, 'stored')
+    return C
+
+
+# ---------------------------------------------------------------------------------------------- Markov blankets
+def blankets(log=print, quick=False):
+    """Section 9 and Appendix E.5: flow-dependence partitions of the regulator and its error-size variant under three
+    translations, and the stationary condition. Recomputed from the chains (the regulator only, in the quick run) and
+    compared with the stored outputs."""
+    from ..regulator import blankets as BL
+    C = Claims('criterion: Markov blankets')
+    st = {a: load_json('criterion', 'regulator', 'region_set', '%s.blanket.json' % a)['blanket'] for a in ('design', 'err_lo')}
+    pairs = []
+    for a in (('design',) if quick else ('design', 'err_lo')):
+        t = time.time(); r = BL.run(a, log=lambda *x: None); pairs.append((a, r, st[a]))
+        log('  recomputed the %s blanket comparison (%.0f s)' % (a, time.time() - t))
+    _cmp_all(C, 'recomputed partitions and conditional informations equal the stored outputs', 'Appendix E.5 (source run)', pairs, 'recomputed')
+    d, e = st['design'], st['err_lo']
+    key = lambda p: json.dumps(p['roles'], sort_keys=True)
+    sd, se = {key(p) for p in d['T1']['partitions']}, {key(p) for p in e['T1']['partitions']}
+    C.add('T1: admissible partitions, regulator and error-size variant', 'Section 9; Appendix E.5', [len(sd), len(se)], [94, 138],
+          [len(sd), len(se)] == [94, 138], 'stored; regulator recomputed')
+    C.add('T1: the regulator\'s partitions are a subset of the variant\'s; partitions admissible only for the variant', 'Appendix E.5',
+          '%s; %d' % ('subset' if sd <= se else 'not a subset', len(se - sd)), 'subset; 44', sd <= se and len(se - sd) == 44, 'stored')
+    same2 = {key(p) for p in d['T2']['partitions']} == {key(p) for p in e['T2']['partitions']}
+    same3 = {key(p) for p in d['T3']['partitions']} == {key(p) for p in e['T3']['partitions']}
+    C.add('T2 and T3: both admit the same partitions', 'Appendix E.5', '%d (%s); %d (%s)' % (d['T2']['n'], 'same' if same2 else 'differ',
+          d['T3']['n'], 'same' if same3 else 'differ'), '82 (same); 38 (same)', same2 and same3 and (d['T2']['n'], d['T3']['n']) == (82, 38), 'stored')
+    mx = [max(p['cmi'] for T in ('T1', 'T2', 'T3') for p in x[T]['partitions']) for x in (d, e)]
+    C.add('stationary condition: largest conditional mutual information (nats), regulator and variant', 'Appendix E.5',
+          '%.3f; %.3f' % tuple(mx), 'at most 0.003; 0.009', mx[0] <= 0.0035 and mx[1] <= 0.0095 and '%.3f' % mx[1] == '0.009', 'stored')
+    allci = all(all(p['ci'].values()) for x in (d, e) for T in ('T1', 'T2', 'T3') for p in x[T]['partitions'])
+    C.add('every flow-valid partition meets the stationary condition at each grid eps', 'Section 9; Appendix E.5',
+          'yes' if allci else 'no', 'yes', allci, 'stored')
+    C.add('T1 graph equals the graph read by hand from the model', 'Appendix E.5 (source run)', d['T1_matches_hand'] and e['T1_matches_hand'],
+          True, d['T1_matches_hand'] and e['T1_matches_hand'], 'stored')
+    return C
