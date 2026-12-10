@@ -389,22 +389,22 @@ def _pixels(path):
 
 
 def figures(log=print, quick=False, papers=('criterion', 'self_record')):
+    """Every figure redrawn from the stored outputs. PASS when the plotted content (axis limits, coordinates of every
+    line, marker, patch and arrow, every text) equals the published figure's; the PNG's pixels are also compared, and
+    they are identical where the matplotlib build matches the one that drew the published images."""
     from ..figures.__main__ import draw
     C = Claims('figures')
-    ref = load_json('figures', 'pixels.json')
+    ref = load_json('figures', 'pixels.json'); cont = load_json('figures', 'content.json')
     for paper in papers:
-        out = run_dir(os.path.join('figures', paper)); t = time.time()
-        files = draw(paper, out)
+        out = run_dir(os.path.join('figures', paper)); t = time.time(); fp = {}
+        files = draw(paper, out, fp)
         log('  drew %d %s figures (%.0f s)' % (len(files), paper, time.time() - t))
         for f in files:
             b = os.path.basename(f); px = _pixels(f)
-            h = hashlib.sha256(np.ascontiguousarray(px).tobytes()).hexdigest()
-            want = ref[paper][b]
-            if h == want['sha256']: got = 'pixel-identical'
-            else:
-                o = _pixels(outputs('figures', paper, b))
-                got = ('mean abs diff %.2e' % float(np.abs(px - o).mean())) if o.shape == px.shape else 'size %s vs %s' % (px.shape, o.shape)
-            C.add('%s, %s' % (paper.replace('_', '-'), b[:-4]), 'Figure %s' % b[3], got, 'the published image', h == want['sha256'], 'recomputed')
+            same_px = hashlib.sha256(np.ascontiguousarray(px).tobytes()).hexdigest() == ref[paper][b]['sha256']
+            same_c = fp.get(b) == cont[paper][b]
+            got = 'pixel-identical' if same_px else ('same content; pixels differ (renderer build)' if same_c else 'content differs')
+            C.add('%s, %s' % (paper.replace('_', '-'), b[:-4]), 'Figure %s' % b[3], got, 'the published image', same_c, 'recomputed')
     return C
 
 

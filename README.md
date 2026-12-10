@@ -53,7 +53,7 @@ difference between a stored value and the printed one, with its explanation; it 
 | `blankets` | criterion, Section 9, Appendix E.5 | the flow-dependence partitions and conditional informations of the regulator and its error-size variant | |
 | `numerics` | criterion, Section 3.2, Appendix D | floor sensitivity and every closure curve's statistics; the holder and designed curves and ratios from their chains (full run) | Table D2, the lower-edge controls, the span cap, the second engine's counts |
 | `subject_toy` | (the per-value evaluation) | the minimal subject model's stationary law | the per-value re-decisions |
-| `figures` | both papers, every figure | all eleven figures, compared pixel by pixel with the published images | |
+| `figures` | both papers, every figure | all eleven figures, their plotted content compared with the published figures' (pixel-identical with the matplotlib build that drew them) | |
 | `two_setters` | self-record, Appendix B.7 | the two working laws behind the failing candidate; direction for every candidate; four regions | the selection |
 | `regulator_conditions` | self-record, Section 3.1, 3.3, Appendix B | the working law at lambda = 1; the window of opposed demands | the loop conditions of the regulator and every control |
 | `ports` | criterion Table 5, Section 8.8; self-record Table 2 | one region | the selections, time broken and empty bands under every rule |

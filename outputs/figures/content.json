@@ -1,0 +1,17 @@
+{
+ "criterion": {
+  "fig1_modifications.png": "9d4e6761761169bb578eb1fbdfcc3cdc0fee8c1deb2929e5ab277a6705c32d80",
+  "fig2_ball.png": "6da51fe5985f56b6350f8320dc441da3762ae47e6d68e28b89dce815d9f4170e",
+  "fig3_ranges.png": "ef6c9b7cbbf7250d0474951fa07c115396289a3a1d2bf46e776b184f514eea8f",
+  "fig4_grain.png": "c5b00ca0fb840366f9ff5dfc4f90ac4221e5643be2ee775e8125f24fa4863d77",
+  "fig5_toggle.png": "8e03db5c0c552191734812510833fe896f6eb8217ee362d2b0b84c2093c7f8c3",
+  "fig6_disjoint.png": "3db339e1c2a3eec52073bb52a2b4b4e1f97eb9a0a4ee004301c1cb4e3b384ed4",
+  "fig7_regulator.png": "07f36546df7013799742e8cce18b1d62800998da9cd87a7421545d7a474e0a86"
+ },
+ "self_record": {
+  "fig1_rule.png": "8e5d662880b09e9e74ee40e5ea20e069c30944c7b5cde0d70095d99b8fbf8911",
+  "fig2_loop.png": "5e15a6b81f0370216e5eb5d6c45fd76828578073d1d3b07b53e4c0e4c839cc2e",
+  "fig3_window.png": "5e341d11138b8273efb87f4ff5e38da76e307469749b80ec163b78533df1441a",
+  "fig4_contrast.png": "c5281222d8af63357e706101b2b6c55b2de1b9f25e66ea0b339da055c0711dfe"
+ }
+}

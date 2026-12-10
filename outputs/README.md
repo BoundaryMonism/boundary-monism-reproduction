@@ -36,5 +36,5 @@ the JSON files. Host names and file paths have been removed from the provenance 
 | `self-record/two-setters/` | The regulator with two self-records: the loop conditions and working laws per λ (`run/`), the criterion's selection (`selection/`) and the per-value evaluations (`units/`). |
 | `self-record/designs/` | The proposed experiments' designs (Appendix E): the fit of the example difference-scaling data distributed with the MLDS package (`mlds_fit.json`), the power of the linked design (`power.json`), and the similarity design's power and trial costs (`similarity.json`). |
 | `self-record/active-inference/` | The deep parametric active-inference model through the loop conditions (`run/`) and reference arrays from the authors' released notebook, run here for the replication test (`reference/`). |
-| `figures/` | Both papers' published figure images and the SHA-256 of each image's pixels (`pixels.json`), which the figure check compares against. |
+| `figures/` | Both papers' published figure images, the SHA-256 of each image's pixels (`pixels.json`) and the hash of each figure's plotted content (`content.json`), which the figure check compares against. |
 | `self-record/herce/results.json` | The reanalysis of Herce Castañón et al.'s public data. The data themselves are fetched from OSF by `python -m bmcrit.herce.fetch` and checked against stored hashes. |

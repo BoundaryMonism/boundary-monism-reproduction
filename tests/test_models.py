@@ -64,15 +64,15 @@ def test_toggle_curve_rule_is_scoped():
     assert T.Curve.__init__ is before
 
 
-def test_figures_pixel_identical(tmp_path):
+def test_figures_content(tmp_path):
+    """Every figure redrawn plots the same content as the published one (pixels depend on the matplotlib build)."""
     pytest.importorskip('matplotlib')
-    import hashlib, matplotlib.image as mi
     from bmcrit.figures.__main__ import draw
-    ref = load('figures', 'pixels.json')
+    ref = load('figures', 'content.json')
     for paper in ('criterion', 'self_record'):
-        for f in draw(paper, str(tmp_path / paper)):
-            px = np.ascontiguousarray(mi.imread(f))
-            assert hashlib.sha256(px.tobytes()).hexdigest() == ref[paper][f.rsplit('/', 1)[1]]['sha256'], f
+        fp = {}
+        draw(paper, str(tmp_path / paper), fp)
+        assert {k: fp[k] for k in ref[paper]} == ref[paper]
 
 
 def test_numerics_floor_and_curves():
