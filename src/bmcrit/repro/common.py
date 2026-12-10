@@ -10,11 +10,13 @@ class Claims:
     def __init__(self, slice_name):
         self.slice = slice_name; self.items = []
 
-    def add(self, claim, where, got, paper, ok, how, known=None):
+    def add(self, claim, where, got, paper, ok, how, known=None, skipped=None):
         """known: for a claim whose stored or recomputed value differs from the paper's printed value, the explanation.
-        Such a claim prints as DIFF with the explanation and does not fail the run; it is listed in the summary."""
+        Such a claim prints as DIFF with the explanation and does not fail the run; it is listed in the summary.
+        skipped: the reason a claim was not checked in this run (SKIP; it does not fail the run)."""
         it = dict(slice=self.slice, claim=claim, where=where, got=got, paper=paper, ok=bool(ok), how=how)
         if known and not ok: it['known'] = known
+        if skipped: it.update(ok=False, skipped=skipped)
         self.items.append(it)
 
     def num(self, claim, where, got, paper, how, digits=None, tol=None, known=None):

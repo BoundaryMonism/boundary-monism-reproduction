@@ -134,6 +134,12 @@ def herce(log=print, quick=False):
     C = Claims('self-record: Herce Castanon reanalysis')
     dest = fetch.default_dest(); src = None
     if fetch.verified(dest): src = 'OSF (cached in %s)' % os.path.relpath(dest)
+    elif quick:                                          # the quick run uses no network
+        fb = os.environ.get('BMCRIT_HERCE_FALLBACK')
+        if fb and fetch.verified(fb): dest, src = fb, 'local copy %s' % fb
+        else:
+            C.add('prior-use ratio and accuracies from the OSF data', 'Section 4.1; Appendix E.2', None, '1.56 (1.03-2.47)', False,
+                  'none', skipped='the quick run does not download; run make fetch first, or make check'); return C
     else:
         try:
             if fetch.fetch(dest, log=lambda *a: log('  ' + ' '.join(str(x) for x in a))): src = 'OSF (downloaded)'

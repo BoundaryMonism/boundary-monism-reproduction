@@ -1,5 +1,8 @@
 # Reproduction repository: the individuation criterion and the self-record
 
+[![CI](https://github.com/OWNER/boundary-monism-reproduction/actions/workflows/ci.yml/badge.svg)](https://github.com/OWNER/boundary-monism-reproduction/actions/workflows/ci.yml) [![Full check](https://github.com/OWNER/boundary-monism-reproduction/actions/workflows/full-check.yml/badge.svg)](https://github.com/OWNER/boundary-monism-reproduction/actions/workflows/full-check.yml)
+<!-- OWNER: the GitHub account that hosts the repository -->
+
 This repository holds the code and the stored run outputs behind published results, and is meant to serve later
 papers as well. It currently backs two papers:
 
@@ -98,7 +101,14 @@ papers/self-record/      the same for the self-record paper
 outputs/                 stored run outputs (outputs/README.md describes them; outputs/ID_MAP.md, their identifiers)
 batch/                   builds an AWS Batch bundle from one commit
 tests/                   regression tests
+.github/workflows/       continuous integration
 ```
+
+## Continuous integration
+
+`.github/workflows/ci.yml` runs on every push and pull request, on Python 3.11 and 3.12: it installs the package,
+runs `pytest` and runs `make check-quick`. `.github/workflows/full-check.yml` runs `make check` in full, including the
+download of the OSF data (retried on network errors), every week and on demand.
 
 ## For contributors: one source of truth
 

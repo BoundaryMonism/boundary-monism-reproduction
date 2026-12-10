@@ -6,7 +6,7 @@ Downloads the five files the reanalysis reads into DEST (default: data/herce in 
 tracked), under the names analysis.FILES uses, and checks each file's SHA-256 against the copy the reported analysis
 read. A file already present with the right hash is not downloaded again. The data are the authors'; see their OSF
 project for terms of use. Nothing here redistributes them."""
-import os, sys, hashlib, urllib.request
+import os, sys, time, hashlib, urllib.request, urllib.error
 
 # local name -> (OSF download id, OSF file name, SHA-256 of the file the reported analysis read)
 SOURCES = {
@@ -36,14 +36,29 @@ def verified(dest):
     return all(os.path.exists(os.path.join(dest, n)) and sha256(os.path.join(dest, n)) == h for n, (_, _, h) in SOURCES.items())
 
 
-def fetch(dest, timeout=120, log=print):
-    """Download what is missing; returns True when every file is present and verified."""
+def _get(url, timeout, tries, log):
+    """GET with retries on network errors and server errors (5xx, 429), waiting 5, 10, 20 ... seconds between tries"""
+    for k in range(tries):
+        try:
+            req = urllib.request.Request(url, headers={'User-Agent': 'bmcrit-repro'})
+            with urllib.request.urlopen(req, timeout=timeout) as r: return r.read()
+        except urllib.error.HTTPError as ex:
+            if ex.code < 500 and ex.code != 429 or k == tries - 1: raise
+            err = ex
+        except (urllib.error.URLError, OSError) as ex:
+            if k == tries - 1: raise
+            err = ex
+        log('retrying after', err); time.sleep(5 * 2 ** k)
+
+
+def fetch(dest, timeout=120, log=print, tries=5):
+    """Download what is missing, retrying transient network errors; returns True when every file is present and
+    verified."""
     os.makedirs(dest, exist_ok=True)
     for name, (oid, osf_name, h) in SOURCES.items():
         p = os.path.join(dest, name)
         if os.path.exists(p) and sha256(p) == h: continue
-        req = urllib.request.Request(URL % oid, headers={'User-Agent': 'bmcrit-repro'})
-        with urllib.request.urlopen(req, timeout=timeout) as r: b = r.read()
+        b = _get(URL % oid, timeout, tries, log)
         if hashlib.sha256(b).hexdigest() != h:
             raise ValueError('hash mismatch for %s (OSF %s)' % (name, osf_name))
         with open(p + '.tmp', 'wb') as f: f.write(b)

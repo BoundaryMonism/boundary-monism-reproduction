@@ -2,11 +2,12 @@
 value, and PASS, DIFF (a known difference from the printed value, explained) or FAIL.
 
     python -m bmcrit.check                  every check (about forty minutes on one core)
-    python -m bmcrit.check --quick          every check with smaller recomputations (a few minutes)
+    python -m bmcrit.check --quick          every check with smaller recomputations (a few minutes); no network: the
+                                            Herce Castanon reanalysis runs only on data already fetched (make fetch)
     python -m bmcrit.check textbook herce   a selection (names: SLICES)
     python -m bmcrit.check --json OUT.json  also write the claims as JSON
 
-Exit status 0 when no claim fails."""
+Exit status 0 when no claim fails. SKIP marks a claim not checked in this run (the reason is printed)."""
 import sys, json, time, io, contextlib, inspect
 
 from .repro import criterion, self_record, models
@@ -36,9 +37,10 @@ SLICES = {
 
 def show(items):
     for c in items:
-        print('  %s  %s' % ('PASS' if c['ok'] else ('DIFF' if c.get('known') else 'FAIL'), c['claim']))
+        print('  %s  %s' % ('PASS' if c['ok'] else ('SKIP' if c.get('skipped') else ('DIFF' if c.get('known') else 'FAIL')), c['claim']))
         print('        %-38s here: %-34s paper: %s' % ('[' + c['where'] + ']', _s(c['got']), _s(c['paper'])))
-        print('        (%s)' % c['how'] + ('; known difference: ' + c['known'] if c.get('known') else ''))
+        print('        (%s)' % c['how'] + ('; known difference: ' + c['known'] if c.get('known') else '') +
+              ('; skipped: ' + c['skipped'] if c.get('skipped') else ''))
 
 
 def _s(x): return x if isinstance(x, str) else json.dumps(x)
@@ -62,10 +64,12 @@ def main(argv=None):
         for c in C.items: c.setdefault('check', nm)
         show(C.items); allc += C.items
         print('  -- %d claims, %d pass, %.0f s' % (len(C.items), sum(c['ok'] for c in C.items), time.time() - t), flush=True)
-    nf = sum(not c['ok'] and not c.get('known') for c in allc); nd = sum(not c['ok'] and bool(c.get('known')) for c in allc)
+    ns = sum(bool(c.get('skipped')) for c in allc)
+    nf = sum(not c['ok'] and not c.get('known') and not c.get('skipped') for c in allc)
+    nd = sum(not c['ok'] and bool(c.get('known')) and not c.get('skipped') for c in allc)
     print('=' * 100)
-    print('%d claims checked, %d PASS, %d DIFF (known differences from the printed value), %d FAIL (%.0f s)'
-          % (len(allc), len(allc) - nf - nd, nd, nf, time.time() - t00))
+    print('%d claims checked, %d PASS, %d DIFF (known differences from the printed value), %d FAIL%s (%.0f s)'
+          % (len(allc) - ns, len(allc) - nf - nd - ns, nd, nf, ', %d SKIP' % ns if ns else '', time.time() - t00))
     for c in allc:
         if c.get('known') and not c['ok']: print('  DIFF  [%s] %s: here %s, paper %s' % (c['where'], c['claim'], _s(c['got']), _s(c['paper'])))
     if out: json.dump(allc, open(out, 'w'), indent=1, default=str)
