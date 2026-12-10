@@ -1,7 +1,8 @@
 """The criterion engine.
 
 evaluate() runs the criterion on one region of a chain, given the chain's region module (regulator/crit.py,
-two_setters/crit2.py or redundancy/crit_r.py, which supply Region, span_grid and key) and the linear-algebra module,
+two_setters/crit2.py or redundancy/crit_r.py: each a layout of atoms and parts over region.py, supplying Region,
+span_grid and key) and the linear-algebra module,
 with the closures taken as per-value keeps. Own return and interaction are decided under two readings of the closure
 exponent from the same propagations, in one pass:
   'CR2'  the criterion as published: each label value's leak is read on its own, D_a = -ln(1 - keep_a);
