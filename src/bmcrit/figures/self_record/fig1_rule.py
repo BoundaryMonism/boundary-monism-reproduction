@@ -1,6 +1,6 @@
-"""Figure 1: the rule on the regulator, two panels. (a) Two-regime world: the thing {B, R, Y, Sigma} (blue) and the
-subject's region (violet outline). (b) A world in which the criterion leaves Sigma outside the thing; the subject's
-region still holds it. Couplings follow the regulator's chain (companion paper, Appendix E.1)."""
+"""Figure 1: the rule on the regulator, two panels. (a) Two-regime world: the thing {B, R, Y, Sigma} (blue) holds Sigma,
+a self-record, so the thing is a subject. (b) A world in which the criterion leaves Sigma outside the thing; Sigma is a
+tuner and the thing a tuned thing. Couplings follow the regulator's chain (companion paper, Appendix E.1)."""
 import os, sys, json
 import os, sys
 from .style import plt, SELF, REGION, INK, INK2
@@ -22,11 +22,11 @@ def make(out_dir):
              ('Y', 'S', 'reads'), ('S', 'R', 'sets K'), ('I', 'S', 'gates')]
 
 
-    def box(ax, k):
+    def box(ax, k, name=None):
         x, y = POS[k]; w, h = 1.9, 0.8
         col = SELF if k == 'S' else INK
         ax.add_patch(FancyBboxPatch((x - w / 2, y - h / 2), w, h, boxstyle='round,pad=0.04', fc='white', ec=col, lw=1.4 if k == 'S' else 0.9, zorder=3))
-        ax.text(x, y, NAME[k], ha='center', va='center', fontsize=5.6, color=col, zorder=4)
+        ax.text(x, y, name or NAME[k], ha='center', va='center', fontsize=5.6, color=col, zorder=4)
         if k in FIELD:
             ax.text(x, y - h / 2 - 0.13, FIELD[k], ha='center', va='top', fontsize=5.6, color=INK2, style='italic', zorder=4)
 
@@ -53,22 +53,20 @@ def make(out_dir):
 
 
     fig, axes = plt.subplots(1, 2, figsize=(7.4, 3.0))
-    for ax, inside, title in ((axes[0], True, '(a) Self-record inside the thing'),
-                              (axes[1], False, '(b) Self-record outside the thing')):
+    for ax, inside, title in ((axes[0], True, '(a) Σ inside the thing: a subject'),
+                              (axes[1], False, '(b) Σ outside the thing: a tuned thing')):
         ax.set_xlim(-0.3, 9.9); ax.set_ylim(-1.1, 5.3); ax.axis('off')
         if inside:
             region(ax, ['B', 'Y', 'R', 'S'], REGION, 0.05)
-            region(ax, ['B', 'Y', 'R', 'S'], SELF, 0.2, ls='--', fill=False)
         else:
             region(ax, ['B', 'Y', 'R'], REGION, 0.05)
-            region(ax, ['B', 'Y', 'R', 'S'], SELF, 0.2, ls='--', fill=False)
         for a, b, lab in EDGES:
             arrow(ax, a, b, lab)
         for k in POS:
-            box(ax, k)
+            box(ax, k, None if inside or k != 'S' else 'tuner Σ')
         x, y = POS['Y']
         ax.annotate('λ: scale the\nreading noise', xy=(x - 0.3, y + 0.42), xytext=(x - 1.6, y + 1.75), fontsize=6.0, color=SELF,
                     ha='left', arrowprops=dict(arrowstyle='-|>', color=SELF, lw=0.9, mutation_scale=7))
-        ax.text(-0.15, -1.0, 'blue fill: the thing    violet dashed: the subject\'s region', fontsize=5.8, color=INK2)
+        ax.text(-0.15, -1.0, 'blue fill: the thing', fontsize=5.8, color=INK2)
         ax.set_title(title, loc='left')
     fig.savefig(os.path.join(out_dir, 'fig1_rule.png'), bbox_inches='tight')

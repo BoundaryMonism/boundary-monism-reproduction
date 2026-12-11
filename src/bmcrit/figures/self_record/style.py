@@ -1,5 +1,5 @@
 """Shared visual language: the self-record is violet in every figure; the record and body ink; the thing's region
-blue; the subject's region violet outline; controls in fixed colors across figures."""
+blue; controls in fixed colors across figures."""
 import matplotlib
 matplotlib.use('Agg')
 import matplotlib.pyplot as plt
