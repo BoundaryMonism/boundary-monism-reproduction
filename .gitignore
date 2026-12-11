@@ -10,3 +10,4 @@ venv/
 data/
 runs/
 *.so
+.DS_Store
