@@ -16,8 +16,10 @@ number, table and figure in that paper and how to reproduce it.
 
 ## Install
 
-Python 3.11 or later; Python 3.12 or later with `requirements.txt` reproduces the environment of the stored runs
-exactly.
+Python 3.11 or later. Python 3.12 or later with `requirements.txt` reproduces the environment of the stored runs
+(NumPy 2.5.3, SciPy 1.18.1), where every recomputed value equals the stored one within 1e-9 relative. Python 3.11
+installs NumPy 2.4.6 and SciPy 1.17.1; there, values from degenerate eigenproblems (the label window of the textbook
+barrier and of the free spins) move beyond 1e-9 and the checks report them as DIFF, with every verdict equal.
 
 ```
 python -m venv .venv && . .venv/bin/activate
@@ -36,8 +38,10 @@ python -m bmcrit.check holders toggle     # a selection
 Run from inside the repository (the stored outputs are read from `outputs/`; set `BMCRIT_ROOT` to run from elsewhere).
 Each check recomputes part of a result from the model code, compares that part with the stored outputs, and then reads
 the paper's numbers from the stored outputs. For every claim it prints the paper location, the value reproduced here,
-the paper's value, how the value was obtained (recomputed or stored) and PASS, FAIL, or DIFF. DIFF marks a known
-difference between a stored value and the printed one, with its explanation; it does not fail the run.
+the paper's value, how the value was obtained (recomputed or stored) and PASS, FAIL, DIFF or SKIP. DIFF marks a known
+difference, with its explanation, and does not fail the run: a stored value that differs from the printed one, or a
+recomputed value that differs from the stored one beyond 1e-9 outside the stored runs' environment while every verdict
+is equal. SKIP marks a claim not checked in this run: the quick run does not download the OSF data.
 
 | Check | Paper | Recomputed from the code | Read from the stored outputs |
 |---|---|---|---|

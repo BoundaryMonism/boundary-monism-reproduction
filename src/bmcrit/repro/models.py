@@ -25,8 +25,11 @@ def _cmp_all(C, what, where, pairs, how):
     for name, new, st in pairs:
         c = regress.compare({'a': new}, {'a': st}, keys=('a',)); n += c['n']; worst = max(worst, c['max_rel'])
         if not c['pass']: bad.append('%s %s' % (name, c['mismatch'][:2]))
+    known = None
+    if bad and not regress.stored_env() and all(regress.verdicts_equal(new, st) for _, new, st in pairs):
+        known = 'values differ beyond 1e-9 outside the stored runs\' environment (%s); every admission and selection is equal' % regress.env_note()
     C.add('%s (%d values)' % (what, n), where, 'max rel diff %.1e%s' % (worst, ('; FAIL ' + '; '.join(bad)) if bad else ''),
-          '< 1e-9', not bad, how)
+          '< 1e-9', not bad, how, known=known)
 
 
 # ---------------------------------------------------------------------------------------------- holder cases

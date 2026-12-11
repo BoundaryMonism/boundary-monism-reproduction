@@ -73,3 +73,34 @@ def compare(new, stored, keys=('rows',)):
     out['pass'] = bool(not out['mismatch'] and out['max_rel'] <= REL)
     out['mismatch'] = out['mismatch'][:8]
     return out
+
+
+# The environment of the stored runs. Elsewhere (Python 3.11 cannot install these releases) linear algebra from other
+# LAPACK builds moves values from degenerate or nearly degenerate eigenproblems past REL, and on chains with exactly
+# degenerate spectra (the free spins) it can change which clause excludes a region that is not admitted.
+STORED_ENV = {'numpy': '2.5.3', 'scipy': '1.18.1'}
+VERDICT_KEYS = ('admitted', 'selected', 'overlaps')
+
+
+def stored_env():
+    import numpy, scipy
+    return numpy.__version__ == STORED_ENV['numpy'] and scipy.__version__ == STORED_ENV['scipy']
+
+
+def env_note():
+    import numpy, scipy
+    return 'NumPy %s and SciPy %s here, %s and %s in the stored runs' % (numpy.__version__, scipy.__version__,
+                                                                     STORED_ENV['numpy'], STORED_ENV['scipy'])
+
+
+def verdicts_equal(new, stored):
+    """True when every admission, selection and overlap below the two trees is equal (the verdict level)."""
+    if isinstance(new, dict) and isinstance(stored, dict):
+        for k in set(new) | set(stored):
+            if k in VERDICT_KEYS:
+                if new.get(k) != stored.get(k): return False
+            elif k in new and k in stored and not verdicts_equal(new[k], stored[k]): return False
+        return True
+    if isinstance(new, list) and isinstance(stored, list):
+        return len(new) == len(stored) and all(verdicts_equal(a, b) for a, b in zip(new, stored))
+    return True

@@ -38,7 +38,9 @@ def test_disjointness_free_spins():
     from bmcrit.spins import engine as E
     r = E.jsonable(D.run_arm('VD_2.2', D.ARMS['VD_2.2'], True, write=False)); E._CURVES.clear()
     st = load('criterion', 'disjointness', 'arm_VD_2.2.json')
-    same({k: r[k] for k in ('primary', 'sweep')}, {k: st[k] for k in ('primary', 'sweep')})
+    a, b = {k: r[k] for k in ('primary', 'sweep')}, {k: st[k] for k in ('primary', 'sweep')}
+    if regress.stored_env(): same(a, b)
+    else: assert regress.verdicts_equal(a, b)      # degenerate spectra: values depend on the LAPACK build
 
 
 def test_toggle_region_statistics():

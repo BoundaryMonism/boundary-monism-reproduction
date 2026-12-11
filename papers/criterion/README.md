@@ -27,7 +27,7 @@ python -m bmcrit.check holders                    # one check
 | `figures` | Figures 1 to 7 | every figure redrawn; its plotted content (coordinates, limits, text) compared with the published figure's, and its pixels with the published image | — |
 
 Each check prints every claim with its place in the paper, the reproduced value, the paper's value and PASS, FAIL or
-DIFF (a known difference from the printed value, explained in the output). One known difference concerns this paper:
+DIFF (a known difference, explained in the output). One known difference from the printed text concerns this paper:
 in Section 8.3 and Figure 4b, the finest admitted tolerance lies between 0.54 and 0.78 times e^(−d_k) in the stored
 grains, where the text says 0.55 and 0.8.
 

@@ -24,7 +24,7 @@ python -m bmcrit.check herce                      # one check
 set `BMCRIT_HERCE_FALLBACK` to a folder holding the five files.
 
 Each check prints every claim with its place in the paper, the reproduced value, the paper's value and PASS, FAIL or
-DIFF (a known difference from the printed value, explained in the output). One known difference concerns this paper:
+DIFF (a known difference, explained in the output). One known difference from the printed text concerns this paper:
 in Table F.2, the posterior-belief distance at s = 0.2 and γ = 1 is 0.057497 in the stored run, which rounds to
 0.057; the table prints 0.058.
 

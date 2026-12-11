@@ -1,5 +1,5 @@
 """Run the reproduction checks and print each claim with its place in the paper, the value reproduced here, the paper's
-value, and PASS, DIFF (a known difference from the printed value, explained) or FAIL.
+value, and PASS, DIFF (a known difference, explained), SKIP or FAIL.
 
     python -m bmcrit.check                  every check (about forty minutes on one core)
     python -m bmcrit.check --quick          every check with smaller recomputations (a few minutes); no network: the
@@ -68,7 +68,7 @@ def main(argv=None):
     nf = sum(not c['ok'] and not c.get('known') and not c.get('skipped') for c in allc)
     nd = sum(not c['ok'] and bool(c.get('known')) and not c.get('skipped') for c in allc)
     print('=' * 100)
-    print('%d claims checked, %d PASS, %d DIFF (known differences from the printed value), %d FAIL%s (%.0f s)'
+    print('%d claims checked, %d PASS, %d DIFF (known differences, explained), %d FAIL%s (%.0f s)'
           % (len(allc) - ns, len(allc) - nf - nd - ns, nd, nf, ', %d SKIP' % ns if ns else '', time.time() - t00))
     for c in allc:
         if c.get('known') and not c['ok']: print('  DIFF  [%s] %s: here %s, paper %s' % (c['where'], c['claim'], _s(c['got']), _s(c['paper'])))

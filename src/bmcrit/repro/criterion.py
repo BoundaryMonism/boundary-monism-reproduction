@@ -85,12 +85,16 @@ def textbook(log=print, quick=False):
         evs[n] = T.run_eval(n, T.load_curves(outputs('criterion', 'textbook', 'curves_%s.npz' % n)), p3=False, log=lambda *a: None)
     if from_curves: log('  evaluated the slaving cases from stored propagations (%.0f s)' % (time.time() - t))
     # the recomputed evaluations against the stored ones
-    worst = dict(n=0, max_rel=0.0, ok=True)
+    worst = dict(n=0, max_rel=0.0, ok=True, verdicts=True)
     for n in fresh + from_curves:
-        r = regress.compare(_drop_p3(dict(evs[n])), _drop_p3(load_json('criterion', 'textbook', 'eval_%s.json' % n)), keys=('regions',))
+        a, b = _drop_p3(dict(evs[n])), _drop_p3(load_json('criterion', 'textbook', 'eval_%s.json' % n))
+        r = regress.compare(a, b, keys=('regions',))
         worst['n'] += r['n']; worst['max_rel'] = max(worst['max_rel'], r['max_rel']); worst['ok'] &= r['pass']
+        worst['verdicts'] &= not r['mismatch'] and regress.verdicts_equal(a['regions'], b['regions'])
+    known = None if regress.stored_env() or not worst['verdicts'] else \
+        'values differ beyond 1e-9 outside the stored runs\' environment (%s); every verdict is equal' % regress.env_note()
     C.add('recomputed textbook verdicts and values (%s) equal the stored run (%d values)' % (', '.join(fresh + from_curves), worst['n']), 'Table 4 (source run)',
-          'max rel diff %.1e' % worst['max_rel'], '< 1e-9', worst['ok'], 'recomputed')
+          'max rel diff %.1e' % worst['max_rel'], '< 1e-9', worst['ok'], 'recomputed', known=known)
     # one direct propagation of a slaving chain against its stored curve
     if quick: return _table4(C, evs, quick)
     t = time.time(); cs = T.build_case('S1F'); B = T.build_region(cs, ('F', 'D'))
