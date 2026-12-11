@@ -1,7 +1,7 @@
 """Run the reproduction checks and print each claim with its place in the paper, the value reproduced here, the paper's
 value, and PASS, DIFF (a known difference, explained), SKIP or FAIL.
 
-    python -m bmcrit.check                  every check (about forty minutes on one core)
+    python -m bmcrit.check                  every check (about twenty minutes on one core)
     python -m bmcrit.check --quick          every check with smaller recomputations (a few minutes); no network: the
                                             Herce Castanon reanalysis runs only on data already fetched (make fetch)
     python -m bmcrit.check textbook herce   a selection (names: SLICES)

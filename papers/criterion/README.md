@@ -4,7 +4,7 @@ Every number, table and figure of the criterion paper comes from the package `bm
 `outputs/`. These checks reproduce them:
 
 ```
-python papers/criterion/reproduce.py              # every check below (about 40 minutes on one core)
+python papers/criterion/reproduce.py              # every check below (about 20 minutes on one core)
 python papers/criterion/reproduce.py --quick      # smaller recomputations (a few minutes)
 python -m bmcrit.check holders                    # one check
 ```

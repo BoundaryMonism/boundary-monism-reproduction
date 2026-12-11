@@ -30,8 +30,8 @@ pip install .
 ## Checks
 
 ```
-make check-quick      # every check with smaller recomputations: about two minutes
-make check            # every check in full: about forty minutes on one core
+make check-quick      # every check with smaller recomputations: about three minutes
+make check            # every check in full: about twenty minutes on one core
 python -m bmcrit.check holders toggle     # a selection
 ```
 

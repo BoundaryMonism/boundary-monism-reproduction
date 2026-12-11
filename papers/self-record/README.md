@@ -4,7 +4,7 @@ Every number, table and figure of the self-record paper comes from the package `
 `outputs/`, and the public data of Herce Castañón et al. (downloaded from OSF). These checks reproduce them:
 
 ```
-python papers/self-record/reproduce.py            # every check below (about 15 minutes on one core)
+python papers/self-record/reproduce.py            # every check below (about 10 minutes on one core)
 python papers/self-record/reproduce.py --quick    # smaller recomputations (a few minutes)
 python -m bmcrit.check herce                      # one check
 ```
