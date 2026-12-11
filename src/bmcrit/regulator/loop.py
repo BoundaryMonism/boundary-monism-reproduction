@@ -155,13 +155,19 @@ def working_spec(spec):
     return s
 
 
+def working_law(spec, lam):
+    """the working law (I held at 1) at reading-noise multiplier lam: Sigma's marginal, the mean gain, the time broken"""
+    nS = len(P_of(spec)['Ks'])
+    Q, G, inf = build(working_spec(spec), working=True, lam=lam); pi, chk = LA.stationary(Q, check=True)
+    return dict(sigma=sigma_marginal(pi, G, nS).tolist(), mean_gain=float(pi @ inf['K']),
+                P_broken=float(pi[inf['lab'] == 1].sum()), stationary=chk)
+
+
 def L2L3(spec, rng, log=print):
-    ws = working_spec(spec); P = P_of(spec); nS = len(P['Ks']); spread = float(max(P['Ks']) - min(P['Ks']))
+    P = P_of(spec); spread = float(max(P['Ks']) - min(P['Ks']))
     laws = {}
     for lam in [1.0] + LAMS:
-        Q, G, inf = build(ws, working=True, lam=lam); pi, chk = LA.stationary(Q, check=True)
-        laws[lam] = dict(sigma=sigma_marginal(pi, G, nS).tolist(), mean_gain=float(pi @ inf['K']),
-                         P_broken=float(pi[inf['lab'] == 1].sum()), stationary=chk)
+        laws[lam] = working_law(spec, lam)
         log('working law lam', lam, [round(x, 5) for x in laws[lam]['sigma']], round(laws[lam]['mean_gain'], 5))
     base = laws[1.0]; out = dict(laws={str(k): v for k, v in laws.items()}, gain_spread=spread)
     for e in EPS:
