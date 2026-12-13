@@ -1,7 +1,6 @@
 # Reproduction repository: the individuation criterion and the self-record
 
-[![CI](https://github.com/OWNER/boundary-monism-reproduction/actions/workflows/ci.yml/badge.svg)](https://github.com/OWNER/boundary-monism-reproduction/actions/workflows/ci.yml) [![Full check](https://github.com/OWNER/boundary-monism-reproduction/actions/workflows/full-check.yml/badge.svg)](https://github.com/OWNER/boundary-monism-reproduction/actions/workflows/full-check.yml)
-<!-- OWNER: the GitHub account that hosts the repository -->
+[![CI](https://github.com/BoundaryMonism/boundary-monism-reproduction/actions/workflows/ci.yml/badge.svg)](https://github.com/BoundaryMonism/boundary-monism-reproduction/actions/workflows/ci.yml) [![Full check](https://github.com/BoundaryMonism/boundary-monism-reproduction/actions/workflows/full-check.yml/badge.svg)](https://github.com/BoundaryMonism/boundary-monism-reproduction/actions/workflows/full-check.yml)
 
 This repository holds the code and the stored run outputs behind published results, and is meant to serve later
 papers as well. It currently backs two papers:
@@ -16,10 +15,12 @@ number, table and figure in that paper and how to reproduce it.
 
 ## Install
 
-Python 3.11 or later. Python 3.12 or later with `requirements.txt` reproduces the environment of the stored runs
-(NumPy 2.5.3, SciPy 1.18.1), where every recomputed value equals the stored one within 1e-9 relative. Python 3.11
-installs NumPy 2.4.6 and SciPy 1.17.1; there, values from degenerate eigenproblems (the label window of the textbook
-barrier and of the free spins) move beyond 1e-9 and the checks report them as DIFF, with every verdict equal.
+Python 3.11 or later. Python 3.12 or later with `requirements.txt` installs the libraries of the stored runs (NumPy
+2.5.3, SciPy 1.18.1); Python 3.11 installs NumPy 2.4.6 and SciPy 1.17.1. Values from degenerate eigenproblems (the label
+window of the textbook barrier and of the free spins) depend on the processor as well as the library versions, because
+OpenBLAS picks its kernels by CPU. By default the checks require every verdict to equal the stored one and report values
+that move beyond 1e-9 as DIFF. `BMCRIT_STRICT=1` requires every value to match within 1e-9, which holds on the stored
+runs' machine type with the libraries in `requirements.txt`.
 
 ```
 python -m venv .venv && . .venv/bin/activate
@@ -40,8 +41,7 @@ Each check recomputes part of a result from the model code, compares that part w
 the paper's numbers from the stored outputs. For every claim it prints the paper location, the value reproduced here,
 the paper's value, how the value was obtained (recomputed or stored) and PASS, FAIL, DIFF or SKIP. DIFF marks a known
 difference, with its explanation, and does not fail the run: a stored value that differs from the printed one, or a
-recomputed value that differs from the stored one beyond 1e-9 outside the stored runs' environment while every verdict
-is equal. SKIP marks a claim not checked in this run: the quick run does not download the OSF data.
+recomputed value that differs from the stored one beyond 1e-9 while every verdict is equal. SKIP marks a claim not checked in this run: the quick run does not download the OSF data.
 
 | Check | Paper | Recomputed from the code | Read from the stored outputs |
 |---|---|---|---|

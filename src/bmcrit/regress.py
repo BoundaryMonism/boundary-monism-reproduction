@@ -75,22 +75,26 @@ def compare(new, stored, keys=('rows',)):
     return out
 
 
-# The environment of the stored runs. Elsewhere (Python 3.11 cannot install these releases) linear algebra from other
-# LAPACK builds moves values from degenerate or nearly degenerate eigenproblems past REL, and on chains with exactly
-# degenerate spectra (the free spins) it can change which clause excludes a region that is not admitted.
+# The stored runs' numbers depend on the machine as well as on the library versions: OpenBLAS picks its kernels by CPU, so
+# the same NumPy and SciPy releases on another processor move values from degenerate or nearly degenerate eigenproblems past
+# REL, and on chains with exactly degenerate spectra (the free spins) can change which clause excludes a region that is not
+# admitted. The default comparison is therefore the portable one: every verdict equal, values within 1e-6 except where a
+# spectrum is degenerate. Setting BMCRIT_STRICT=1 asks for the 1e-9 comparison, which holds on the stored runs' machine type
+# with the versions in requirements.txt.
 STORED_ENV = {'numpy': '2.5.3', 'scipy': '1.18.1'}
 VERDICT_KEYS = ('admitted', 'selected', 'overlaps')
 
 
-def stored_env():
-    import numpy, scipy
-    return numpy.__version__ == STORED_ENV['numpy'] and scipy.__version__ == STORED_ENV['scipy']
+def strict():
+    """True when BMCRIT_STRICT=1 asks for the 1e-9 comparison of the stored runs' machine."""
+    import os
+    return os.environ.get('BMCRIT_STRICT') == '1'
 
 
 def env_note():
     import numpy, scipy
-    return 'NumPy %s and SciPy %s here, %s and %s in the stored runs' % (numpy.__version__, scipy.__version__,
-                                                                     STORED_ENV['numpy'], STORED_ENV['scipy'])
+    return 'NumPy %s and SciPy %s here, %s and %s in the stored runs; the default comparison allows another machine' % (
+        numpy.__version__, scipy.__version__, STORED_ENV['numpy'], STORED_ENV['scipy'])
 
 
 def verdicts_equal(new, stored):

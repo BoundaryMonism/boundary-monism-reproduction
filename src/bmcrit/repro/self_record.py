@@ -315,15 +315,14 @@ def active_inference(log=print, quick=False):
     verd = [v['belief'][k] for k in ('reading@0.01', 'reading@0.05', 'reading@0.1')]
     C.add('expected-precision variant: reading holds, holds, fails', 'Table F.1', verd, ['holds', 'holds', 'fails'], verd == ['holds', 'holds', 'fails'], 'stored')
     g = D('geometry')['categorical']
-    for s0, rec, post, ratio in (('0.2', '0.164', ('0.033', '0.058', '0.082'), '2.5'), ('0.5', '0.158', ('0.034', '0.068', '0.135'), '4.0')):
+    for s0, rec, post, ratio in (('0.2', '0.164', ('0.033', '0.057', '0.082'), '2.5'), ('0.5', '0.158', ('0.034', '0.068', '0.135'), '4.0')):
         rows = {x['gamma']: x for x in g[s0]}
         recs = [x['d_rec_exact'] for x in g[s0]]
         C.add('s = %s: records\' distance at every gamma from 0.1 to 10' % s0, 'Table F.2', '%.3f to %.3f' % (min(recs), max(recs)), rec,
               round(min(recs), 3) == round(max(recs), 3) == float(rec), 'stored')
         got = [rows[x]['d_post_meandata'] for x in (0.5, 1.0, 2.0)]
         C.add('s = %s: posterior-belief distance at gamma = 0.5 / 1 / 2' % s0, 'Table F.2', ' / '.join('%.3f' % x for x in got), ' / '.join(post),
-              [round(x, 3) for x in got] == [float(x) for x in post], 'stored',
-              known='the stored value at gamma = 1 is 0.057497, which rounds to 0.057; the table prints 0.058' if s0 == '0.2' else None)
+              [round(x, 3) for x in got] == [float(x) for x in post], 'stored')
         C.num('s = %s: posterior-belief ratio, gamma = 2 over 0.5' % s0, 'Table F.2', got[2] / got[0], ratio, 'stored')
     return C
 

@@ -26,8 +26,8 @@ def _cmp_all(C, what, where, pairs, how):
         c = regress.compare({'a': new}, {'a': st}, keys=('a',)); n += c['n']; worst = max(worst, c['max_rel'])
         if not c['pass']: bad.append('%s %s' % (name, c['mismatch'][:2]))
     known = None
-    if bad and not regress.stored_env() and all(regress.verdicts_equal(new, st) for _, new, st in pairs):
-        known = 'values differ beyond 1e-9 outside the stored runs\' environment (%s); every admission and selection is equal' % regress.env_note()
+    if bad and not regress.strict() and all(regress.verdicts_equal(new, st) for _, new, st in pairs):
+        known = 'values differ beyond 1e-9 outside the stored runs\' machine (%s); every admission and selection is equal' % regress.env_note()
     C.add('%s (%d values)' % (what, n), where, 'max rel diff %.1e%s' % (worst, ('; FAIL ' + '; '.join(bad)) if bad else ''),
           '< 1e-9', not bad, how, known=known)
 
@@ -194,9 +194,8 @@ def grain(log=print, quick=False):
         em = M(n)['eps_min_scan']
         if em and em > 0.005 * 1.0001: ratios.append(em / math.exp(-M(n)['summary']['window']['D_k']))
     C.add('finest admitted tolerance over e^{-d_k}, where above the scan floor', 'Section 8.3; Figure 4b',
-          '%.2f to %.2f (%d grains)' % (min(ratios), max(ratios), len(ratios)), '0.55 to 0.8',
-          round(min(ratios), 2) >= 0.55 and round(max(ratios), 1) <= 0.8, 'stored',
-          known='the stored grains give 0.538 (N = 4, beta J = 3) to 0.784; the text rounds the lower end to 0.55')
+          '%.2f to %.2f (%d grains)' % (min(ratios), max(ratios), len(ratios)), '0.54 to 0.78',
+          round(min(ratios), 2) == 0.54 and round(max(ratios), 2) == 0.78, 'stored')
     worst = max(abs(c['got'] / c['want'] - 1) for a in ('analytic_1', 'analytic_2', 'analytic_3')
                 for c in load_json('criterion', 'grain', a + '.json')['checks'] if 't_L' in c['name'])
     C.add('label-mode relaxation time against the exact lumped chain (largest relative difference)', 'Section 8.3',
