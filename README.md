@@ -1,3 +1,10 @@
+<p align="center">
+  <a href="https://boundarymonism.com"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset=".github/assets/mark-light.svg">
+    <img src=".github/assets/mark-ink.svg" alt="Boundary Monism" width="72" height="72">
+  </picture></a>
+</p>
+
 # Reproduction repository: the individuation criterion and the self-record
 
 [![CI](https://github.com/BoundaryMonism/boundary-monism-reproduction/actions/workflows/ci.yml/badge.svg)](https://github.com/BoundaryMonism/boundary-monism-reproduction/actions/workflows/ci.yml) [![Full check](https://github.com/BoundaryMonism/boundary-monism-reproduction/actions/workflows/full-check.yml/badge.svg)](https://github.com/BoundaryMonism/boundary-monism-reproduction/actions/workflows/full-check.yml)
