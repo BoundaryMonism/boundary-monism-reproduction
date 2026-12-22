@@ -38,3 +38,19 @@ the JSON files. Host names and file paths have been removed from the provenance 
 | `self-record/active-inference/` | The deep parametric active-inference model through the loop conditions (`run/`) and reference arrays from the authors' released notebook, run here for the replication test (`reference/`). |
 | `figures/` | Both papers' published figure images, the SHA-256 of each image's pixels (`pixels.json`) and the hash of each figure's plotted content (`content.json`), which the figure check compares against. |
 | `self-record/herce/results.json` | The reanalysis of Herce Castañón et al.'s public data. The data themselves are fetched from OSF by `python -m bmcrit.herce.fetch` and checked against stored hashes. |
+
+## The Account
+
+| Folder | Contents |
+|---|---|
+| `account/moment/` | The moment and specious present of the minimal model: one file per task of `python -m bmcrit.moment.run` (`runs/`), the evaluation of the preregistered criteria (`analysis.json`) and the hashes of the code that made the runs (`code_hashes_at_run.txt`). |
+| `account/quality/` | The quality space under a window boundary: the window (`window.json`), the window conditioned on the opening state (`opening.json`) and the hashes of the code and outputs of the run (`source_hashes.txt`). |
+
+Identifiers in these files. In the moment runs, `S` is the self-record working, `F` R's gain frozen at the self-record's
+mean gain, `H` with a number a held gain; `q` is the disturbance's step variance, `lam` the reading noise variance and
+`kc` the switching rate; `C0` and `C1` are the noisy and clear regimes; `lif` leaves in the self-record's wear and
+repair. In `analysis.json`, `C1` is the closed form for the moment at a held gain, `C2a` the moment against that of the
+frozen mean gain, `C2b` the moment against the self-record's current level, `C3` the reach of the specious present
+against the self-record's memory, `C4` movement with volatility, with the switching rate and separately of one another
+(`K106` is the combined verdict), `C5` the moment against the regulator's time band and `LIF` the arms with wear. In the
+quality files, `Q1` names R's steady-state variance given the disturbance's whole history.

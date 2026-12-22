@@ -10,15 +10,17 @@
 [![CI](https://github.com/BoundaryMonism/boundary-monism-reproduction/actions/workflows/ci.yml/badge.svg)](https://github.com/BoundaryMonism/boundary-monism-reproduction/actions/workflows/ci.yml) [![Full check](https://github.com/BoundaryMonism/boundary-monism-reproduction/actions/workflows/full-check.yml/badge.svg)](https://github.com/BoundaryMonism/boundary-monism-reproduction/actions/workflows/full-check.yml)
 
 This repository holds the code and the stored run outputs behind published results, and is meant to serve later
-papers as well. It currently backs two papers:
+papers as well. It currently backs two papers and one position essay:
 
 1. *A Dynamical Criterion for Individuation in Markov Chains* (the criterion paper), in `papers/criterion/`.
 2. *The Self-Record: A Testable Criterion for Subjects of Experience* (the self-record paper), in `papers/self-record/`.
+3. The Boundary Monism Account (the Account), a position essay, in `papers/account/`.
 
 The package `bmcrit` holds the criterion's engine and every model the papers use: the textbook cases, the regulator
 and its variants, the regulator with two self-records, the redundancy model, the published learning rules ported into
 the regulator, and the reanalysis of Herce Castañón et al.'s public data. Each paper folder has a README listing every
-number, table and figure in that paper and how to reproduce it.
+number, table and figure in that paper and how to reproduce it. The Account's folder lists the statements in the essay
+that rest on computations here.
 
 ## Install
 
@@ -39,7 +41,7 @@ pip install .
 
 ```
 make check-quick      # every check with smaller recomputations: about three minutes
-make check            # every check in full: about twenty minutes on one core
+make check            # every check in full: about half an hour on one core
 python -m bmcrit.check holders toggle     # a selection
 ```
 
@@ -71,6 +73,8 @@ recomputed value that differs from the stored one beyond 1e-9 while every verdic
 | `active_inference` | self-record, Appendix F | the geometry; one simulated case | Tables F.1 and F.2 |
 | `herce` | self-record, Section 4.1, Appendix E.2 | the prior-use ratio from the OSF data (downloaded and hash-checked) | |
 | `designs` | self-record, Section 4.1, Appendix E | the Fisher–Rao ratios, sample sizes and the precision check; the threshold and linked-design fits (full run) | the fallback design's standard deviation, the fit of the example data |
+| `moment` | Account, Section 11 | the evaluation of the criteria from the stored run files; chosen arms (the self-record working: full run) | the values over every world and the verdicts |
+| `quality` | Account, Section 9 | every stored value | |
 
 The Herce Castañón data are downloaded from OSF (doi 10.17605/OSF.IO/QYNJG) and checked against stored hashes. If OSF
 cannot be reached, point `BMCRIT_HERCE_FALLBACK` at a folder holding the same five files; the check says which source
@@ -103,12 +107,15 @@ src/bmcrit/              the package
   active_inference/      deep parametric active inference through the loop conditions
   herce/                 fetch and reanalysis of Herce Castañón et al.'s data
   designs/               power and trial costs of the self-record paper's proposed experiments
+  moment/                the minimal model's moment and specious present
+  quality/               the minimal model's quality space under a window boundary
   numerics.py            the criterion paper's Appendix D tables from the stored outputs
   figures/               the code of every figure in both papers
   repro/                 the reproduction checks
   check.py               runs the checks
 papers/criterion/        README with every number, table and figure of the criterion paper
 papers/self-record/      the same for the self-record paper
+papers/account/          the Account's statements that rest on computations, and how to reproduce them
 outputs/                 stored run outputs (outputs/README.md describes them; outputs/ID_MAP.md, their identifiers)
 batch/                   builds an AWS Batch bundle from one commit
 tests/                   regression tests
