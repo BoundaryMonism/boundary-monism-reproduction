@@ -215,7 +215,7 @@ def yblind_kernel(KER, pi, G, P, gy, ydist):
     neither Y's value nor its draw (rate-matched oracle of the rule)."""
     gd, gx, gyy = None, None, gy
     NX = int(G[0].max())
-    import model as M
+    from ..regulator import model as M
     _, gx, _ = M.grids(P)
     x = np.where(G[0] == NX, 0.0, gx[np.minimum(G[0], NX - 1)])
     pY = ydist(x, np.array(P['rn'])[G[3]], gy)

@@ -117,7 +117,7 @@ def rk_leaks(blocks, t_lo, t_hi):
                 E = la.expm(Gd * t)
                 for p in range(len(sts)): L[p, j] += float(sts[p] @ E @ nas[p])
             continue
-        import engine
+        from . import laws as engine
         rk = RK(G, t_lo, t_hi, engine.stationary_any(sp.csr_matrix(G)))
         Lb, inf = rk.leaks(sts, nas, ts)
         L += Lb; info.extend(inf)
