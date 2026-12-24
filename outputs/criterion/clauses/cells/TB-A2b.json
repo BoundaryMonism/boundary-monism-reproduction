@@ -1,0 +1,377 @@
+{
+ "0.01": {
+  "X": {
+   "eps": 0.01,
+   "tau_hi": 1.56717971286188,
+   "t0": 0.029114723907771475,
+   "dlaw": [
+    0.0,
+    0.0
+   ],
+   "gaps_top": {
+    "-": 1.3247974601143184,
+    "B": -0.00010315955065820503
+   },
+   "TV0": 2.498001805406602e-16,
+   "Pe": 0.4999999999999998,
+   "placement": "a",
+   "F": [
+    "B"
+   ],
+   "conditions": [
+    "B"
+   ],
+   "tau_lo": 0.029114723907771475,
+   "ND": true,
+   "FL": true,
+   "CT": true,
+   "BE": true,
+   "OR": true,
+   "PL": true,
+   "IN": true,
+   "INfull": true,
+   "INtop": true,
+   "Dk": 7.4135939576280645,
+   "frozen": [
+    true,
+    "admitted"
+   ]
+  },
+  "X+B": {
+   "eps": 0.01,
+   "tau_hi": 1.56717971286188,
+   "t0": 43.823782244914234,
+   "dlaw": [
+    0.0,
+    0.0
+   ],
+   "gaps_top": {
+    "-": 0.0
+   },
+   "TV0": 0.0,
+   "Pe": 0.49999999999999967,
+   "placement": "b",
+   "F": [],
+   "conditions": [],
+   "tau_lo": 1.56717971286188,
+   "delta": [
+    -1.324797460114251,
+    -1.324797460114251
+   ],
+   "ND": true,
+   "FL": true,
+   "CT": true,
+   "BE": false,
+   "OR": true,
+   "PL": true,
+   "INfull": false,
+   "INtop": false,
+   "IN": false,
+   "Dk": 0.728210853278726,
+   "frozen": [
+    false,
+    "tau_hi < t0"
+   ]
+  }
+ },
+ "0.02": {
+  "X": {
+   "eps": 0.02,
+   "tau_hi": 3.2311674229673852,
+   "t0": 0.029114723907771475,
+   "dlaw": [
+    0.0,
+    0.0
+   ],
+   "gaps_top": {
+    "-": 1.3549814772028204,
+    "B": 1.8080682622212407e-06
+   },
+   "TV0": 2.498001805406602e-16,
+   "Pe": 0.4999999999999998,
+   "placement": "a",
+   "F": [
+    "B"
+   ],
+   "conditions": [
+    "B"
+   ],
+   "tau_lo": 0.029114723907771475,
+   "ND": true,
+   "FL": true,
+   "CT": true,
+   "BE": true,
+   "OR": true,
+   "PL": true,
+   "IN": true,
+   "INfull": true,
+   "INtop": true,
+   "Dk": 7.4135939576280645,
+   "frozen": [
+    true,
+    "admitted"
+   ]
+  },
+  "X+B": {
+   "eps": 0.02,
+   "tau_hi": 3.2311674229673852,
+   "t0": 43.823782244914234,
+   "dlaw": [
+    0.0,
+    0.0
+   ],
+   "gaps_top": {
+    "-": 0.0
+   },
+   "TV0": 0.0,
+   "Pe": 0.49999999999999967,
+   "placement": "b",
+   "F": [],
+   "conditions": [],
+   "tau_lo": 3.2311674229673852,
+   "delta": [
+    -1.3549814772055249,
+    -1.3549814772055249
+   ],
+   "ND": true,
+   "FL": true,
+   "CT": true,
+   "BE": false,
+   "OR": true,
+   "PL": true,
+   "INfull": false,
+   "INtop": false,
+   "IN": false,
+   "Dk": 0.728210853278726,
+   "frozen": [
+    false,
+    "tau_hi < t0"
+   ]
+  }
+ },
+ "0.05": {
+  "X": {
+   "eps": 0.05,
+   "tau_hi": 8.67285129967914,
+   "t0": 0.029114723907771475,
+   "dlaw": [
+    0.0,
+    0.0
+   ],
+   "gaps_top": {
+    "-": 1.3281152793137623,
+    "B": 0.0008626096110155856
+   },
+   "TV0": 2.498001805406602e-16,
+   "Pe": 0.4999999999999998,
+   "placement": "a",
+   "F": [
+    "B"
+   ],
+   "conditions": [
+    "B"
+   ],
+   "tau_lo": 0.029114723907771475,
+   "ND": true,
+   "FL": true,
+   "CT": true,
+   "BE": true,
+   "OR": true,
+   "PL": true,
+   "IN": true,
+   "INfull": true,
+   "INtop": true,
+   "Dk": 7.4135939576280645,
+   "frozen": [
+    true,
+    "admitted"
+   ]
+  },
+  "X+B": {
+   "eps": 0.05,
+   "tau_hi": 8.67285129967914,
+   "t0": 43.823782244914234,
+   "dlaw": [
+    0.0,
+    0.0
+   ],
+   "gaps_top": {
+    "-": 0.0
+   },
+   "TV0": 0.0,
+   "Pe": 0.49999999999999967,
+   "placement": "b",
+   "F": [],
+   "conditions": [],
+   "tau_lo": 8.67285129967914,
+   "delta": [
+    -1.3281152793212425,
+    -1.3281152793212425
+   ],
+   "ND": true,
+   "FL": true,
+   "CT": true,
+   "BE": false,
+   "OR": true,
+   "PL": true,
+   "INfull": false,
+   "INtop": false,
+   "IN": false,
+   "Dk": 0.728210853278726,
+   "frozen": [
+    false,
+    "tau_hi < t0"
+   ]
+  }
+ },
+ "0.1": {
+  "X": {
+   "eps": 0.1,
+   "tau_hi": 19.685629932237916,
+   "t0": 0.029114723907771475,
+   "dlaw": [
+    0.0,
+    0.0
+   ],
+   "gaps_top": {
+    "-": 1.2303739389431172,
+    "B": 0.004877985893653847
+   },
+   "TV0": 2.498001805406602e-16,
+   "Pe": 0.4999999999999998,
+   "placement": "a",
+   "F": [
+    "B"
+   ],
+   "conditions": [
+    "B"
+   ],
+   "tau_lo": 0.029114723907771475,
+   "ND": true,
+   "FL": true,
+   "CT": true,
+   "BE": true,
+   "OR": true,
+   "PL": true,
+   "IN": true,
+   "INfull": true,
+   "INtop": true,
+   "Dk": 7.4135939576280645,
+   "frozen": [
+    true,
+    "admitted"
+   ]
+  },
+  "X+B": {
+   "eps": 0.1,
+   "tau_hi": 19.685629932237916,
+   "t0": 43.823782244914234,
+   "dlaw": [
+    0.0,
+    0.0
+   ],
+   "gaps_top": {
+    "-": 0.0
+   },
+   "TV0": 0.0,
+   "Pe": 0.49999999999999967,
+   "placement": "b",
+   "F": [],
+   "conditions": [],
+   "tau_lo": 19.685629932237916,
+   "delta": [
+    -1.230373938988159,
+    -1.230373938988159
+   ],
+   "ND": true,
+   "FL": true,
+   "CT": true,
+   "BE": false,
+   "OR": true,
+   "PL": true,
+   "INfull": false,
+   "INtop": false,
+   "IN": false,
+   "Dk": 0.728210853278726,
+   "frozen": [
+    false,
+    "tau_hi < t0"
+   ]
+  }
+ },
+ "0.2": {
+  "X": {
+   "eps": 0.2,
+   "tau_hi": 55.61622243585553,
+   "t0": 0.029114723907771475,
+   "dlaw": [
+    0.0,
+    0.0
+   ],
+   "gaps_top": {
+    "-": 0.9446018724742768,
+    "B": 0.03549682225285111
+   },
+   "TV0": 2.498001805406602e-16,
+   "Pe": 0.4999999999999998,
+   "placement": "a",
+   "F": [
+    "B"
+   ],
+   "conditions": [
+    "B"
+   ],
+   "tau_lo": 0.029114723907771475,
+   "ND": true,
+   "FL": true,
+   "CT": true,
+   "BE": true,
+   "OR": true,
+   "PL": true,
+   "IN": true,
+   "INfull": true,
+   "INtop": true,
+   "Dk": 7.4135939576280645,
+   "frozen": [
+    true,
+    "admitted"
+   ]
+  },
+  "X+B": {
+   "eps": 0.2,
+   "tau_hi": 55.61622243585553,
+   "t0": 43.823782244914234,
+   "dlaw": [
+    0.0,
+    0.0
+   ],
+   "gaps_top": {
+    "-": 0.0
+   },
+   "TV0": 0.0,
+   "Pe": 0.49999999999999967,
+   "placement": "b",
+   "F": [],
+   "conditions": [],
+   "tau_lo": 43.823782244914234,
+   "delta": [
+    -1.0296266327102317,
+    -0.9446018724614644
+   ],
+   "ND": true,
+   "FL": true,
+   "CT": true,
+   "BE": true,
+   "OR": true,
+   "PL": true,
+   "INfull": false,
+   "INtop": false,
+   "IN": false,
+   "Dk": 0.728210853278726,
+   "frozen": [
+    false,
+    "interaction"
+   ]
+  }
+ }
+}

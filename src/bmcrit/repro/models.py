@@ -279,7 +279,7 @@ def toggle(log=print, quick=False):
     wn = {k: ['+'.join(sorted(r.split('+'))) for r in v] for k, v in want.items()}
     C.add('selections under L_U and L_O (the whole switch where any)', 'Section 8.4; Figure 5b',
           '; '.join('%s %s %g' % k for k in sorted(norm)), '; '.join('%s %s %g' % k for k in sorted(wn)), norm == wn, 'stored')
-    margins = []
+    margins = []; other = []
     for f in glob.glob(outputs('criterion', 'toggle', 'eval_R*_L[UO]_*.json')):
         d = json.load(open(f))
         if len(d['region'].split('+')) == 4: continue
@@ -287,9 +287,14 @@ def toggle(log=print, quick=False):
             k = (d['regime'], d['label'], g['eps'])
             if wn.get(k) and 'own return' in g['why'] and g.get('dlaw'):
                 margins.append(g['dlaw'][1] - math.log(1 + g['eps']))
+            elif wn.get(k): other.append((d['regime'], d['label'], '+'.join(sorted(d['region'].split('+'))), g['eps'], g['why'].split(';')[0].split(' (')[0]))
     C.add('proper sub-regions containing the core fail own return where the whole switch is selected, by',
           'Section 8.4', '%.2f to %.1f nats (%d)' % (min(margins), max(margins), len(margins)), '1.08 to about 10 nats',
           round(min(margins), 2) == 1.08 and 9 <= max(margins) <= 11, 'stored')
+    empty = [('R1', 'LO', r, e, 'tau_hi < t0') for r in ('OU+V', 'OU+OV+V') for e in (0.05, 0.1)]
+    C.add('the proper sub-regions there not excluded by own return: {O_U, V} and {O_U, V, O_V} under L_O in R1 at 0.05 and 0.1, by an empty band',
+          'Section 8.4', '; '.join('%s %g %s' % (r, e, w) for _, _, r, e, w in sorted(other)),
+          '; '.join('%s %g %s' % (r, e, w) for _, _, r, e, w in sorted(empty)), sorted(other) == sorted(empty), 'stored')
     return C
 
 

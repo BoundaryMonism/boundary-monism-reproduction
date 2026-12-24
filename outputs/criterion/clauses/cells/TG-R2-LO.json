@@ -1,0 +1,759 @@
+{
+ "full": {
+  "0.01": {
+   "selected": [],
+   "first_fail": {
+    "OU": "BE",
+    "U+OU": "BE",
+    "V+OU": "BE",
+    "OU+OV": "BE",
+    "U+V+OU": "BE",
+    "U+OU+OV": "BE",
+    "V+OU+OV": "BE",
+    "U+V+OU+OV": "BE"
+   }
+  },
+  "0.02": {
+   "selected": [],
+   "first_fail": {
+    "OU": "BE",
+    "U+OU": "BE",
+    "V+OU": "BE",
+    "OU+OV": "BE",
+    "U+V+OU": "BE",
+    "U+OU+OV": "BE",
+    "V+OU+OV": "BE",
+    "U+V+OU+OV": "BE"
+   }
+  },
+  "0.05": {
+   "selected": [],
+   "first_fail": {
+    "OU": "BE",
+    "U+OU": "BE",
+    "V+OU": "BE",
+    "OU+OV": "BE",
+    "U+V+OU": "BE",
+    "U+OU+OV": "BE",
+    "V+OU+OV": "BE",
+    "U+V+OU+OV": "BE"
+   }
+  },
+  "0.1": {
+   "selected": [],
+   "first_fail": {
+    "OU": "BE",
+    "U+OU": "BE",
+    "V+OU": "BE",
+    "OU+OV": "BE",
+    "U+V+OU": "BE",
+    "U+OU+OV": "BE",
+    "V+OU+OV": "BE",
+    "U+V+OU+OV": "BE"
+   }
+  },
+  "0.2": {
+   "selected": [],
+   "first_fail": {
+    "OU": "BE",
+    "U+OU": "BE",
+    "V+OU": "BE",
+    "OU+OV": "BE",
+    "U+V+OU": "BE",
+    "U+OU+OV": "BE",
+    "V+OU+OV": "BE",
+    "U+V+OU+OV": "BE"
+   }
+  }
+ },
+ "SEL": {
+  "0.01": {
+   "selected": [],
+   "first_fail": {
+    "OU": "BE",
+    "U+OU": "BE",
+    "V+OU": "BE",
+    "OU+OV": "BE",
+    "U+V+OU": "BE",
+    "U+OU+OV": "BE",
+    "V+OU+OV": "BE",
+    "U+V+OU+OV": "BE"
+   }
+  },
+  "0.02": {
+   "selected": [],
+   "first_fail": {
+    "OU": "BE",
+    "U+OU": "BE",
+    "V+OU": "BE",
+    "OU+OV": "BE",
+    "U+V+OU": "BE",
+    "U+OU+OV": "BE",
+    "V+OU+OV": "BE",
+    "U+V+OU+OV": "BE"
+   }
+  },
+  "0.05": {
+   "selected": [],
+   "first_fail": {
+    "OU": "BE",
+    "U+OU": "BE",
+    "V+OU": "BE",
+    "OU+OV": "BE",
+    "U+V+OU": "BE",
+    "U+OU+OV": "BE",
+    "V+OU+OV": "BE",
+    "U+V+OU+OV": "BE"
+   }
+  },
+  "0.1": {
+   "selected": [],
+   "first_fail": {
+    "OU": "BE",
+    "U+OU": "BE",
+    "V+OU": "BE",
+    "OU+OV": "BE",
+    "U+V+OU": "BE",
+    "U+OU+OV": "BE",
+    "V+OU+OV": "BE",
+    "U+V+OU+OV": "BE"
+   }
+  },
+  "0.2": {
+   "selected": [],
+   "first_fail": {
+    "OU": "BE",
+    "U+OU": "BE",
+    "V+OU": "BE",
+    "OU+OV": "BE",
+    "U+V+OU": "BE",
+    "U+OU+OV": "BE",
+    "V+OU+OV": "BE",
+    "U+V+OU+OV": "BE"
+   }
+  }
+ },
+ "ND": {
+  "0.01": {
+   "selected": [],
+   "first_fail": {
+    "OU": "BE",
+    "U+OU": "BE",
+    "V+OU": "BE",
+    "OU+OV": "BE",
+    "U+V+OU": "BE",
+    "U+OU+OV": "BE",
+    "V+OU+OV": "BE",
+    "U+V+OU+OV": "BE"
+   }
+  },
+  "0.02": {
+   "selected": [],
+   "first_fail": {
+    "OU": "BE",
+    "U+OU": "BE",
+    "V+OU": "BE",
+    "OU+OV": "BE",
+    "U+V+OU": "BE",
+    "U+OU+OV": "BE",
+    "V+OU+OV": "BE",
+    "U+V+OU+OV": "BE"
+   }
+  },
+  "0.05": {
+   "selected": [],
+   "first_fail": {
+    "OU": "BE",
+    "U+OU": "BE",
+    "V+OU": "BE",
+    "OU+OV": "BE",
+    "U+V+OU": "BE",
+    "U+OU+OV": "BE",
+    "V+OU+OV": "BE",
+    "U+V+OU+OV": "BE"
+   }
+  },
+  "0.1": {
+   "selected": [],
+   "first_fail": {
+    "OU": "BE",
+    "U+OU": "BE",
+    "V+OU": "BE",
+    "OU+OV": "BE",
+    "U+V+OU": "BE",
+    "U+OU+OV": "BE",
+    "V+OU+OV": "BE",
+    "U+V+OU+OV": "BE"
+   }
+  },
+  "0.2": {
+   "selected": [],
+   "first_fail": {
+    "OU": "BE",
+    "U+OU": "BE",
+    "V+OU": "BE",
+    "OU+OV": "BE",
+    "U+V+OU": "BE",
+    "U+OU+OV": "BE",
+    "V+OU+OV": "BE",
+    "U+V+OU+OV": "BE"
+   }
+  }
+ },
+ "FL": {
+  "0.01": {
+   "selected": [],
+   "first_fail": {
+    "OU": "BE",
+    "U+OU": "BE",
+    "V+OU": "BE",
+    "OU+OV": "BE",
+    "U+V+OU": "BE",
+    "U+OU+OV": "BE",
+    "V+OU+OV": "BE",
+    "U+V+OU+OV": "BE"
+   }
+  },
+  "0.02": {
+   "selected": [],
+   "first_fail": {
+    "OU": "BE",
+    "U+OU": "BE",
+    "V+OU": "BE",
+    "OU+OV": "BE",
+    "U+V+OU": "BE",
+    "U+OU+OV": "BE",
+    "V+OU+OV": "BE",
+    "U+V+OU+OV": "BE"
+   }
+  },
+  "0.05": {
+   "selected": [],
+   "first_fail": {
+    "OU": "BE",
+    "U+OU": "BE",
+    "V+OU": "BE",
+    "OU+OV": "BE",
+    "U+V+OU": "BE",
+    "U+OU+OV": "BE",
+    "V+OU+OV": "BE",
+    "U+V+OU+OV": "BE"
+   }
+  },
+  "0.1": {
+   "selected": [],
+   "first_fail": {
+    "OU": "BE",
+    "U+OU": "BE",
+    "V+OU": "BE",
+    "OU+OV": "BE",
+    "U+V+OU": "BE",
+    "U+OU+OV": "BE",
+    "V+OU+OV": "BE",
+    "U+V+OU+OV": "BE"
+   }
+  },
+  "0.2": {
+   "selected": [],
+   "first_fail": {
+    "OU": "BE",
+    "U+OU": "BE",
+    "V+OU": "BE",
+    "OU+OV": "BE",
+    "U+V+OU": "BE",
+    "U+OU+OV": "BE",
+    "V+OU+OV": "BE",
+    "U+V+OU+OV": "BE"
+   }
+  }
+ },
+ "CT": {
+  "0.01": {
+   "selected": [],
+   "first_fail": {
+    "OU": "BE",
+    "U+OU": "BE",
+    "V+OU": "BE",
+    "OU+OV": "BE",
+    "U+V+OU": "BE",
+    "U+OU+OV": "BE",
+    "V+OU+OV": "BE",
+    "U+V+OU+OV": "BE"
+   }
+  },
+  "0.02": {
+   "selected": [],
+   "first_fail": {
+    "OU": "BE",
+    "U+OU": "BE",
+    "V+OU": "BE",
+    "OU+OV": "BE",
+    "U+V+OU": "BE",
+    "U+OU+OV": "BE",
+    "V+OU+OV": "BE",
+    "U+V+OU+OV": "BE"
+   }
+  },
+  "0.05": {
+   "selected": [],
+   "first_fail": {
+    "OU": "BE",
+    "U+OU": "BE",
+    "V+OU": "BE",
+    "OU+OV": "BE",
+    "U+V+OU": "BE",
+    "U+OU+OV": "BE",
+    "V+OU+OV": "BE",
+    "U+V+OU+OV": "BE"
+   }
+  },
+  "0.1": {
+   "selected": [],
+   "first_fail": {
+    "OU": "BE",
+    "U+OU": "BE",
+    "V+OU": "BE",
+    "OU+OV": "BE",
+    "U+V+OU": "BE",
+    "U+OU+OV": "BE",
+    "V+OU+OV": "BE",
+    "U+V+OU+OV": "BE"
+   }
+  },
+  "0.2": {
+   "selected": [],
+   "first_fail": {
+    "OU": "BE",
+    "U+OU": "BE",
+    "V+OU": "BE",
+    "OU+OV": "BE",
+    "U+V+OU": "BE",
+    "U+OU+OV": "BE",
+    "V+OU+OV": "BE",
+    "U+V+OU+OV": "BE"
+   }
+  }
+ },
+ "BE": {
+  "0.01": {
+   "selected": [
+    [
+     "OU",
+     "V"
+    ]
+   ],
+   "first_fail": {
+    "OU": "FL",
+    "U+OU": "IN",
+    "V+OU": "admitted",
+    "OU+OV": "FL",
+    "U+OU+OV": "IN"
+   }
+  },
+  "0.02": {
+   "selected": [
+    [
+     "OU",
+     "V"
+    ]
+   ],
+   "first_fail": {
+    "OU": "FL",
+    "U+OU": "IN",
+    "V+OU": "admitted",
+    "OU+OV": "FL",
+    "U+OU+OV": "IN"
+   }
+  },
+  "0.05": {
+   "selected": [
+    [
+     "OU",
+     "V"
+    ]
+   ],
+   "first_fail": {
+    "OU": "FL",
+    "U+OU": "IN",
+    "V+OU": "admitted",
+    "OU+OV": "FL",
+    "U+OU+OV": "IN"
+   }
+  },
+  "0.1": {
+   "selected": [
+    [
+     "OU",
+     "V"
+    ]
+   ],
+   "first_fail": {
+    "OU": "FL",
+    "U+OU": "IN",
+    "V+OU": "admitted",
+    "OU+OV": "FL",
+    "U+OU+OV": "IN"
+   }
+  },
+  "0.2": {
+   "selected": [
+    [
+     "OU",
+     "V"
+    ]
+   ],
+   "first_fail": {
+    "OU": "FL",
+    "U+OU": "IN",
+    "V+OU": "admitted",
+    "OU+OV": "FL",
+    "U+OU+OV": "IN"
+   }
+  }
+ },
+ "IN": {
+  "0.01": {
+   "selected": [],
+   "first_fail": {
+    "OU": "BE",
+    "U+OU": "BE",
+    "V+OU": "BE",
+    "OU+OV": "BE",
+    "U+V+OU": "BE",
+    "U+OU+OV": "BE",
+    "V+OU+OV": "BE",
+    "U+V+OU+OV": "BE"
+   }
+  },
+  "0.02": {
+   "selected": [],
+   "first_fail": {
+    "OU": "BE",
+    "U+OU": "BE",
+    "V+OU": "BE",
+    "OU+OV": "BE",
+    "U+V+OU": "BE",
+    "U+OU+OV": "BE",
+    "V+OU+OV": "BE",
+    "U+V+OU+OV": "BE"
+   }
+  },
+  "0.05": {
+   "selected": [],
+   "first_fail": {
+    "OU": "BE",
+    "U+OU": "BE",
+    "V+OU": "BE",
+    "OU+OV": "BE",
+    "U+V+OU": "BE",
+    "U+OU+OV": "BE",
+    "V+OU+OV": "BE",
+    "U+V+OU+OV": "BE"
+   }
+  },
+  "0.1": {
+   "selected": [],
+   "first_fail": {
+    "OU": "BE",
+    "U+OU": "BE",
+    "V+OU": "BE",
+    "OU+OV": "BE",
+    "U+V+OU": "BE",
+    "U+OU+OV": "BE",
+    "V+OU+OV": "BE",
+    "U+V+OU+OV": "BE"
+   }
+  },
+  "0.2": {
+   "selected": [],
+   "first_fail": {
+    "OU": "BE",
+    "U+OU": "BE",
+    "V+OU": "BE",
+    "OU+OV": "BE",
+    "U+V+OU": "BE",
+    "U+OU+OV": "BE",
+    "V+OU+OV": "BE",
+    "U+V+OU+OV": "BE"
+   }
+  }
+ },
+ "PL": {
+  "0.01": {
+   "selected": [],
+   "first_fail": {
+    "OU": "BE",
+    "U+OU": "BE",
+    "V+OU": "BE",
+    "OU+OV": "BE",
+    "U+V+OU": "BE",
+    "U+OU+OV": "BE",
+    "V+OU+OV": "BE",
+    "U+V+OU+OV": "BE"
+   }
+  },
+  "0.02": {
+   "selected": [],
+   "first_fail": {
+    "OU": "BE",
+    "U+OU": "BE",
+    "V+OU": "BE",
+    "OU+OV": "BE",
+    "U+V+OU": "BE",
+    "U+OU+OV": "BE",
+    "V+OU+OV": "BE",
+    "U+V+OU+OV": "BE"
+   }
+  },
+  "0.05": {
+   "selected": [],
+   "first_fail": {
+    "OU": "BE",
+    "U+OU": "BE",
+    "V+OU": "BE",
+    "OU+OV": "BE",
+    "U+V+OU": "BE",
+    "U+OU+OV": "BE",
+    "V+OU+OV": "BE",
+    "U+V+OU+OV": "BE"
+   }
+  },
+  "0.1": {
+   "selected": [],
+   "first_fail": {
+    "OU": "BE",
+    "U+OU": "BE",
+    "V+OU": "BE",
+    "OU+OV": "BE",
+    "U+V+OU": "BE",
+    "U+OU+OV": "BE",
+    "V+OU+OV": "BE",
+    "U+V+OU+OV": "BE"
+   }
+  },
+  "0.2": {
+   "selected": [],
+   "first_fail": {
+    "OU": "BE",
+    "U+OU": "BE",
+    "V+OU": "BE",
+    "OU+OV": "BE",
+    "U+V+OU": "BE",
+    "U+OU+OV": "BE",
+    "V+OU+OV": "BE",
+    "U+V+OU+OV": "BE"
+   }
+  }
+ },
+ "PLtop": {
+  "0.01": {
+   "selected": [],
+   "first_fail": {
+    "OU": "BE",
+    "U+OU": "BE",
+    "V+OU": "BE",
+    "OU+OV": "BE",
+    "U+V+OU": "BE",
+    "U+OU+OV": "BE",
+    "V+OU+OV": "BE",
+    "U+V+OU+OV": "BE"
+   }
+  },
+  "0.02": {
+   "selected": [],
+   "first_fail": {
+    "OU": "BE",
+    "U+OU": "BE",
+    "V+OU": "BE",
+    "OU+OV": "BE",
+    "U+V+OU": "BE",
+    "U+OU+OV": "BE",
+    "V+OU+OV": "BE",
+    "U+V+OU+OV": "BE"
+   }
+  },
+  "0.05": {
+   "selected": [],
+   "first_fail": {
+    "OU": "BE",
+    "U+OU": "BE",
+    "V+OU": "BE",
+    "OU+OV": "BE",
+    "U+V+OU": "BE",
+    "U+OU+OV": "BE",
+    "V+OU+OV": "BE",
+    "U+V+OU+OV": "BE"
+   }
+  },
+  "0.1": {
+   "selected": [],
+   "first_fail": {
+    "OU": "BE",
+    "U+OU": "BE",
+    "V+OU": "BE",
+    "OU+OV": "BE",
+    "U+V+OU": "BE",
+    "U+OU+OV": "BE",
+    "V+OU+OV": "BE",
+    "U+V+OU+OV": "BE"
+   }
+  },
+  "0.2": {
+   "selected": [],
+   "first_fail": {
+    "OU": "BE",
+    "U+OU": "BE",
+    "V+OU": "BE",
+    "OU+OV": "BE",
+    "U+V+OU": "BE",
+    "U+OU+OV": "BE",
+    "V+OU+OV": "BE",
+    "U+V+OU+OV": "BE"
+   }
+  }
+ },
+ "OR": {
+  "0.01": {
+   "selected": [],
+   "first_fail": {
+    "OU": "BE",
+    "U+OU": "BE",
+    "V+OU": "BE",
+    "OU+OV": "BE",
+    "U+V+OU": "BE",
+    "U+OU+OV": "BE",
+    "V+OU+OV": "BE",
+    "U+V+OU+OV": "BE"
+   }
+  },
+  "0.02": {
+   "selected": [],
+   "first_fail": {
+    "OU": "BE",
+    "U+OU": "BE",
+    "V+OU": "BE",
+    "OU+OV": "BE",
+    "U+V+OU": "BE",
+    "U+OU+OV": "BE",
+    "V+OU+OV": "BE",
+    "U+V+OU+OV": "BE"
+   }
+  },
+  "0.05": {
+   "selected": [],
+   "first_fail": {
+    "OU": "BE",
+    "U+OU": "BE",
+    "V+OU": "BE",
+    "OU+OV": "BE",
+    "U+V+OU": "BE",
+    "U+OU+OV": "BE",
+    "V+OU+OV": "BE",
+    "U+V+OU+OV": "BE"
+   }
+  },
+  "0.1": {
+   "selected": [],
+   "first_fail": {
+    "OU": "BE",
+    "U+OU": "BE",
+    "V+OU": "BE",
+    "OU+OV": "BE",
+    "U+V+OU": "BE",
+    "U+OU+OV": "BE",
+    "V+OU+OV": "BE",
+    "U+V+OU+OV": "BE"
+   }
+  },
+  "0.2": {
+   "selected": [],
+   "first_fail": {
+    "OU": "BE",
+    "U+OU": "BE",
+    "V+OU": "BE",
+    "OU+OV": "BE",
+    "U+V+OU": "BE",
+    "U+OU+OV": "BE",
+    "V+OU+OV": "BE",
+    "U+V+OU+OV": "BE"
+   }
+  }
+ },
+ "BAND": {
+  "0.01": {
+   "selected": [
+    [
+     "OU",
+     "V"
+    ]
+   ],
+   "first_fail": {
+    "OU": "FL",
+    "U+OU": "IN",
+    "V+OU": "admitted",
+    "OU+OV": "FL",
+    "U+OU+OV": "IN"
+   }
+  },
+  "0.02": {
+   "selected": [
+    [
+     "OU",
+     "V"
+    ]
+   ],
+   "first_fail": {
+    "OU": "FL",
+    "U+OU": "IN",
+    "V+OU": "admitted",
+    "OU+OV": "FL",
+    "U+OU+OV": "IN"
+   }
+  },
+  "0.05": {
+   "selected": [
+    [
+     "OU",
+     "V"
+    ]
+   ],
+   "first_fail": {
+    "OU": "FL",
+    "U+OU": "IN",
+    "V+OU": "admitted",
+    "OU+OV": "FL",
+    "U+OU+OV": "IN"
+   }
+  },
+  "0.1": {
+   "selected": [
+    [
+     "OU",
+     "V"
+    ]
+   ],
+   "first_fail": {
+    "OU": "FL",
+    "U+OU": "IN",
+    "V+OU": "admitted",
+    "OU+OV": "FL",
+    "U+OU+OV": "IN"
+   }
+  },
+  "0.2": {
+   "selected": [
+    [
+     "OU",
+     "V"
+    ]
+   ],
+   "first_fail": {
+    "OU": "FL",
+    "U+OU": "IN",
+    "V+OU": "admitted",
+    "OU+OV": "FL",
+    "U+OU+OV": "IN"
+   }
+  }
+ }
+}

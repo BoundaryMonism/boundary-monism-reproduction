@@ -1,7 +1,7 @@
 """Run the reproduction checks and print each claim with its place in the paper, the value reproduced here, the paper's
 value, and PASS, DIFF (a known difference, explained), SKIP or FAIL.
 
-    python -m bmcrit.check                  every check (about half an hour on one core)
+    python -m bmcrit.check                  every check (about an hour on one core)
     python -m bmcrit.check --quick          every check with smaller recomputations (a few minutes); no network: the
                                             Herce Castanon reanalysis runs only on data already fetched (make fetch)
     python -m bmcrit.check textbook herce   a selection (names: SLICES)
@@ -10,7 +10,7 @@ value, and PASS, DIFF (a known difference, explained), SKIP or FAIL.
 Exit status 0 when no claim fails. SKIP marks a claim not checked in this run (the reason is printed)."""
 import sys, json, time, io, contextlib, inspect
 
-from .repro import criterion, self_record, models, account
+from .repro import criterion, self_record, models, account, supplements
 
 SLICES = {
     'textbook': ('Criterion paper, Table 4: textbook cases', criterion.textbook),
@@ -34,6 +34,10 @@ SLICES = {
     'designs': ('Self-record paper, Appendix E: the proposed experiments\' designs', self_record.designs),
     'moment': ('Account, Section 11: the minimal model\'s moment and specious present', account.moment),
     'quality': ('Account, Section 9: the minimal model\'s quality space under a window boundary', account.quality),
+    'clauses': ('Criterion paper, Section 10: one clause removed at a time', supplements.clauses),
+    'settling': ('Criterion paper, Sections 8.7 and 10: the lower edge against measured settling', supplements.settling),
+    'pcca': ('Criterion paper, Section 9: the two-group PCCA+ split', supplements.pcca),
+    'port_clocks': ('Both papers: the published rules with their clocks sped up', supplements.port_clocks),
 }
 
 

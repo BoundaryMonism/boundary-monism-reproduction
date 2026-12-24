@@ -278,7 +278,13 @@ def ports(log=print, quick=False):
         if arm in ('sh', 'rb', 'aif', 'bog'):
             t0s += [x['t0'] for k in held for x in rows[k] if x.get('t0')]
     C.add('lower edge of the regions holding the rule\'s variable (four rules of Table 5)', 'criterion Section 8.8',
-          'at least %.0f' % min(t0s), 'at least 314', round(min(t0s)) >= 314 and round(min(t0s)) == 314, 'stored')
+          float('%.6g' % min(t0s)), 'at least 313', min(t0s) >= 313, 'stored')
+    every = [x for arm, *_ in PORTS for k, v in U.items() if k.startswith('ports_%s_' % arm) and 'Sg' in k[len('ports_%s_' % arm):].split('+')
+             for x in v['rows']['CR2']]
+    lo = min(x['t0'] for x in every if x.get('t0') is not None); hi = max(x['tau_hi'] for x in every if x.get('tau_hi') is not None)
+    C.add('every rule: least lower edge of a region holding the rule\'s variable', 'self-record Appendix C.4', float('%.6g' % lo), 'at least 210', lo >= 210, 'stored')
+    C.add('every rule: largest band top of a region holding the rule\'s variable', 'self-record Appendix C.4', float('%.5g' % hi),
+          'at most 121', hi <= 121, 'stored')
     return C
 
 

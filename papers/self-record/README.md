@@ -4,7 +4,7 @@ Every number, table and figure of the self-record paper comes from the package `
 `outputs/`, and the public data of Herce Castañón et al. (downloaded from OSF). These checks reproduce them:
 
 ```
-python papers/self-record/reproduce.py            # every check below (about 10 minutes on one core)
+python papers/self-record/reproduce.py            # every check below (about 20 minutes on one core)
 python papers/self-record/reproduce.py --quick    # smaller recomputations (a few minutes)
 python -m bmcrit.check herce                      # one check
 ```
@@ -15,6 +15,7 @@ python -m bmcrit.check herce                      # one check
 | `regulator` | Section 2.1 (the selection) | as in the criterion paper | as in the criterion paper |
 | `two_setters` | Section 4.3, Appendix B.7 | the two working laws behind the failing candidate; direction for every candidate; four regions | the selection |
 | `ports` | Section 3.2, Table 2, Appendix C | one region | the selections, time broken and empty bands under every rule |
+| `port_clocks` | Section 4.3, Appendix C.4 | the control arm at 256 (full: a memory arm, one of its regions and the arm with the largest rates) | lower edges, band tops and regions of every arm |
 | `herce` | Section 4.1, Appendix E.2 | the prior-use ratio (1.56, 95% CI 1.03–2.47), the model values 2.17 and 0.99 and the neutral-trial accuracies, from the OSF data | — |
 | `designs` | Section 4.1, Appendix E | the Fisher–Rao ratios, the sample sizes and the precision check's standard deviations; the threshold's standard deviation and the linked design's fit (full run) | the fallback design's standard deviation; the fit of the example data |
 | `active_inference` | Section 2.4, Appendix F, Tables F.1 and F.2 | the geometry; one simulated case | Tables F.1 and F.2 |
@@ -65,6 +66,7 @@ leave out section numbers, cross-references and citation years. The columns:
 | 4.1 | **Table 3.** The predictions. | (table) | no computation | — | — |
 | 4.1 | **Figure 4.** The similarity contrast, a schematic with no data. Judged distance between two nearby stimuli, relative to its value at … | (figure) | `check figures`, `check designs` | `outputs/figures/self_record/fig4_contrast.png` | redrawn, same content |
 | 4.3 | With two copies of the rule the criterion selects one thing holding both setters at ε = 0.05 and 0.1 (standing in Appendix B.7), and holding has not been read on that … | 0.05, 0.1 | `check two_setters` | `outputs/self-record/two-setters/` | yes |
+| 4.3 | Speeding each variable's clock up to 256 times left the variable outside, so the time scaling declared for the ports does not explain the placement (Appendix C.4). | 256 | `check port_clocks` | `outputs/criterion/port-clocks/` | yes |
 | Appendix B | Seven atoms: the body's strain x on nine points of spacing 0.75 on [−3, 3] plus a broken state (B); the disturbance w and the record's counter-push r, nine points each … | 0.75 | declared in `src/bmcrit/regulator/model.py` | — | — |
 | Appendix B | Σ's level s ∈ {0, 1, 2}; its integrity i ∈ {0, 1} (I); and the reading y on five points of spacing 1.5 (Y): 48,600 states. | 1.5, 48,600 | declared in `src/bmcrit/regulator/model.py` | — | — |
 | Appendix B | Regime 0 is noisy and slow (disturbance step 0.002, relaxation 0.001, reading-noise variance 20), regime 1 clear and fast (1, 0.5, 0.02); | 0.002, 0.001, 20, 0.5, 0.02 | declared in `src/bmcrit/regulator/model.py` | — | — |
@@ -97,7 +99,11 @@ leave out section numbers, cross-references and citation years. The columns:
 | Appendix C | The filter's largest wrong-way change is 3.63 (λ = 0.001), with 3.28 at λ = 100 and 0.36 at λ = 10, against tolerances 0.071, 0.353 and 0.706 at ε = 0.01, 0.05 and 0.1 … | 3.63, 0.001, 3.28, 100, 0.36, 10, 0.071, 0.353, 0.706, 0.01, 0.05, 0.1, 0.02 | `check ports` | `outputs/criterion/ports/` | no |
 | Appendix C | Piray and Daw's learner sets mean gains of 6.3 to 6.9 at every λ; its largest total-variation shift is 0.064 (standard error 0.049) and its largest wrong-way change 0.45 … | 6.3, 6.9, 0.064, 0.049, 0.45, 0.30 | `check ports` | `outputs/criterion/ports/` | no |
 | Appendix C | The criterion selects {B, R, Y} for the Sage–Husa port at ε = 0.05 and 0.1, for the Eq. 55 and Feldman–Friston ports at 0.1, and for the blind control at 0.05 and 0.1; … | 0.05, 0.1 | `check ports` | `outputs/criterion/ports/` | yes |
-| Appendix C | Every region holding the rule's variable has an empty band: its lower edge (at least 211 time units, and unbounded for the Sage–Husa port, whose projected chain does not … | 211, 121 | `check ports` | `outputs/criterion/ports/` | no |
+| Appendix C | Every region holding the rule's variable has an empty band: its lower edge (at least 210 time units, and unbounded for the Sage–Husa port, whose projected chain does not … | 210, 121 | `check ports` | `outputs/criterion/ports/` | yes |
+| Appendix C | With the clock of the Sage–Husa, Eq. 55 or Feldman–Friston variable sped up to 256 times, each of the four regions evaluated that hold the body and the variable, alone or with R or Y, still has an empty band, because the variable settles at a different level in each reading regime and the regimes switch slowly. | 256 | `check port_clocks` | `outputs/criterion/port-clocks/` | yes |
+| Appendix C | With the rule's memory shortened 256 times the band opens for the Eq. 55 and Feldman–Friston rules at ε = 0.1, and {B, R, Y} is still selected. | 256, 0.1 | `check port_clocks` | `outputs/criterion/port-clocks/` | yes |
+| Appendix C | The regulator's own Σ lies inside its thing because {B, R, Y} fails to hold the label once Σ stops reacting. | (none) | `check port_clocks` | `outputs/criterion/port-clocks/` | yes |
+| Appendix C | Slowing that Σ empties its band tolerance by tolerance, and at 256 times slower no region among those evaluated is selected. | 256 | `check port_clocks` | `outputs/criterion/port-clocks/` | yes |
 | Appendix D | With the regulator's parameters (noisy: q = 0.002, ρ = 20, a = 0.001; clear: q = 1, ρ = 0.02, a = 0.5; each disturbance with variance q/(2a) = 1) the best gains are … | 0.002, 20, 0.001, 0.02, 0.5, 0.009, 6.6, 0.19, 0.14, 0.190, 0.856 | `check regulator_conditions` | `outputs/self-record/regulator/ (window: recomputed)` | partly |
 | Appendix D | The slow-disturbance formula gives 0.200 to 2.236. | 0.200, 2.236 | `check regulator_conditions` | `outputs/self-record/regulator/ (window: recomputed)` | partly |
 | Appendix E | On interleaved trials a cue gives a 75:25 prior over two categories whose mean orientations are fixed on either side of the boundary; the shift of the decision criterion … | 75, 25 | declared in `src/bmcrit/designs/similarity.py` | — | — |
@@ -115,7 +121,6 @@ leave out section numbers, cross-references and citation years. The columns:
 | Appendix E | A full session plan is therefore about 840 scaling trials, 280 to 560 threshold trials and 800 precision-check trials per observer, near 2,000 trials over three sessions. | 840, 280, 560, 800, 2,000 | no computation | — | — |
 | Appendix F | The implementation reproduces the notebook's trajectories to 4 × 10⁻¹⁶ and the paper's two qualitative results: deviants are detected when focused and missed when … | 4 × 10⁻¹⁶ | `check active_inference` | `outputs/self-record/active-inference/` | yes |
 | Appendix F | Level 2, the attentional state, is focused or distracted and sets level 1's likelihood precision, 2 when focused and 0.5 when distracted. | 0.5 | declared in `src/bmcrit/active_inference/model.py` | — | — |
-| Appendix F | Σ is then read through the gain it sets, in 30 equal bins. | 30 | declared in `src/bmcrit/active_inference/model.py` | — | — |
 | Appendix F | Stimuli are drawn independently, deviant with probability 0.05, in place of the scripted sequence, and each observation equals the stimulus with probability 1 − λ/2. | 0.05 | declared in `src/bmcrit/active_inference/model.py` | — | — |
 | Appendix F | At the reference λ = 0.5 the observations follow the agent's own likelihood; λ changes the world and leaves the agent's generative model unchanged. | 0.5 | declared in `src/bmcrit/active_inference/model.py` | — | — |
 | Appendix F | The analogue of the survivable sets fixes the range: λ is admitted where level 1's balanced accuracy reaches 0.6 at some fixed precision, which admits λ ≤ 0.7 (λ = 0.8 … | 0.6, 0.7, 0.8 | `check active_inference` | `outputs/self-record/active-inference/` | partly |

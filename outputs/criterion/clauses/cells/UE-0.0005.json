@@ -1,0 +1,357 @@
+{
+ "0.01": {
+  "U": {
+   "eps": 0.01,
+   "tau_hi": 7.282205666232149,
+   "t0": 0.5007954972379893,
+   "dlaw": [
+    0.0,
+    0.0
+   ],
+   "gaps_top": {
+    "-": -1.084643486137793e-11,
+    "E": -1.084643486137793e-11
+   },
+   "TV0": 0.0,
+   "Pe": 0.5000000000000001,
+   "placement": "a",
+   "F": [],
+   "conditions": [],
+   "tau_lo": 0.5007954972379893,
+   "ND": true,
+   "FL": true,
+   "CT": true,
+   "BE": true,
+   "OR": true,
+   "PL": true,
+   "IN": true,
+   "INfull": true,
+   "INtop": true,
+   "Dk": 5.9773301178226355,
+   "frozen": [
+    true,
+    "admitted"
+   ]
+  },
+  "U+E": {
+   "eps": 0.01,
+   "tau_hi": 7.282205666232149,
+   "t0": 1000.000000000001,
+   "dlaw": [
+    0.0,
+    0.0
+   ],
+   "gaps_top": {
+    "-": 0.0
+   },
+   "TV0": 0.0,
+   "Pe": 0.5000000000000001,
+   "placement": "b",
+   "F": [],
+   "conditions": [],
+   "tau_lo": 7.282205666232149,
+   "delta": [
+    -8.881784197001252e-16,
+    -8.881784197001252e-16
+   ],
+   "ND": true,
+   "FL": false,
+   "CT": true,
+   "BE": false,
+   "OR": true,
+   "PL": true,
+   "INfull": false,
+   "INtop": false,
+   "IN": false,
+   "Dk": 0.3317367541258888,
+   "frozen": [
+    false,
+    "tau_hi < t0"
+   ]
+  }
+ },
+ "0.02": {
+  "U": {
+   "eps": 0.02,
+   "tau_hi": 15.393544521849568,
+   "t0": 0.5007954972379893,
+   "dlaw": [
+    0.0,
+    0.0
+   ],
+   "gaps_top": {
+    "-": 6.093969773246499e-11,
+    "E": 6.093969773246499e-11
+   },
+   "TV0": 0.0,
+   "Pe": 0.5000000000000001,
+   "placement": "a",
+   "F": [],
+   "conditions": [],
+   "tau_lo": 0.5007954972379893,
+   "ND": true,
+   "FL": true,
+   "CT": true,
+   "BE": true,
+   "OR": true,
+   "PL": true,
+   "IN": true,
+   "INfull": true,
+   "INtop": true,
+   "Dk": 5.9773301178226355,
+   "frozen": [
+    true,
+    "admitted"
+   ]
+  },
+  "U+E": {
+   "eps": 0.02,
+   "tau_hi": 15.393544521849568,
+   "t0": 1000.000000000001,
+   "dlaw": [
+    0.0,
+    0.0
+   ],
+   "gaps_top": {
+    "-": 0.0
+   },
+   "TV0": 0.0,
+   "Pe": 0.5000000000000001,
+   "placement": "b",
+   "F": [],
+   "conditions": [],
+   "tau_lo": 15.393544521849568,
+   "delta": [
+    -1.3322676295501878e-15,
+    -1.3322676295501878e-15
+   ],
+   "ND": true,
+   "FL": false,
+   "CT": true,
+   "BE": false,
+   "OR": true,
+   "PL": true,
+   "INfull": false,
+   "INtop": false,
+   "IN": false,
+   "Dk": 0.3317367541258888,
+   "frozen": [
+    false,
+    "tau_hi < t0"
+   ]
+  }
+ },
+ "0.05": {
+  "U": {
+   "eps": 0.05,
+   "tau_hi": 40.78209500891452,
+   "t0": 0.5007954972379893,
+   "dlaw": [
+    0.0,
+    0.0
+   ],
+   "gaps_top": {
+    "-": 7.329248319365433e-12,
+    "E": 7.329248319365433e-12
+   },
+   "TV0": 0.0,
+   "Pe": 0.5000000000000001,
+   "placement": "a",
+   "F": [],
+   "conditions": [],
+   "tau_lo": 0.5007954972379893,
+   "ND": true,
+   "FL": true,
+   "CT": true,
+   "BE": true,
+   "OR": true,
+   "PL": true,
+   "IN": true,
+   "INfull": true,
+   "INtop": true,
+   "Dk": 5.9773301178226355,
+   "frozen": [
+    true,
+    "admitted"
+   ]
+  },
+  "U+E": {
+   "eps": 0.05,
+   "tau_hi": 40.78209500891452,
+   "t0": 1000.000000000001,
+   "dlaw": [
+    0.0,
+    0.0
+   ],
+   "gaps_top": {
+    "-": 0.0
+   },
+   "TV0": 0.0,
+   "Pe": 0.5000000000000001,
+   "placement": "b",
+   "F": [],
+   "conditions": [],
+   "tau_lo": 40.78209500891452,
+   "delta": [
+    -1.7763568394002505e-15,
+    -1.7763568394002505e-15
+   ],
+   "ND": true,
+   "FL": false,
+   "CT": true,
+   "BE": false,
+   "OR": true,
+   "PL": true,
+   "INfull": false,
+   "INtop": false,
+   "IN": false,
+   "Dk": 0.3317367541258888,
+   "frozen": [
+    false,
+    "tau_hi < t0"
+   ]
+  }
+ },
+ "0.1": {
+  "U": {
+   "eps": 0.1,
+   "tau_hi": 87.11629194604727,
+   "t0": 0.5007954972379893,
+   "dlaw": [
+    0.0,
+    0.0
+   ],
+   "gaps_top": {
+    "-": 3.751710053734314e-11,
+    "E": 3.751710053734314e-11
+   },
+   "TV0": 0.0,
+   "Pe": 0.5000000000000001,
+   "placement": "a",
+   "F": [],
+   "conditions": [],
+   "tau_lo": 0.5007954972379893,
+   "ND": true,
+   "FL": true,
+   "CT": true,
+   "BE": true,
+   "OR": true,
+   "PL": true,
+   "IN": true,
+   "INfull": true,
+   "INtop": true,
+   "Dk": 5.9773301178226355,
+   "frozen": [
+    true,
+    "admitted"
+   ]
+  },
+  "U+E": {
+   "eps": 0.1,
+   "tau_hi": 87.11629194604727,
+   "t0": 1000.000000000001,
+   "dlaw": [
+    0.0,
+    0.0
+   ],
+   "gaps_top": {
+    "-": 0.0
+   },
+   "TV0": 0.0,
+   "Pe": 0.5000000000000001,
+   "placement": "b",
+   "F": [],
+   "conditions": [],
+   "tau_lo": 87.11629194604727,
+   "delta": [
+    -4.440892098500626e-16,
+    -4.440892098500626e-16
+   ],
+   "ND": true,
+   "FL": false,
+   "CT": true,
+   "BE": false,
+   "OR": true,
+   "PL": true,
+   "INfull": false,
+   "INtop": false,
+   "IN": false,
+   "Dk": 0.3317367541258888,
+   "frozen": [
+    false,
+    "tau_hi < t0"
+   ]
+  }
+ },
+ "0.2": {
+  "U": {
+   "eps": 0.2,
+   "tau_hi": 200.2863908203343,
+   "t0": 0.5007954972379893,
+   "dlaw": [
+    0.0,
+    0.0
+   ],
+   "gaps_top": {
+    "-": -1.0806526784534753e-09,
+    "E": -1.0806526784534753e-09
+   },
+   "TV0": 0.0,
+   "Pe": 0.5000000000000001,
+   "placement": "a",
+   "F": [],
+   "conditions": [],
+   "tau_lo": 0.5007954972379893,
+   "ND": true,
+   "FL": true,
+   "CT": true,
+   "BE": true,
+   "OR": true,
+   "PL": true,
+   "IN": true,
+   "INfull": true,
+   "INtop": true,
+   "Dk": 5.9773301178226355,
+   "frozen": [
+    true,
+    "admitted"
+   ]
+  },
+  "U+E": {
+   "eps": 0.2,
+   "tau_hi": 200.2863908203343,
+   "t0": 1000.000000000001,
+   "dlaw": [
+    0.0,
+    0.0
+   ],
+   "gaps_top": {
+    "-": 0.0
+   },
+   "TV0": 0.0,
+   "Pe": 0.5000000000000001,
+   "placement": "b",
+   "F": [],
+   "conditions": [],
+   "tau_lo": 200.2863908203343,
+   "delta": [
+    -1.1102230246251565e-15,
+    -1.1102230246251565e-15
+   ],
+   "ND": true,
+   "FL": false,
+   "CT": true,
+   "BE": false,
+   "OR": true,
+   "PL": true,
+   "INfull": false,
+   "INtop": false,
+   "IN": false,
+   "Dk": 0.3317367541258888,
+   "frozen": [
+    false,
+    "tau_hi < t0"
+   ]
+  }
+ }
+}

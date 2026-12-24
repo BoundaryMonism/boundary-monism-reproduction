@@ -1,0 +1,567 @@
+{
+ "full": {
+  "0.01": {
+   "selected": [
+    [
+     "B",
+     "R",
+     "Sg",
+     "Y"
+    ]
+   ],
+   "first_fail": {
+    "B": "OR",
+    "B+R": "OR",
+    "B+Y": "OR",
+    "B+Sg": "OR",
+    "B+D": "BE",
+    "B+R+Y": "OR",
+    "B+R+Sg": "OR",
+    "B+R+D": "BE",
+    "B+Y+Sg": "OR",
+    "B+Y+D": "BE",
+    "B+Sg+D": "BE",
+    "B+R+Y+Sg": "admitted",
+    "B+R+Y+D": "BE",
+    "B+R+Sg+D": "BE",
+    "B+Y+Sg+D": "BE"
+   }
+  },
+  "0.05": {
+   "selected": [
+    [
+     "B",
+     "R",
+     "Sg",
+     "Y"
+    ]
+   ],
+   "first_fail": {
+    "B": "OR",
+    "B+R": "OR",
+    "B+Y": "OR",
+    "B+Sg": "OR",
+    "B+D": "OR",
+    "B+R+Y": "OR",
+    "B+R+Sg": "OR",
+    "B+R+D": "OR",
+    "B+Y+Sg": "OR",
+    "B+Y+D": "OR",
+    "B+Sg+D": "OR",
+    "B+R+Y+Sg": "admitted",
+    "B+R+Y+D": "OR",
+    "B+R+Sg+D": "OR",
+    "B+Y+Sg+D": "OR"
+   }
+  },
+  "0.1": {
+   "selected": [
+    [
+     "B",
+     "R",
+     "Sg",
+     "Y"
+    ]
+   ],
+   "first_fail": {
+    "B": "OR",
+    "B+R": "OR",
+    "B+Y": "OR",
+    "B+Sg": "OR",
+    "B+D": "OR",
+    "B+R+Y": "OR",
+    "B+R+Sg": "OR",
+    "B+R+D": "OR",
+    "B+Y+Sg": "OR",
+    "B+Y+D": "OR",
+    "B+Sg+D": "OR",
+    "B+R+Y+Sg": "admitted",
+    "B+R+Y+D": "OR",
+    "B+R+Sg+D": "OR",
+    "B+Y+Sg+D": "OR"
+   }
+  }
+ },
+ "ND": {
+  "0.01": {
+   "selected": [
+    [
+     "B",
+     "R",
+     "Sg",
+     "Y"
+    ]
+   ],
+   "first_fail": {
+    "B": "OR",
+    "B+R": "OR",
+    "B+Y": "OR",
+    "B+Sg": "OR",
+    "B+D": "BE",
+    "B+R+Y": "OR",
+    "B+R+Sg": "OR",
+    "B+R+D": "BE",
+    "B+Y+Sg": "OR",
+    "B+Y+D": "BE",
+    "B+Sg+D": "BE",
+    "B+R+Y+Sg": "admitted",
+    "B+R+Y+D": "BE",
+    "B+R+Sg+D": "BE",
+    "B+Y+Sg+D": "BE"
+   }
+  },
+  "0.05": {
+   "selected": [
+    [
+     "B",
+     "R",
+     "Sg",
+     "Y"
+    ]
+   ],
+   "first_fail": {
+    "B": "OR",
+    "B+R": "OR",
+    "B+Y": "OR",
+    "B+Sg": "OR",
+    "B+D": "OR",
+    "B+R+Y": "OR",
+    "B+R+Sg": "OR",
+    "B+R+D": "OR",
+    "B+Y+Sg": "OR",
+    "B+Y+D": "OR",
+    "B+Sg+D": "OR",
+    "B+R+Y+Sg": "admitted",
+    "B+R+Y+D": "OR",
+    "B+R+Sg+D": "OR",
+    "B+Y+Sg+D": "OR"
+   }
+  },
+  "0.1": {
+   "selected": [
+    [
+     "B",
+     "R",
+     "Sg",
+     "Y"
+    ]
+   ],
+   "first_fail": {
+    "B": "OR",
+    "B+R": "OR",
+    "B+Y": "OR",
+    "B+Sg": "OR",
+    "B+D": "OR",
+    "B+R+Y": "OR",
+    "B+R+Sg": "OR",
+    "B+R+D": "OR",
+    "B+Y+Sg": "OR",
+    "B+Y+D": "OR",
+    "B+Sg+D": "OR",
+    "B+R+Y+Sg": "admitted",
+    "B+R+Y+D": "OR",
+    "B+R+Sg+D": "OR",
+    "B+Y+Sg+D": "OR"
+   }
+  }
+ },
+ "FL": {
+  "0.01": {
+   "selected": [
+    [
+     "B",
+     "R",
+     "Sg",
+     "Y"
+    ]
+   ],
+   "first_fail": {
+    "B": "OR",
+    "B+R": "OR",
+    "B+Y": "OR",
+    "B+Sg": "OR",
+    "B+D": "BE",
+    "B+R+Y": "OR",
+    "B+R+Sg": "OR",
+    "B+R+D": "BE",
+    "B+Y+Sg": "OR",
+    "B+Y+D": "BE",
+    "B+Sg+D": "BE",
+    "B+R+Y+Sg": "admitted",
+    "B+R+Y+D": "BE",
+    "B+R+Sg+D": "BE",
+    "B+Y+Sg+D": "BE"
+   }
+  },
+  "0.05": {
+   "selected": [
+    [
+     "B",
+     "R",
+     "Sg",
+     "Y"
+    ]
+   ],
+   "first_fail": {
+    "B": "OR",
+    "B+R": "OR",
+    "B+Y": "OR",
+    "B+Sg": "OR",
+    "B+D": "OR",
+    "B+R+Y": "OR",
+    "B+R+Sg": "OR",
+    "B+R+D": "OR",
+    "B+Y+Sg": "OR",
+    "B+Y+D": "OR",
+    "B+Sg+D": "OR",
+    "B+R+Y+Sg": "admitted",
+    "B+R+Y+D": "OR",
+    "B+R+Sg+D": "OR",
+    "B+Y+Sg+D": "OR"
+   }
+  },
+  "0.1": {
+   "selected": [
+    [
+     "B",
+     "R",
+     "Sg",
+     "Y"
+    ]
+   ],
+   "first_fail": {
+    "B": "OR",
+    "B+R": "OR",
+    "B+Y": "OR",
+    "B+Sg": "OR",
+    "B+D": "OR",
+    "B+R+Y": "OR",
+    "B+R+Sg": "OR",
+    "B+R+D": "OR",
+    "B+Y+Sg": "OR",
+    "B+Y+D": "OR",
+    "B+Sg+D": "OR",
+    "B+R+Y+Sg": "admitted",
+    "B+R+Y+D": "OR",
+    "B+R+Sg+D": "OR",
+    "B+Y+Sg+D": "OR"
+   }
+  }
+ },
+ "CT": {
+  "0.01": {
+   "selected": [
+    [
+     "B",
+     "R",
+     "Sg",
+     "Y"
+    ]
+   ],
+   "first_fail": {
+    "B": "OR",
+    "B+R": "OR",
+    "B+Y": "OR",
+    "B+Sg": "OR",
+    "B+D": "BE",
+    "B+R+Y": "OR",
+    "B+R+Sg": "OR",
+    "B+R+D": "BE",
+    "B+Y+Sg": "OR",
+    "B+Y+D": "BE",
+    "B+Sg+D": "BE",
+    "B+R+Y+Sg": "admitted",
+    "B+R+Y+D": "BE",
+    "B+R+Sg+D": "BE",
+    "B+Y+Sg+D": "BE"
+   }
+  },
+  "0.05": {
+   "selected": [
+    [
+     "B",
+     "R",
+     "Sg",
+     "Y"
+    ]
+   ],
+   "first_fail": {
+    "B": "OR",
+    "B+R": "OR",
+    "B+Y": "OR",
+    "B+Sg": "OR",
+    "B+D": "OR",
+    "B+R+Y": "OR",
+    "B+R+Sg": "OR",
+    "B+R+D": "OR",
+    "B+Y+Sg": "OR",
+    "B+Y+D": "OR",
+    "B+Sg+D": "OR",
+    "B+R+Y+Sg": "admitted",
+    "B+R+Y+D": "OR",
+    "B+R+Sg+D": "OR",
+    "B+Y+Sg+D": "OR"
+   }
+  },
+  "0.1": {
+   "selected": [
+    [
+     "B",
+     "R",
+     "Sg",
+     "Y"
+    ]
+   ],
+   "first_fail": {
+    "B": "OR",
+    "B+R": "OR",
+    "B+Y": "OR",
+    "B+Sg": "OR",
+    "B+D": "OR",
+    "B+R+Y": "OR",
+    "B+R+Sg": "OR",
+    "B+R+D": "OR",
+    "B+Y+Sg": "OR",
+    "B+Y+D": "OR",
+    "B+Sg+D": "OR",
+    "B+R+Y+Sg": "admitted",
+    "B+R+Y+D": "OR",
+    "B+R+Sg+D": "OR",
+    "B+Y+Sg+D": "OR"
+   }
+  }
+ },
+ "PL": {
+  "0.01": {
+   "selected": [
+    [
+     "B",
+     "R",
+     "Sg",
+     "Y"
+    ]
+   ],
+   "first_fail": {
+    "B": "OR",
+    "B+R": "OR",
+    "B+Y": "OR",
+    "B+Sg": "OR",
+    "B+D": "BE",
+    "B+R+Y": "OR",
+    "B+R+Sg": "OR",
+    "B+R+D": "BE",
+    "B+Y+Sg": "OR",
+    "B+Y+D": "BE",
+    "B+Sg+D": "BE",
+    "B+R+Y+Sg": "admitted",
+    "B+R+Y+D": "BE",
+    "B+R+Sg+D": "BE",
+    "B+Y+Sg+D": "BE"
+   }
+  },
+  "0.05": {
+   "selected": [
+    [
+     "B",
+     "R",
+     "Sg",
+     "Y"
+    ]
+   ],
+   "first_fail": {
+    "B": "OR",
+    "B+R": "OR",
+    "B+Y": "OR",
+    "B+Sg": "OR",
+    "B+D": "OR",
+    "B+R+Y": "OR",
+    "B+R+Sg": "OR",
+    "B+R+D": "OR",
+    "B+Y+Sg": "OR",
+    "B+Y+D": "OR",
+    "B+Sg+D": "OR",
+    "B+R+Y+Sg": "admitted",
+    "B+R+Y+D": "OR",
+    "B+R+Sg+D": "OR",
+    "B+Y+Sg+D": "OR"
+   }
+  },
+  "0.1": {
+   "selected": [
+    [
+     "B",
+     "R",
+     "Sg",
+     "Y"
+    ]
+   ],
+   "first_fail": {
+    "B": "OR",
+    "B+R": "OR",
+    "B+Y": "OR",
+    "B+Sg": "OR",
+    "B+D": "OR",
+    "B+R+Y": "OR",
+    "B+R+Sg": "OR",
+    "B+R+D": "OR",
+    "B+Y+Sg": "OR",
+    "B+Y+D": "OR",
+    "B+Sg+D": "OR",
+    "B+R+Y+Sg": "admitted",
+    "B+R+Y+D": "OR",
+    "B+R+Sg+D": "OR",
+    "B+Y+Sg+D": "OR"
+   }
+  }
+ },
+ "PLtop": {
+  "0.01": {
+   "selected": [
+    [
+     "B",
+     "R",
+     "Sg",
+     "Y"
+    ]
+   ],
+   "first_fail": {
+    "B": "OR",
+    "B+R": "OR",
+    "B+Y": "OR",
+    "B+Sg": "OR",
+    "B+D": "BE",
+    "B+R+Y": "OR",
+    "B+R+Sg": "OR",
+    "B+R+D": "BE",
+    "B+Y+Sg": "OR",
+    "B+Y+D": "BE",
+    "B+Sg+D": "BE",
+    "B+R+Y+Sg": "admitted",
+    "B+R+Y+D": "BE",
+    "B+R+Sg+D": "BE",
+    "B+Y+Sg+D": "BE"
+   }
+  },
+  "0.05": {
+   "selected": [
+    [
+     "B",
+     "R",
+     "Sg",
+     "Y"
+    ]
+   ],
+   "first_fail": {
+    "B": "OR",
+    "B+R": "OR",
+    "B+Y": "OR",
+    "B+Sg": "OR",
+    "B+D": "OR",
+    "B+R+Y": "OR",
+    "B+R+Sg": "OR",
+    "B+R+D": "OR",
+    "B+Y+Sg": "OR",
+    "B+Y+D": "OR",
+    "B+Sg+D": "OR",
+    "B+R+Y+Sg": "admitted",
+    "B+R+Y+D": "OR",
+    "B+R+Sg+D": "OR",
+    "B+Y+Sg+D": "OR"
+   }
+  },
+  "0.1": {
+   "selected": [
+    [
+     "B",
+     "R",
+     "Sg",
+     "Y"
+    ]
+   ],
+   "first_fail": {
+    "B": "OR",
+    "B+R": "OR",
+    "B+Y": "OR",
+    "B+Sg": "OR",
+    "B+D": "OR",
+    "B+R+Y": "OR",
+    "B+R+Sg": "OR",
+    "B+R+D": "OR",
+    "B+Y+Sg": "OR",
+    "B+Y+D": "OR",
+    "B+Sg+D": "OR",
+    "B+R+Y+Sg": "admitted",
+    "B+R+Y+D": "OR",
+    "B+R+Sg+D": "OR",
+    "B+Y+Sg+D": "OR"
+   }
+  }
+ },
+ "OR": {
+  "0.01": {
+   "selected": [
+    [
+     "B",
+     "R",
+     "Sg",
+     "Y"
+    ]
+   ],
+   "first_fail": {
+    "B": "PL",
+    "B+R": "PL",
+    "B+Y": "PL",
+    "B+Sg": "PL",
+    "B+D": "BE",
+    "B+R+Y": "PL",
+    "B+R+Sg": "PL",
+    "B+R+D": "BE",
+    "B+Y+Sg": "PL",
+    "B+Y+D": "BE",
+    "B+Sg+D": "BE",
+    "B+R+Y+Sg": "admitted",
+    "B+R+Y+D": "BE",
+    "B+R+Sg+D": "BE",
+    "B+Y+Sg+D": "BE"
+   }
+  },
+  "0.05": {
+   "selected": [
+    [
+     "B",
+     "D"
+    ],
+    [
+     "B",
+     "R",
+     "Sg"
+    ],
+    [
+     "B",
+     "R",
+     "Y"
+    ]
+   ],
+   "first_fail": {
+    "B": "PL",
+    "B+R": "PL",
+    "B+Y": "PL",
+    "B+Sg": "PL",
+    "B+D": "admitted",
+    "B+R+Y": "admitted",
+    "B+R+Sg": "admitted",
+    "B+Y+Sg": "PL"
+   }
+  },
+  "0.1": {
+   "selected": [
+    [
+     "B"
+    ]
+   ],
+   "first_fail": {
+    "B": "admitted"
+   }
+  }
+ }
+}

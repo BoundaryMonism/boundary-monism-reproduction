@@ -1,0 +1,357 @@
+{
+ "0.01": {
+  "U": {
+   "eps": 0.01,
+   "tau_hi": 7.2822056664851305,
+   "t0": 0.5007954972379894,
+   "dlaw": [
+    0.0,
+    0.0
+   ],
+   "gaps_top": {
+    "-": -4.235722883549897e-11,
+    "E": -4.235722883549897e-11
+   },
+   "TV0": 0.0,
+   "Pe": 0.5,
+   "placement": "a",
+   "F": [],
+   "conditions": [],
+   "tau_lo": 0.5007954972379894,
+   "ND": true,
+   "FL": true,
+   "CT": true,
+   "BE": true,
+   "OR": true,
+   "PL": true,
+   "IN": true,
+   "INfull": true,
+   "INtop": true,
+   "Dk": 5.977330117822587,
+   "frozen": [
+    true,
+    "admitted"
+   ]
+  },
+  "U+E": {
+   "eps": 0.01,
+   "tau_hi": 7.2822056664851305,
+   "t0": 1.0000000000000007,
+   "dlaw": [
+    0.0,
+    0.0
+   ],
+   "gaps_top": {
+    "-": 0.0
+   },
+   "TV0": 0.0,
+   "Pe": 0.5,
+   "placement": "a",
+   "F": [],
+   "conditions": [],
+   "tau_lo": 1.0000000000000007,
+   "delta": [
+    -4.440892098500626e-15,
+    0.0
+   ],
+   "ND": true,
+   "FL": true,
+   "CT": true,
+   "BE": true,
+   "OR": true,
+   "PL": true,
+   "INfull": false,
+   "INtop": false,
+   "IN": false,
+   "Dk": 5.974791310795824,
+   "frozen": [
+    false,
+    "interaction"
+   ]
+  }
+ },
+ "0.02": {
+  "U": {
+   "eps": 0.02,
+   "tau_hi": 15.39354452110619,
+   "t0": 0.5007954972379894,
+   "dlaw": [
+    0.0,
+    0.0
+   ],
+   "gaps_top": {
+    "-": 1.0629230828840264e-10,
+    "E": 1.0629230828840264e-10
+   },
+   "TV0": 0.0,
+   "Pe": 0.5,
+   "placement": "a",
+   "F": [],
+   "conditions": [],
+   "tau_lo": 0.5007954972379894,
+   "ND": true,
+   "FL": true,
+   "CT": true,
+   "BE": true,
+   "OR": true,
+   "PL": true,
+   "IN": true,
+   "INfull": true,
+   "INtop": true,
+   "Dk": 5.977330117822587,
+   "frozen": [
+    true,
+    "admitted"
+   ]
+  },
+  "U+E": {
+   "eps": 0.02,
+   "tau_hi": 15.39354452110619,
+   "t0": 1.0000000000000007,
+   "dlaw": [
+    0.0,
+    0.0
+   ],
+   "gaps_top": {
+    "-": 0.0
+   },
+   "TV0": 0.0,
+   "Pe": 0.5,
+   "placement": "a",
+   "F": [],
+   "conditions": [],
+   "tau_lo": 1.0000000000000007,
+   "delta": [
+    -7.105427357601002e-15,
+    -1.3322676295501878e-15
+   ],
+   "ND": true,
+   "FL": true,
+   "CT": true,
+   "BE": true,
+   "OR": true,
+   "PL": true,
+   "INfull": false,
+   "INtop": false,
+   "IN": false,
+   "Dk": 5.974791310795824,
+   "frozen": [
+    false,
+    "interaction"
+   ]
+  }
+ },
+ "0.05": {
+  "U": {
+   "eps": 0.05,
+   "tau_hi": 40.78209501012702,
+   "t0": 0.5007954972379894,
+   "dlaw": [
+    0.0,
+    0.0
+   ],
+   "gaps_top": {
+    "-": -2.0411672352338428e-11,
+    "E": -2.0411672352338428e-11
+   },
+   "TV0": 0.0,
+   "Pe": 0.5,
+   "placement": "a",
+   "F": [],
+   "conditions": [],
+   "tau_lo": 0.5007954972379894,
+   "ND": true,
+   "FL": true,
+   "CT": true,
+   "BE": true,
+   "OR": true,
+   "PL": true,
+   "IN": true,
+   "INfull": true,
+   "INtop": true,
+   "Dk": 5.977330117822587,
+   "frozen": [
+    true,
+    "admitted"
+   ]
+  },
+  "U+E": {
+   "eps": 0.05,
+   "tau_hi": 40.78209501012702,
+   "t0": 1.0000000000000007,
+   "dlaw": [
+    0.0,
+    0.0
+   ],
+   "gaps_top": {
+    "-": 0.0
+   },
+   "TV0": 0.0,
+   "Pe": 0.5,
+   "placement": "a",
+   "F": [],
+   "conditions": [],
+   "tau_lo": 1.0000000000000007,
+   "delta": [
+    -7.993605777301127e-15,
+    -4.884981308350689e-15
+   ],
+   "ND": true,
+   "FL": true,
+   "CT": true,
+   "BE": true,
+   "OR": true,
+   "PL": true,
+   "INfull": false,
+   "INtop": false,
+   "IN": false,
+   "Dk": 5.974791310795824,
+   "frozen": [
+    false,
+    "interaction"
+   ]
+  }
+ },
+ "0.1": {
+  "U": {
+   "eps": 0.1,
+   "tau_hi": 87.11629196112924,
+   "t0": 0.5007954972379894,
+   "dlaw": [
+    0.0,
+    0.0
+   ],
+   "gaps_top": {
+    "-": -1.1583800585412973e-10,
+    "E": -1.1583800585412973e-10
+   },
+   "TV0": 0.0,
+   "Pe": 0.5,
+   "placement": "a",
+   "F": [],
+   "conditions": [],
+   "tau_lo": 0.5007954972379894,
+   "ND": true,
+   "FL": true,
+   "CT": true,
+   "BE": true,
+   "OR": true,
+   "PL": true,
+   "IN": true,
+   "INfull": true,
+   "INtop": true,
+   "Dk": 5.977330117822587,
+   "frozen": [
+    true,
+    "admitted"
+   ]
+  },
+  "U+E": {
+   "eps": 0.1,
+   "tau_hi": 87.11629196112924,
+   "t0": 1.0000000000000007,
+   "dlaw": [
+    0.0,
+    0.0
+   ],
+   "gaps_top": {
+    "-": 0.0
+   },
+   "TV0": 0.0,
+   "Pe": 0.5,
+   "placement": "a",
+   "F": [],
+   "conditions": [],
+   "tau_lo": 1.0000000000000007,
+   "delta": [
+    -2.4424906541753444e-14,
+    -2.4424906541753444e-14
+   ],
+   "ND": true,
+   "FL": true,
+   "CT": true,
+   "BE": true,
+   "OR": true,
+   "PL": true,
+   "INfull": false,
+   "INtop": false,
+   "IN": false,
+   "Dk": 5.974791310795824,
+   "frozen": [
+    false,
+    "interaction"
+   ]
+  }
+ },
+ "0.2": {
+  "U": {
+   "eps": 0.2,
+   "tau_hi": 200.28639056015336,
+   "t0": 0.5007954972379894,
+   "dlaw": [
+    0.0,
+    0.0
+   ],
+   "gaps_top": {
+    "-": -8.857026223552111e-11,
+    "E": -8.857026223552111e-11
+   },
+   "TV0": 0.0,
+   "Pe": 0.5,
+   "placement": "a",
+   "F": [],
+   "conditions": [],
+   "tau_lo": 0.5007954972379894,
+   "ND": true,
+   "FL": true,
+   "CT": true,
+   "BE": true,
+   "OR": true,
+   "PL": true,
+   "IN": true,
+   "INfull": true,
+   "INtop": true,
+   "Dk": 5.977330117822587,
+   "frozen": [
+    true,
+    "admitted"
+   ]
+  },
+  "U+E": {
+   "eps": 0.2,
+   "tau_hi": 200.28639056015336,
+   "t0": 1.0000000000000007,
+   "dlaw": [
+    0.0,
+    0.0
+   ],
+   "gaps_top": {
+    "-": 0.0
+   },
+   "TV0": 0.0,
+   "Pe": 0.5,
+   "placement": "a",
+   "F": [],
+   "conditions": [],
+   "tau_lo": 1.0000000000000007,
+   "delta": [
+    -3.9745984281580604e-14,
+    -3.9745984281580604e-14
+   ],
+   "ND": true,
+   "FL": true,
+   "CT": true,
+   "BE": true,
+   "OR": true,
+   "PL": true,
+   "INfull": false,
+   "INtop": false,
+   "IN": false,
+   "Dk": 5.974791310795824,
+   "frozen": [
+    false,
+    "interaction"
+   ]
+  }
+ }
+}

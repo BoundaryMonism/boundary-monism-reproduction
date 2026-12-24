@@ -4,7 +4,7 @@ Every number, table and figure of the criterion paper comes from the package `bm
 `outputs/`. These checks reproduce them:
 
 ```
-python papers/criterion/reproduce.py              # every check below (about 20 minutes on one core)
+python papers/criterion/reproduce.py              # every check below (about 50 minutes on one core)
 python papers/criterion/reproduce.py --quick      # smaller recomputations (a few minutes)
 python -m bmcrit.check holders                    # one check
 ```
@@ -22,14 +22,16 @@ python -m bmcrit.check holders                    # one check
 | `two_setters` | Section 8.7 (two self-records) | the two working laws behind the failing candidate; direction for every candidate; four regions | the selection |
 | `redundancy` | Section 8.7 (two integral controllers) | two regions (quick: one) | the selections and own-return failures |
 | `ports` | Section 8.8, Table 5, Appendix E.6, Table E2 | one region | the selections, time broken and empty bands under every rule |
+| `clauses` | Section 10 (one clause removed at a time) | eight rows (full: every row but the toggle's, the regulator's and eight of the two objects') | the selections of all 41 rows with each clause removed |
+| `settling` | Sections 8.7 and 10 (measured settling) | three regions (full: every region but six of large chains and the toggle switch's two-value arrays; `BMCRIT_FULL=1` adds the six) | the settling measures of every region and the selections read with them |
+| `pcca` | Section 9 (PCCA+ splits) | the splits of the tilted ball and one slaving chain (full: both slaving chains and the criterion on the ball's split) | the selections of the slaving chains |
+| `port_clocks` | Sections 1 and 8.8 (clocks sped up) | the control arm at 256 (full: a memory arm, one of its regions and the arm with the largest rates) | lower edges, band tops and regions of every arm |
 | `blankets` | Section 9, Appendix E.5 | the partitions and conditional informations of the regulator and its error-size variant (quick: the regulator) | — |
 | `numerics` | Section 3.2, Appendix D | the floor sensitivity and the statistics of every closure curve, with the holder and designed curves and the designed ratios from their chains (quick: from the stored outputs only) | Table D2, the lower-edge controls, the span cap and the second engine's counts |
 | `figures` | Figures 1 to 7 | every figure redrawn; its plotted content (coordinates, limits, text) compared with the published figure's, and its pixels with the published image | — |
 
 Each check prints every claim with its place in the paper, the reproduced value, the paper's value and PASS, FAIL or
-DIFF (a known difference, explained in the output). One known difference from the printed text concerns this paper:
-in Section 8.3 and Figure 4b, the finest admitted tolerance lies between 0.54 and 0.78 times e^(−d_k) in the stored
-grains, where the text says 0.55 and 0.8.
+DIFF (a known difference, explained in the output).
 
 ## Every number, table and figure
 
@@ -52,6 +54,7 @@ textbook chains (Section 8.2) and the lower edge computed within each slice of t
 | Abstract | When the label's two values leak equally, interaction removes two-part regions whose cut randomizes the label above ε ≈ 0.366. | 0.366 | `check textbook` | `outputs/criterion/textbook/` | yes |
 | 1 | When the label's two values leak equally, it removes a two-part region whose cut law turns the label into a coin flip once ε exceeds (√3 - 1)/2 ≈ 0.366. | 0.366 | `check textbook` | `outputs/criterion/textbook/` | yes |
 | 1 | On three textbook systems whose expected answers were read from their literatures before any chain was built, and scored once before the criterion was fixed, the … | 88, 110, 20, 22 | `check textbook` | `outputs/criterion/textbook/` | partly |
+| 1 | When published learning rules set the regulator's gain, their variables lie outside every selected region: … and for the three rules tested, speeding the variable's clock up to 256 times does not bring it inside (Section 8.8). | 256 | `check ports`, `check port_clocks` | `outputs/criterion/ports/`, `outputs/criterion/port-clocks/` | yes |
 | 2.2 | The atoms are the ball's position x on ten sites spanning a double well of barrier 5 at temperature 0.5, and a tilt t with two values, each favoring one well, that flips … | 0.5 | declared in `src/bmcrit/dense/holders.py` | — | — |
 | 2.5 | **Figure 1.** The three modifications on a schematic chain with a two-atom region and a three-atom environment. (a) The chain's law. … | (figure) | `check figures` | `outputs/figures/criterion/fig1_modifications.png` | redrawn, same content |
 | 2.5 | **Table 1.** The criterion at a glance. Thresholds are given with the reading of ε they use (Definition 5). | (table) | no computation | — | — |
@@ -110,7 +113,7 @@ textbook chains (Section 8.2) and the lower edge computed within each slice of t
 | 8.3 | The subsets are excluded by own return in 140 grid verdicts, where the rest of the grain holds a part's share by reacting to it, and by an empty band in the other 130. | 140, 130 | `check grain` | `outputs/criterion/grain/` | yes |
 | 8.3 | For β J ∈ 0.1, 0.5 nothing is admitted, and with the coupling removed the gap degree is ln 2 exactly and the band is empty until the label turns degenerate. | 0.1, 0.5 | `check grain` | `outputs/criterion/grain/` | yes |
 | 8.3 | The gap degree d_k rises with size and coupling and tracks the barrier within a constant factor: the pooled slope of d_k on βΔ F_N is 0.862 over N = 4 to 10 and β J ∈ … | 0.862, 10, 1.5 | `check grain` | `outputs/criterion/grain/` | yes |
-| 8.3 | Where the finest admitted tolerance exceeds the scan's floor, it lies between 0.55 and 0.8 times e^-d_k (Figure 4b), the relation of Remark 7. | 0.55, 0.8 | `check grain` | `outputs/criterion/grain/` | yes |
+| 8.3 | Where the finest admitted tolerance exceeds the scan's floor, it lies between 0.54 and 0.78 times e^-d_k (Figure 4b), the relation of Remark 7. | 0.54, 0.78 | `check grain` | `outputs/criterion/grain/` | yes |
 | 8.3 | The label-mode relaxation time matches the exact lumped magnetization chain to 1.6 × 10⁻¹¹ relative. | 1.6 × 10⁻¹¹ | `check grain` | `outputs/criterion/grain/` | yes |
 | 8.3 | All subsets of a size are equivalent in an all-to-all grain, so the result tests composition by size alone, and the weakest split's interaction gap at the band's lower … | 2.00, 1.38 | `check grain` | `outputs/criterion/grain/` | yes |
 | 8.3 | **Figure 4.** The grain. (a) Gap degree d_k against the finite-size barrier βΔ F_N for every grain with β J ≥ 1.5; color is the … | (figure) | `check figures`, `check grain` | `outputs/figures/criterion/fig4_grain.png` | redrawn, same content |
@@ -118,7 +121,8 @@ textbook chains (Section 8.2) and the lower edge computed within each slice of t
 | 8.4 | The stationary mass at the copy-number cap is 7.8 × 10⁻⁹ in R1 and 6.5 × 10⁻¹⁰ in R2. | 7.8 × 10⁻⁹, 6.5 × 10⁻¹⁰ | `check toggle` | `outputs/criterion/toggle/` | yes |
 | 8.4 | Of 140 scored verdicts, 122 agree (protein level 48 of 60, operator 74 of 80), and every disagreement has one cause: the expected region leaves out one or both operators … | 140, 122, 48, 60, 74, 80 | `check toggle` | `outputs/criterion/toggle/` | yes |
 | 8.4 | Among the computed regions the criterion selects the whole switch U, V, O_U, O_V in R1 at every grid tolerance under L_U; in R1 at ε = 0.05, 0.1 and 0.2 under L_O, with … | 0.05, 0.1, 0.2, 0.01, 0.02 | `check toggle` | `outputs/criterion/toggle/` | yes |
-| 8.4 | Wherever the whole switch is selected, every proper sub-region containing the core fails own return, by 1.08 to about 10 nats. | 1.08, 10 | `check toggle` | `outputs/criterion/toggle/` | yes |
+| 8.4 | Wherever the whole switch is selected, every proper sub-region containing the core is excluded, by own return in all but two cases, with margins from 1.08 to about 10 … | 1.08, 10 | `check toggle` | `outputs/criterion/toggle/` | yes |
+| 8.4 | The two cases are O_U, V and O_U, V, O_V under L_O in R1 at ε = 0.05 and 0.1, whose bands are empty. | 0.05, 0.1 | `check toggle` | `outputs/criterion/toggle/` | yes |
 | 8.4 | The other exclusions are empty bands, including every region in R2 at ε = 0.01 to 0.1, and the floor in one case. | 0.01, 0.1 | `check toggle` | `outputs/criterion/toggle/` | yes |
 | 8.4 | Two propagators give the same verdicts at all 400 grid points and under the chain's mirror symmetry, and every deciding margin exceeds 246 times the propagators' … | 400, 246 | `check toggle` | `outputs/criterion/toggle/` | no |
 | 8.4 | **Figure 5.** The toggle switch. (a) The four atoms and their couplings. (b) Every computed region containing the core, under L_U and … | (figure) | `check figures`, `check toggle` | `outputs/figures/criterion/fig5_toggle.png` | redrawn, same content |
@@ -134,6 +138,7 @@ textbook chains (Section 8.2) and the lower edge computed within each slice of t
 | 8.7 | The slow atoms stay outside by the band: in a region holding I or C, the integrity's wear or the regime's switching is a slow mode of the region's projected chain within … | 1000, 61 | `check regulator` | `outputs/criterion/regulator/` | partly |
 | 8.7 | The region B, R, Y, Σ, W is excluded by interaction at ε = 0.05 and 0.1, since cutting W from the rest loses nothing. | 0.05, 0.1 | `check regulator` | `outputs/criterion/regulator/` | yes |
 | 8.7 | The criterion selects B, R, Y at every ε, again uniquely among the 64 regions. | 64 | `check regulator` | `outputs/criterion/regulator/` | yes |
+| 8.7 | At ε = 0.01 its band is narrow, [2.71, 3.05], and closes when the measured settling time of Section 10 replaces t_0, so the comparison with the regulator rests on ε = 0.05 and 0.1. | 0.01, 2.71, 3.05, 0.05, 0.1 | `check settling` | `outputs/criterion/settling/`, `outputs/criterion/regulator/` | yes |
 | 8.7 | The region holding Σ is admitted at ε = 0.05 and 0.1 and is dropped by minimality. | 0.05, 0.1 | `check regulator` | `outputs/criterion/regulator/` | yes |
 | 8.7 | The label does not need Σ's reaction: with Σ's moves averaged, neither value of B, R, Y's label leaks faster by more than the tolerance allows (Δ_law ≤ 0.016 against ln … | 0.016, 1.05, 0.049, 0.05 | `check regulator` | `outputs/criterion/regulator/` | partly |
 | 8.7 | The body in this variant is broken 0.63 of the time, against 0.19 in the regulator; the verdict tracks which variables the label needs, whatever their success. | 0.63, 0.19 | `check regulator` | `outputs/criterion/regulator/` | no |
@@ -142,20 +147,30 @@ textbook chains (Section 8.2) and the lower edge computed within each slice of t
 | 8.7 | In the second, a plant X is held by two leaky integral controllers U_1 and U_2, and the criterion selects X, U_1, U_2 at ε = 0.05 and 0.1, with equal or unequal gains. | 0.05, 0.1 | `check redundancy` | `outputs/criterion/redundancy/` | yes |
 | 8.7 | **Figure 7.** The regulator. (a) The seven atoms and their couplings, with the selected region B, R, Y, Σ outlined. (b) The selected … | (figure) | `check figures`, `check regulator` | `outputs/figures/criterion/fig7_regulator.png` | redrawn, same content |
 | 8.8 | **Table 5.** Selection when a published rule sets the gain, among the nine regions formed from B with any of R, Y, Σ and from the … | (table) | `check ports` | `outputs/criterion/ports/` | every entry |
-| 8.8 | Every region holding the rule's variable has an empty band: its lower edge t_0, at least 314 time units and unbounded for Sage–Husa, lies above τ_hi ≤ 30. | 314, 30 | `check ports` | `outputs/criterion/ports/` | partly |
+| 8.8 | Every region holding the rule's variable has an empty band: its lower edge t_0, at least 313 time units and unbounded for Sage–Husa, lies above τ_hi ≤ 30. | 313, 30 | `check ports` | `outputs/criterion/ports/` | partly |
+| 8.8 | Runs on the Sage–Husa, Eq. 55 and Feldman–Friston rules sped the variable's clock up to 256 times with the rule otherwise unchanged, and each of the four regions evaluated that hold the body and the variable, alone or with R or Y, kept an empty band. | 256 | `check port_clocks` | `outputs/criterion/port-clocks/` | yes |
+| 8.8 | Shortening the rule's memory 256 times opens the band for Eq. 55 and Feldman–Friston at ε = 0.1, and {B, R, Y} is still the region selected. | 256, 0.1 | `check port_clocks` | `outputs/criterion/port-clocks/` | yes |
 | 8.8 | Where nothing is selected, {B, R, Y} fails by an empty band or, for the Eq. 17 rule, by own return; run blind to the readings, the Eq. 17 rule lets {B, R, Y} be selected … | 0.05, 0.1 | `check ports` | `outputs/criterion/ports/` | yes |
 | 8.8 | Every port holds the body worse than the self-record does (broken 0.66 to 0.78 of the time against 0.19), which bears on no verdict. | 0.66, 0.78, 0.19 | `check ports` | `outputs/criterion/ports/` | partly |
 | 8.9 | A second engine, written from Appendix A's specification with only the chain definitions taken from the original code, recomputed 51 verdicts and values on the holder … | 51 | `check numerics` | `outputs/criterion/numerics/second_engine_counts.json` | yes |
 | 9 | On this one designed model, with flow dependence read from the chain's half-rates, blankets register the difference between the regulator and its error-size variant only … | 94, 138 | `check blankets` | `outputs/criterion/regulator/region_set/*.blanket.json` | yes |
+| 9 | The aggregates do not fix the label: on the slowly tilted ball the two-group split is the tilt, for which the criterion selects no region, and on the slaving chains one split matches the signs of both driver and follower, whose regions differ. | (none) | `check pcca` | `outputs/criterion/pcca/`, `outputs/criterion/clauses/` | yes |
 | 9 | Integrated information theory's exclusion postulate selects, among overlapping candidate systems with positive integrated information, the one with maximal integrated … | 4.0 | the cited source | — | — |
 | 9 | A comparison on a shared case would need a discrete update grain and IIT 4.0's grain selection, and is left open. | 4.0 | the cited source | — | — |
 | 10 | Two declared constants move reported verdicts: a floor of ln 10 in place of ln 2 removes the toggle switch's selection in its near-cusp regime at ε = 0.2 and … | 10, 0.2 | `check numerics` | `outputs/criterion/numerics/` | yes |
+| 10 | For a region of one coordinate the projected chain is reversible and t_0 is exact. | (none) | `check settling` | `outputs/criterion/settling/` | yes |
+| 10 | On the non-reversible selections the norm of the projected killed propagator takes up to 1.6 times t_0 to fall by a factor e, and 2.95 times for the toggle switch under L_O in R1, whose band has ample room. | 1.6, 2.95 | `check settling` | `outputs/criterion/settling/` | yes |
+| 10 | Replacing t_0 by the settling time measured by the norm, or from the worst starting state against a reversible baseline, removes one selection, the error-size variant's at ε = 0.01 (Section 8.7). | 0.01 | `check settling` | `outputs/criterion/settling/` | yes |
+| 10 | A third measure fixed in advance, which starts from the restricted stationary law, would empty the bands of four further regions; those starts settle in under half of t_0, and the measure flags them only because its reversible baseline settles sooner still. | (four, half) | `check settling` | `outputs/criterion/settling/` | yes |
 | 10 | The computed chains have up to 113,400 states, in the published-rule ports of Section 8.8, and up to ten parts. | 113,400 | `check ports` | `outputs/criterion/ports/run/` | no |
+| 10 | Each clause was removed in turn on 41 rows, a row being one chain with one label, taken from the cases of this paper and from constructions with overlapping regions. | 41 | `check clauses` | `outputs/criterion/clauses/` | yes |
+| 10 | Removing own return changed the selection on 13 rows. | 13 | `check clauses` | `outputs/criterion/clauses/` | yes |
+| 10 | Removing the band's lower edge or minimality changed 4 each, interaction 3, and non-degeneracy and the floor 1 each. | 4, 3, 1 | `check clauses` | `outputs/criterion/clauses/` | yes |
+| 10 | Removing the placement condition or the copy test changed none, and on three rows the two exclude the same region and so hide each other. | (none, three) | `check clauses` | `outputs/criterion/clauses/` | yes |
 | 11 | On textbook systems whose expected answers were read from their literatures before any chain was built, and scored once before the criterion was fixed, the criterion … | 88, 110 | `check textbook` | `outputs/criterion/textbook/` | yes |
 | Appendix A | For the label window of Definition 9, take the projected generator's right eigenvectors f_j for the nonzero eigenvalues, center each and the label indicator 1_A_1 under … | 10⁻³ | declared in `src/bmcrit/region.py` | — | — |
 | Appendix A | Spans are sampled at ratio 1 + ε, capped at 400 per region, and the clauses are assumed to hold between samples as at their neighbors. | 400 | declared in `src/bmcrit/region.py` | — | — |
 | Appendix A | The balanced marginal c_S (Definition 6); the floor's ln 2 (Definition 9); the 400-span cap (A.7); the relative separation 10⁻³ for distinct relaxation times (Definition … | 400, 10⁻³ | declared in `src/bmcrit/region.py` | — | — |
-| Appendix B | At ε = 1/2 it reads r > 2/3, that is min_a π(A_a) > 0.4. | 0.4 | no computation | — | — |
 | Appendix B | The ratio τ_hi/(t_exit ln(1/(1-ε))) at ε = 0.05, with t_exit from the full chain, ranges from 0.53 (the weak follower of a driver block) to 2.00 (the six-spin block) … | 0.05, 0.53, 2.00 | `check numerics` | `outputs/criterion/numerics/stored_tables.json` | yes |
 | Appendix B | Over the designed regions with ε^*_R > 10⁻², the smallest ε at which τ_hi ≥ t_0 lies between 0.46 and 0.84 times ε^*_R. | 10⁻², 0.46, 0.84 | `check numerics` | `outputs/criterion/numerics/stored_tables.json` | no |
 | Appendix B | The cut at 10⁻² keeps the comparison above the scan's floor of 0.005; the two regions below the cut whose band's fine end lies inside the scan give ratios 0.64 and 0.67, … | 10⁻², 0.005, 0.64, 0.67 | `check numerics` | `outputs/criterion/numerics/stored_tables.json` | no |

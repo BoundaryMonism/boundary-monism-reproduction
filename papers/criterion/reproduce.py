@@ -3,7 +3,7 @@ import sys
 from bmcrit.check import main
 
 CHECKS = ['textbook', 'holders', 'designed', 'grain', 'toggle', 'two_objects', 'disjointness', 'regulator', 'two_setters',
-          'redundancy', 'ports', 'blankets', 'numerics', 'figures']
+          'redundancy', 'ports', 'blankets', 'numerics', 'figures', 'clauses', 'settling', 'pcca', 'port_clocks']
 
 if __name__ == '__main__':
     args = sys.argv[1:]

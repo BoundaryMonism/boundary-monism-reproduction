@@ -60,3 +60,46 @@ A unit file is named `FAMILY_ARM_REGION.json` (the unit `FAMILY:ARM:REGION`), wi
 | `L1` to `L5` (two setters) | The loop conditions: setting, reading, direction, running, holding |
 | `S1`, `S2`, `composite` (two setters) | Σ, Σ₂, and the gain read as one setter |
 | `C2` (Herce reanalysis) | The ratio of prior-induced criterion shifts; `human`, `blind`, `opt` are the observers, the noise-blind model and the calibrated observer |
+
+## Clause removal (`criterion/clauses/`)
+
+| Identifier | Meaning |
+|---|---|
+| `TB-CASE` | textbook cases (`S1F`, `S1D`, `S2F`, `S2D`: the slaving chains with the follower's or the driver's sign) |
+| `GR-N-J` | the grain of N spins at beta J |
+| `UE-r` | the triangle beside a bit flipping at r |
+| `F1`, `F2`, `V1`, `V2` | one core with two helpers (F2 adds a helper of opposite sign) or one helper |
+| `F4-L1`, `F4-L2` | two cores sharing a binary helper, each core's label |
+| `SC-L1`, `SC-L2` | two cores sharing a three-level record, each core's label |
+| `TO-S-LABEL` | two objects in a bowl, setting S |
+| `TG-R-LABEL` | the toggle switch, regime R, labels `LU` and `LO` |
+| `RG-design`, `RG-err`, `RG-oracle` | the regulator, its error-size variant and its oracle variant |
+| `ND` | non-degeneracy removed |
+| `BE` | the band's lower edge removed |
+| `PL` | the placement condition removed; interaction read on every span from t0 |
+| `PLtop` | as `PL`, with interaction read at the band's top only |
+| `BAND` | `BE` and `PL` together |
+| `FL`, `OR`, `IN`, `CT` | the floor, own return, interaction, the copy test removed |
+| `SEL` | minimality removed |
+| `full` | nothing removed |
+
+## Settling (`criterion/settling/`)
+
+| Identifier | Meaning |
+|---|---|
+| `FAMILY_CASE_REGION` | the region measured; `TG-R_LABEL` the whole toggle switch |
+| `ta` | a label value's lower edge 1/(λ₂ - λ₁) |
+| `T1`, `E1` | the span at which the norm of the projected killed propagator has fallen by a factor e, and its ratio to `ta` |
+| `T2_d`, `E2_d` | the same from the worst starting state at distance d, over the same ratio on the reversible chain with the same stationary law |
+| `T3`, `E3` | the same from the restricted stationary law |
+| `*_sym`, `raw_sym` | the values on that reversible chain |
+| `defect` | departure from detailed balance |
+
+## Port clocks (`criterion/port-clocks/`)
+
+| Identifier | Meaning |
+|---|---|
+| `T_RULE_K` | the variable applies its kernel to K - 1 further readings per refresh |
+| `M_RULE_K` | the rule's learning rate times K |
+| `S_own_K` | the regulator's own Σ with each refresh move made with probability 1/K |
+| `sh`, `rb`, `aif` | the rules, as under Unit names |

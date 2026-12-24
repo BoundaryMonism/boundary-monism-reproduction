@@ -40,8 +40,8 @@ pip install .
 ## Checks
 
 ```
-make check-quick      # every check with smaller recomputations: about three minutes
-make check            # every check in full: about half an hour on one core
+make check-quick      # every check with smaller recomputations: about four minutes
+make check            # every check in full: about an hour on one core
 python -m bmcrit.check holders toggle     # a selection
 ```
 
@@ -67,6 +67,10 @@ recomputed value that differs from the stored one beyond 1e-9 while every verdic
 | `numerics` | criterion, Section 3.2, Appendix D | floor sensitivity and every closure curve's statistics; the holder and designed curves and ratios from their chains (full run) | Table D2, the lower-edge controls, the span cap, the second engine's counts |
 | `subject_toy` | (the per-value evaluation) | the minimal subject model's stationary law | the per-value re-decisions |
 | `figures` | both papers, every figure | all eleven figures, their plotted content compared with the published figures' (pixel-identical with the matplotlib build that drew them) | |
+| `clauses` | criterion, Section 10 (one clause removed at a time) | eight rows (full: every row but the toggle's, the regulator's and eight of the two objects') | the selections of all 41 rows with each clause removed |
+| `settling` | criterion, Sections 8.7 and 10 (measured settling) | three regions (full: every region but six of large chains and the toggle switch's two-value arrays; `BMCRIT_FULL=1` adds the six) | the settling measures of every region and the selections read with them |
+| `pcca` | criterion, Section 9 (PCCA+ splits) | the splits of the tilted ball and one slaving chain (full: both slaving chains and the criterion on the ball's split) | the selections of the slaving chains |
+| `port_clocks` | criterion, Sections 1 and 8.8; self-record, Section 4.3, Appendix C.4 | the control arm at 256 (full: a memory arm, one of its regions and the arm with the largest rates) | lower edges, band tops and regions of every arm |
 | `two_setters` | self-record, Appendix B.7 | the two working laws behind the failing candidate; direction for every candidate; four regions | the selection |
 | `regulator_conditions` | self-record, Section 3.1, 3.3, Appendix B | the working law at lambda = 1; the window of opposed demands | the loop conditions of the regulator and every control |
 | `ports` | criterion Table 5, Section 8.8; self-record Table 2 | one region | the selections, time broken and empty bands under every rule |
@@ -103,6 +107,10 @@ src/bmcrit/              the package
   grain/                 the ferromagnetic grain
   disjoint/              the disjointness constructions
   toggle/                the genetic toggle switch
+  clauses/               the criterion with one clause removed at a time
+  settling/              measured settling of the projected chains against the lower edge
+  pcca/                  the two-group PCCA+ split against declared labels
+  portclocks/            the published rules with their clocks sped up
   two_objects/           two objects in a bowl
   active_inference/      deep parametric active inference through the loop conditions
   herce/                 fetch and reanalysis of Herce Castañón et al.'s data
