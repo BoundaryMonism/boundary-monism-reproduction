@@ -8,6 +8,7 @@ part also checks. quick=True recomputes a smaller part (for continuous integrati
 import os, math, json, glob, time, hashlib
 import numpy as np
 
+from . import rows_edges, rows_second
 from .common import Claims, load_json
 from ..paths import outputs, run_dir
 from .. import regress
@@ -113,6 +114,7 @@ def holders(log=print, quick=False):
     g = by[('strong tilt 30', 0.05)]['gaps_top']
     C.add('fast tilt: misses of the averaged and frozen laws at the top', 'Section 4.4', '%.2f, %.2f' % (g['-'], g['t']),
           '0.42, -1.56', (round(g['-'], 2), round(g['t'], 2)) == (0.42, -1.56), 'stored')
+    from . import rows_criterion_a; rows_criterion_a.holders(C, quick)
     return C
 
 
@@ -160,6 +162,7 @@ def designed(log=print, quick=False):
             if got != iv: bad.append('%s %s vs %s' % (name, got, iv))
         C.add('Figure 3b: designed rows\' admission intervals equal the plotted bars (13 rows)', 'Figure 3b',
               'all equal' if not bad else '; '.join(bad), 'as plotted', not bad, 'recomputed')
+    from . import rows_criterion_a; rows_criterion_a.designed(C, quick)
     return C
 
 
@@ -295,6 +298,7 @@ def toggle(log=print, quick=False):
     C.add('the proper sub-regions there not excluded by own return: {O_U, V} and {O_U, V, O_V} under L_O in R1 at 0.05 and 0.1, by an empty band',
           'Section 8.4', '; '.join('%s %g %s' % (r, e, w) for _, _, r, e, w in sorted(other)),
           '; '.join('%s %g %s' % (r, e, w) for _, _, r, e, w in sorted(empty)), sorted(other) == sorted(empty), 'stored')
+    from . import rows_criterion_a; rows_criterion_a.toggle(C, quick)
     return C
 
 
@@ -512,7 +516,10 @@ def numerics(log=print, quick=False):
     tie = se['carried_disagreements']['tie_rule_undecided']
     C.add('second engine: verdicts and values recomputed; disagreements from tied frozen sets', 'Section 8.9; Appendix D.5',
           [se['carried']['recomputed'], len(tie)], [51, 2], [se['carried']['recomputed'], len(tie)] == [51, 2],
-          'stored (the second engine is not part of this repository)')
+          'stored')
+    rows_edges.numerics(C, quick)
+    from . import rows_criterion_a; rows_criterion_a.numerics(C, quick)
+    rows_second.numerics(C, quick)
     return C
 
 

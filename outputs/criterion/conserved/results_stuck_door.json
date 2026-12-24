@@ -1,0 +1,3403 @@
+{
+ "stuck_door": {
+  "name": "stuck_door",
+  "w_star": [
+   0.5000000000000002,
+   0.4999999999999999
+  ],
+  "kappa": [
+   0.10869565217391303,
+   0.1086956521739131
+  ],
+  "direct": {
+   "x": [
+    {
+     "eps": 0.02,
+     "nondeg": true,
+     "floor": true,
+     "own_return": true,
+     "parents": [
+      "y"
+     ],
+     "P_e": 0.4999999999999998,
+     "mass_pir": 0.5,
+     "t0": 0.5,
+     "placement": "b",
+     "conditions": [],
+     "band": true,
+     "held": false,
+     "admitted": true,
+     "why": "admitted"
+    },
+    {
+     "eps": 0.05,
+     "nondeg": true,
+     "floor": true,
+     "own_return": true,
+     "parents": [
+      "y"
+     ],
+     "P_e": 0.4999999999999998,
+     "mass_pir": 0.5,
+     "t0": 0.5,
+     "placement": "b",
+     "conditions": [],
+     "band": true,
+     "held": false,
+     "admitted": true,
+     "why": "admitted"
+    },
+    {
+     "eps": 0.1,
+     "nondeg": true,
+     "floor": true,
+     "own_return": true,
+     "parents": [
+      "y"
+     ],
+     "P_e": 0.4999999999999998,
+     "mass_pir": 0.5,
+     "t0": 0.5,
+     "placement": "b",
+     "conditions": [],
+     "band": true,
+     "held": false,
+     "admitted": true,
+     "why": "admitted"
+    },
+    {
+     "eps": 0.2,
+     "nondeg": true,
+     "floor": true,
+     "own_return": true,
+     "parents": [
+      "y"
+     ],
+     "P_e": 0.4999999999999998,
+     "mass_pir": 0.5,
+     "t0": 0.5,
+     "placement": "b",
+     "conditions": [],
+     "band": true,
+     "held": false,
+     "admitted": true,
+     "why": "admitted"
+    },
+    {
+     "eps": 0.3,
+     "nondeg": true,
+     "floor": true,
+     "own_return": true,
+     "parents": [
+      "y"
+     ],
+     "P_e": 0.4999999999999998,
+     "mass_pir": 0.5,
+     "t0": 0.5,
+     "placement": "b",
+     "conditions": [],
+     "band": true,
+     "held": false,
+     "admitted": true,
+     "why": "admitted"
+    },
+    {
+     "eps": 0.4,
+     "nondeg": true,
+     "floor": true,
+     "own_return": true,
+     "parents": [
+      "y"
+     ],
+     "P_e": 0.4999999999999998,
+     "mass_pir": 0.5,
+     "t0": 0.5,
+     "placement": "b",
+     "conditions": [],
+     "band": true,
+     "held": false,
+     "admitted": true,
+     "why": "admitted"
+    }
+   ],
+   "x+y": [
+    {
+     "eps": 0.02,
+     "nondeg": true,
+     "floor": true,
+     "own_return": true,
+     "parents": [],
+     "P_e": 0.4999999999999998,
+     "mass_pir": 0.5,
+     "t0": 0.5,
+     "placement": "b",
+     "conditions": [],
+     "band": true,
+     "cut_flux": {
+      "x|y": 0.0
+     },
+     "flux_threshold": 0.010199999999999999,
+     "interaction": false,
+     "held": false,
+     "admitted": false,
+     "why": "interaction"
+    },
+    {
+     "eps": 0.05,
+     "nondeg": true,
+     "floor": true,
+     "own_return": true,
+     "parents": [],
+     "P_e": 0.4999999999999998,
+     "mass_pir": 0.5,
+     "t0": 0.5,
+     "placement": "b",
+     "conditions": [],
+     "band": true,
+     "cut_flux": {
+      "x|y": 0.0
+     },
+     "flux_threshold": 0.026249999999999996,
+     "interaction": false,
+     "held": false,
+     "admitted": false,
+     "why": "interaction"
+    },
+    {
+     "eps": 0.1,
+     "nondeg": true,
+     "floor": true,
+     "own_return": true,
+     "parents": [],
+     "P_e": 0.4999999999999998,
+     "mass_pir": 0.5,
+     "t0": 0.5,
+     "placement": "b",
+     "conditions": [],
+     "band": true,
+     "cut_flux": {
+      "x|y": 0.0
+     },
+     "flux_threshold": 0.05499999999999999,
+     "interaction": false,
+     "held": false,
+     "admitted": false,
+     "why": "interaction"
+    },
+    {
+     "eps": 0.2,
+     "nondeg": true,
+     "floor": true,
+     "own_return": true,
+     "parents": [],
+     "P_e": 0.4999999999999998,
+     "mass_pir": 0.5,
+     "t0": 0.5,
+     "placement": "b",
+     "conditions": [],
+     "band": true,
+     "cut_flux": {
+      "x|y": 0.0
+     },
+     "flux_threshold": 0.11999999999999997,
+     "interaction": false,
+     "held": false,
+     "admitted": false,
+     "why": "interaction"
+    },
+    {
+     "eps": 0.3,
+     "nondeg": true,
+     "floor": true,
+     "own_return": true,
+     "parents": [],
+     "P_e": 0.4999999999999998,
+     "mass_pir": 0.5,
+     "t0": 0.5,
+     "placement": "b",
+     "conditions": [],
+     "band": true,
+     "cut_flux": {
+      "x|y": 0.0
+     },
+     "flux_threshold": 0.19499999999999995,
+     "interaction": false,
+     "held": false,
+     "admitted": false,
+     "why": "interaction"
+    },
+    {
+     "eps": 0.4,
+     "nondeg": true,
+     "floor": true,
+     "own_return": true,
+     "parents": [],
+     "P_e": 0.4999999999999998,
+     "mass_pir": 0.5,
+     "t0": 0.5,
+     "placement": "b",
+     "conditions": [],
+     "band": true,
+     "cut_flux": {
+      "x|y": 0.0
+     },
+     "flux_threshold": 0.2799999999999999,
+     "interaction": false,
+     "held": false,
+     "admitted": false,
+     "why": "interaction"
+    }
+   ],
+   "x+t": [
+    {
+     "eps": 0.02,
+     "nondeg": true,
+     "floor": true,
+     "own_return": true,
+     "parents": [
+      "y"
+     ],
+     "P_e": 0.4999999999999998,
+     "mass_pir": 0.5,
+     "t0": 0.9999999999999989,
+     "placement": "b",
+     "conditions": [],
+     "band": true,
+     "cut_flux": {
+      "x|t": 0.0
+     },
+     "flux_threshold": 0.010199999999999999,
+     "interaction": false,
+     "held": false,
+     "admitted": false,
+     "why": "interaction"
+    },
+    {
+     "eps": 0.05,
+     "nondeg": true,
+     "floor": true,
+     "own_return": true,
+     "parents": [
+      "y"
+     ],
+     "P_e": 0.4999999999999998,
+     "mass_pir": 0.5,
+     "t0": 0.9999999999999989,
+     "placement": "b",
+     "conditions": [],
+     "band": true,
+     "cut_flux": {
+      "x|t": 0.0
+     },
+     "flux_threshold": 0.026249999999999996,
+     "interaction": false,
+     "held": false,
+     "admitted": false,
+     "why": "interaction"
+    },
+    {
+     "eps": 0.1,
+     "nondeg": true,
+     "floor": true,
+     "own_return": true,
+     "parents": [
+      "y"
+     ],
+     "P_e": 0.4999999999999998,
+     "mass_pir": 0.5,
+     "t0": 0.9999999999999989,
+     "placement": "b",
+     "conditions": [],
+     "band": true,
+     "cut_flux": {
+      "x|t": 0.0
+     },
+     "flux_threshold": 0.05499999999999999,
+     "interaction": false,
+     "held": false,
+     "admitted": false,
+     "why": "interaction"
+    },
+    {
+     "eps": 0.2,
+     "nondeg": true,
+     "floor": true,
+     "own_return": true,
+     "parents": [
+      "y"
+     ],
+     "P_e": 0.4999999999999998,
+     "mass_pir": 0.5,
+     "t0": 0.9999999999999989,
+     "placement": "b",
+     "conditions": [],
+     "band": true,
+     "cut_flux": {
+      "x|t": 0.0
+     },
+     "flux_threshold": 0.11999999999999997,
+     "interaction": false,
+     "held": false,
+     "admitted": false,
+     "why": "interaction"
+    },
+    {
+     "eps": 0.3,
+     "nondeg": true,
+     "floor": true,
+     "own_return": true,
+     "parents": [
+      "y"
+     ],
+     "P_e": 0.4999999999999998,
+     "mass_pir": 0.5,
+     "t0": 0.9999999999999989,
+     "placement": "b",
+     "conditions": [],
+     "band": true,
+     "cut_flux": {
+      "x|t": 0.0
+     },
+     "flux_threshold": 0.19499999999999995,
+     "interaction": false,
+     "held": false,
+     "admitted": false,
+     "why": "interaction"
+    },
+    {
+     "eps": 0.4,
+     "nondeg": true,
+     "floor": true,
+     "own_return": true,
+     "parents": [
+      "y"
+     ],
+     "P_e": 0.4999999999999998,
+     "mass_pir": 0.5,
+     "t0": 0.9999999999999989,
+     "placement": "b",
+     "conditions": [],
+     "band": true,
+     "cut_flux": {
+      "x|t": 0.0
+     },
+     "flux_threshold": 0.2799999999999999,
+     "interaction": false,
+     "held": false,
+     "admitted": false,
+     "why": "interaction"
+    }
+   ],
+   "x+y+t": [
+    {
+     "eps": 0.02,
+     "nondeg": true,
+     "floor": true,
+     "own_return": true,
+     "parents": [],
+     "P_e": 0.4999999999999998,
+     "mass_pir": 0.5,
+     "t0": 0.9999999999999989,
+     "placement": "b",
+     "conditions": [],
+     "band": true,
+     "cut_flux": {
+      "x|y+t": 0.0,
+      "x+y|t": 0.0,
+      "x+t|y": 0.0
+     },
+     "flux_threshold": 0.010199999999999999,
+     "interaction": false,
+     "held": false,
+     "admitted": false,
+     "why": "interaction"
+    },
+    {
+     "eps": 0.05,
+     "nondeg": true,
+     "floor": true,
+     "own_return": true,
+     "parents": [],
+     "P_e": 0.4999999999999998,
+     "mass_pir": 0.5,
+     "t0": 0.9999999999999989,
+     "placement": "b",
+     "conditions": [],
+     "band": true,
+     "cut_flux": {
+      "x|y+t": 0.0,
+      "x+y|t": 0.0,
+      "x+t|y": 0.0
+     },
+     "flux_threshold": 0.026249999999999996,
+     "interaction": false,
+     "held": false,
+     "admitted": false,
+     "why": "interaction"
+    },
+    {
+     "eps": 0.1,
+     "nondeg": true,
+     "floor": true,
+     "own_return": true,
+     "parents": [],
+     "P_e": 0.4999999999999998,
+     "mass_pir": 0.5,
+     "t0": 0.9999999999999989,
+     "placement": "b",
+     "conditions": [],
+     "band": true,
+     "cut_flux": {
+      "x|y+t": 0.0,
+      "x+y|t": 0.0,
+      "x+t|y": 0.0
+     },
+     "flux_threshold": 0.05499999999999999,
+     "interaction": false,
+     "held": false,
+     "admitted": false,
+     "why": "interaction"
+    },
+    {
+     "eps": 0.2,
+     "nondeg": true,
+     "floor": true,
+     "own_return": true,
+     "parents": [],
+     "P_e": 0.4999999999999998,
+     "mass_pir": 0.5,
+     "t0": 0.9999999999999989,
+     "placement": "b",
+     "conditions": [],
+     "band": true,
+     "cut_flux": {
+      "x|y+t": 0.0,
+      "x+y|t": 0.0,
+      "x+t|y": 0.0
+     },
+     "flux_threshold": 0.11999999999999997,
+     "interaction": false,
+     "held": false,
+     "admitted": false,
+     "why": "interaction"
+    },
+    {
+     "eps": 0.3,
+     "nondeg": true,
+     "floor": true,
+     "own_return": true,
+     "parents": [],
+     "P_e": 0.4999999999999998,
+     "mass_pir": 0.5,
+     "t0": 0.9999999999999989,
+     "placement": "b",
+     "conditions": [],
+     "band": true,
+     "cut_flux": {
+      "x|y+t": 0.0,
+      "x+y|t": 0.0,
+      "x+t|y": 0.0
+     },
+     "flux_threshold": 0.19499999999999995,
+     "interaction": false,
+     "held": false,
+     "admitted": false,
+     "why": "interaction"
+    },
+    {
+     "eps": 0.4,
+     "nondeg": true,
+     "floor": true,
+     "own_return": true,
+     "parents": [],
+     "P_e": 0.4999999999999998,
+     "mass_pir": 0.5,
+     "t0": 0.9999999999999989,
+     "placement": "b",
+     "conditions": [],
+     "band": true,
+     "cut_flux": {
+      "x|y+t": 0.0,
+      "x+y|t": 0.0,
+      "x+t|y": 0.0
+     },
+     "flux_threshold": 0.2799999999999999,
+     "interaction": false,
+     "held": false,
+     "admitted": false,
+     "why": "interaction"
+    }
+   ]
+  },
+  "direct_selected": {
+   "0.02": [
+    "x"
+   ],
+   "0.05": [
+    "x"
+   ],
+   "0.1": [
+    "x"
+   ],
+   "0.2": [
+    "x"
+   ],
+   "0.3": [
+    "x"
+   ],
+   "0.4": [
+    "x"
+   ]
+  },
+  "leaky": {
+   "0.1": {
+    "mass": [
+     0.49999999999999045,
+     0.5000000000000095
+    ],
+    "rows": {
+     "x": [
+      {
+       "eps": 0.02,
+       "tau_hi": 1.2595695701023233,
+       "t0": 0.4984810706746217,
+       "d_k": 2.630279913146401,
+       "nondeg": true,
+       "floor": true,
+       "parents": [
+        "y"
+       ],
+       "P_e": 0.4999999999999959,
+       "mass_pir": 0.4999999999999959,
+       "TV_empty": 3.0531133177191805e-16,
+       "dlaw_max": 0.34596192732716524,
+       "dlaw_top": 0.34596192732716524,
+       "own_return": false,
+       "band": [
+        1.1869205378232384,
+        1.2595695701023233
+       ],
+       "placement": "b",
+       "F": [],
+       "conditions": [],
+       "held": false,
+       "admitted": false,
+       "why": "own return"
+      },
+      {
+       "eps": 0.05,
+       "tau_hi": 4.295069466200093,
+       "t0": 0.4984810706746217,
+       "d_k": 2.630279913146401,
+       "nondeg": true,
+       "floor": true,
+       "parents": [
+        "y"
+       ],
+       "P_e": 0.4999999999999959,
+       "mass_pir": 0.4999999999999959,
+       "TV_empty": 3.0531133177191805e-16,
+       "dlaw_max": 0.3737743626386365,
+       "dlaw_top": 0.37372301396696406,
+       "own_return": false,
+       "band": [
+        3.3652993135674882,
+        4.295069466200093
+       ],
+       "placement": "b",
+       "F": [],
+       "conditions": [],
+       "held": false,
+       "admitted": false,
+       "why": "own return"
+      },
+      {
+       "eps": 0.1,
+       "tau_hi": 9.866061348892286,
+       "t0": 0.4984810706746217,
+       "d_k": 2.630279913146401,
+       "nondeg": true,
+       "floor": true,
+       "parents": [
+        "y"
+       ],
+       "P_e": 0.4999999999999959,
+       "mass_pir": 0.4999999999999959,
+       "TV_empty": 3.0531133177191805e-16,
+       "dlaw_max": 0.37376168727421,
+       "dlaw_top": 0.35751018604484686,
+       "own_return": false,
+       "band": [
+        6.1260478661369895,
+        9.866061348892286
+       ],
+       "placement": "b",
+       "F": [],
+       "conditions": [],
+       "held": false,
+       "admitted": false,
+       "why": "own return"
+      },
+      {
+       "eps": 0.2,
+       "tau_hi": 23.473236178355613,
+       "t0": 0.4984810706746217,
+       "d_k": 2.630279913146401,
+       "nondeg": true,
+       "floor": true,
+       "parents": [
+        "y"
+       ],
+       "P_e": 0.4999999999999959,
+       "mass_pir": 0.4999999999999959,
+       "TV_empty": 3.0531133177191805e-16,
+       "dlaw_max": 0.37367710315082503,
+       "dlaw_top": 0.2995920997357431,
+       "own_return": false,
+       "band": [
+        13.584048714326167,
+        23.473236178355613
+       ],
+       "placement": "b",
+       "F": [],
+       "conditions": [],
+       "held": false,
+       "admitted": false,
+       "why": "own return"
+      },
+      {
+       "eps": 0.3,
+       "tau_hi": 42.651471957195156,
+       "t0": 0.4984810706746217,
+       "d_k": 2.630279913146401,
+       "nondeg": true,
+       "floor": true,
+       "parents": [
+        "y"
+       ],
+       "P_e": 0.4999999999999959,
+       "mass_pir": 0.4999999999999959,
+       "TV_empty": 3.0531133177191805e-16,
+       "dlaw_max": 0.37377132317759765,
+       "dlaw_top": 0.22597388740171753,
+       "own_return": false,
+       "band": [
+        25.23755737112139,
+        42.651471957195156
+       ],
+       "placement": "b",
+       "F": [],
+       "conditions": [],
+       "held": false,
+       "admitted": false,
+       "why": "own return"
+      },
+      {
+       "eps": 0.4,
+       "tau_hi": 75.4368825693162,
+       "t0": 0.4984810706746217,
+       "d_k": 2.630279913146401,
+       "nondeg": true,
+       "floor": true,
+       "parents": [
+        "y"
+       ],
+       "P_e": 0.4999999999999959,
+       "mass_pir": 0.4999999999999959,
+       "TV_empty": 3.0531133177191805e-16,
+       "dlaw_max": 0.3735500607928839,
+       "dlaw_top": 0.1331673597663987,
+       "own_return": false,
+       "band": [
+        38.48820539250827,
+        75.4368825693162
+       ],
+       "placement": "a",
+       "F": [],
+       "conditions": [],
+       "held": false,
+       "admitted": false,
+       "why": "own return"
+      }
+     ],
+     "x+y": [
+      {
+       "eps": 0.02,
+       "tau_hi": 1.2595695701023233,
+       "t0": 0.5890305440031682,
+       "d_k": 3.904096261412501,
+       "nondeg": true,
+       "floor": true,
+       "parents": [],
+       "P_e": 0.49999999999999056,
+       "mass_pir": 0.49999999999999034,
+       "TV_empty": 0.0,
+       "dlaw_max": 0.0,
+       "dlaw_top": 0.0,
+       "own_return": true,
+       "band": [
+        0.5890305440031682,
+        1.2595695701023233
+       ],
+       "placement": "a",
+       "F": [],
+       "conditions": [],
+       "delta_min": 1.5787884621285166,
+       "delta_top": 1.7883215147017455,
+       "interaction": true,
+       "held": false,
+       "admitted": true,
+       "why": "admitted"
+      },
+      {
+       "eps": 0.05,
+       "tau_hi": 4.295069466200093,
+       "t0": 0.5890305440031682,
+       "d_k": 3.904096261412501,
+       "nondeg": true,
+       "floor": true,
+       "parents": [],
+       "P_e": 0.49999999999999056,
+       "mass_pir": 0.49999999999999034,
+       "TV_empty": 0.0,
+       "dlaw_max": 0.0,
+       "dlaw_top": 0.0,
+       "own_return": true,
+       "band": [
+        0.5890305440031682,
+        4.295069466200093
+       ],
+       "placement": "a",
+       "F": [],
+       "conditions": [],
+       "delta_min": 1.5787884621285166,
+       "delta_top": 1.7831704601130822,
+       "interaction": true,
+       "held": false,
+       "admitted": true,
+       "why": "admitted"
+      },
+      {
+       "eps": 0.1,
+       "tau_hi": 9.866061348892286,
+       "t0": 0.5890305440031682,
+       "d_k": 3.904096261412501,
+       "nondeg": true,
+       "floor": true,
+       "parents": [],
+       "P_e": 0.49999999999999056,
+       "mass_pir": 0.49999999999999034,
+       "TV_empty": 0.0,
+       "dlaw_max": 0.0,
+       "dlaw_top": 0.0,
+       "own_return": true,
+       "band": [
+        0.5890305440031682,
+        9.866061348892286
+       ],
+       "placement": "a",
+       "F": [],
+       "conditions": [],
+       "delta_min": 1.4728466688337543,
+       "delta_top": 1.4728466688337543,
+       "interaction": true,
+       "held": false,
+       "admitted": true,
+       "why": "admitted"
+      },
+      {
+       "eps": 0.2,
+       "tau_hi": 23.473236178355613,
+       "t0": 0.5890305440031682,
+       "d_k": 3.904096261412501,
+       "nondeg": true,
+       "floor": true,
+       "parents": [],
+       "P_e": 0.49999999999999056,
+       "mass_pir": 0.49999999999999034,
+       "TV_empty": 0.0,
+       "dlaw_max": 0.0,
+       "dlaw_top": 0.0,
+       "own_return": true,
+       "band": [
+        0.5890305440031682,
+        23.473236178355613
+       ],
+       "placement": "a",
+       "F": [],
+       "conditions": [],
+       "delta_min": 0.9086549569279724,
+       "delta_top": 0.9086549569279724,
+       "interaction": true,
+       "held": false,
+       "admitted": true,
+       "why": "admitted"
+      },
+      {
+       "eps": 0.3,
+       "tau_hi": 42.651471957195156,
+       "t0": 0.5890305440031682,
+       "d_k": 3.904096261412501,
+       "nondeg": true,
+       "floor": true,
+       "parents": [],
+       "P_e": 0.49999999999999056,
+       "mass_pir": 0.49999999999999034,
+       "TV_empty": 0.0,
+       "dlaw_max": 0.0,
+       "dlaw_top": 0.0,
+       "own_return": true,
+       "band": [
+        0.5890305440031682,
+        42.651471957195156
+       ],
+       "placement": "a",
+       "F": [],
+       "conditions": [],
+       "delta_min": 0.510682792926178,
+       "delta_top": 0.510682792926178,
+       "interaction": true,
+       "held": false,
+       "admitted": true,
+       "why": "admitted"
+      },
+      {
+       "eps": 0.4,
+       "tau_hi": 75.4368825693162,
+       "t0": 0.5890305440031682,
+       "d_k": 3.904096261412501,
+       "nondeg": true,
+       "floor": true,
+       "parents": [],
+       "P_e": 0.49999999999999056,
+       "mass_pir": 0.49999999999999034,
+       "TV_empty": 0.0,
+       "dlaw_max": 0.0,
+       "dlaw_top": 0.0,
+       "own_return": true,
+       "band": [
+        0.5890305440031682,
+        75.4368825693162
+       ],
+       "placement": "a",
+       "F": [],
+       "conditions": [],
+       "delta_min": 0.22314339154911433,
+       "delta_top": 0.22314339154911433,
+       "interaction": false,
+       "held": false,
+       "admitted": false,
+       "why": "interaction"
+      }
+     ],
+     "x+t": [
+      {
+       "eps": 0.02,
+       "tau_hi": 1.2595695701023233,
+       "t0": 0.9999999999999991,
+       "d_k": 1.937132732586455,
+       "nondeg": true,
+       "floor": true,
+       "parents": [
+        "y"
+       ],
+       "P_e": 0.4999999999999988,
+       "mass_pir": 0.49999999999999906,
+       "TV_empty": 7.355227538141662e-16,
+       "dlaw_max": 0.34596192732716524,
+       "dlaw_top": 0.34596192732716524,
+       "own_return": false,
+       "band": [
+        1.1869205378232384,
+        1.2595695701023233
+       ],
+       "placement": "b",
+       "F": [],
+       "conditions": [],
+       "delta_min": 0.0,
+       "delta_top": 1.6431300764452317e-14,
+       "interaction": false,
+       "held": false,
+       "admitted": false,
+       "why": "own return"
+      },
+      {
+       "eps": 0.05,
+       "tau_hi": 4.295069466200093,
+       "t0": 0.9999999999999991,
+       "d_k": 1.937132732586455,
+       "nondeg": true,
+       "floor": true,
+       "parents": [
+        "y"
+       ],
+       "P_e": 0.4999999999999988,
+       "mass_pir": 0.49999999999999906,
+       "TV_empty": 7.355227538141662e-16,
+       "dlaw_max": 0.3737743626386365,
+       "dlaw_top": 0.37372301396696406,
+       "own_return": false,
+       "band": [
+        3.3652993135674882,
+        4.295069466200093
+       ],
+       "placement": "b",
+       "F": [],
+       "conditions": [],
+       "delta_min": -5.329070518200751e-15,
+       "delta_top": 0.0,
+       "interaction": false,
+       "held": false,
+       "admitted": false,
+       "why": "own return"
+      },
+      {
+       "eps": 0.1,
+       "tau_hi": 9.866061348892286,
+       "t0": 0.9999999999999991,
+       "d_k": 1.937132732586455,
+       "nondeg": true,
+       "floor": true,
+       "parents": [
+        "y"
+       ],
+       "P_e": 0.4999999999999988,
+       "mass_pir": 0.49999999999999906,
+       "TV_empty": 7.355227538141662e-16,
+       "dlaw_max": 0.37376168727420866,
+       "dlaw_top": 0.35751018604484375,
+       "own_return": false,
+       "band": [
+        6.1260478661369895,
+        9.866061348892286
+       ],
+       "placement": "b",
+       "F": [],
+       "conditions": [],
+       "delta_min": -2.6645352591003757e-15,
+       "delta_top": 2.220446049250313e-15,
+       "interaction": false,
+       "held": false,
+       "admitted": false,
+       "why": "own return"
+      },
+      {
+       "eps": 0.2,
+       "tau_hi": 23.473236178355613,
+       "t0": 0.9999999999999991,
+       "d_k": 1.937132732586455,
+       "nondeg": true,
+       "floor": true,
+       "parents": [
+        "y"
+       ],
+       "P_e": 0.4999999999999988,
+       "mass_pir": 0.49999999999999906,
+       "TV_empty": 7.355227538141662e-16,
+       "dlaw_max": 0.37367710315082503,
+       "dlaw_top": 0.2995920997357431,
+       "own_return": false,
+       "band": [
+        13.584048714326167,
+        23.473236178355613
+       ],
+       "placement": "b",
+       "F": [],
+       "conditions": [],
+       "delta_min": 2.6645352591003757e-15,
+       "delta_top": 8.43769498715119e-15,
+       "interaction": false,
+       "held": false,
+       "admitted": false,
+       "why": "own return"
+      },
+      {
+       "eps": 0.3,
+       "tau_hi": 42.651471957195156,
+       "t0": 0.9999999999999991,
+       "d_k": 1.937132732586455,
+       "nondeg": true,
+       "floor": true,
+       "parents": [
+        "y"
+       ],
+       "P_e": 0.4999999999999988,
+       "mass_pir": 0.49999999999999906,
+       "TV_empty": 7.355227538141662e-16,
+       "dlaw_max": 0.37377132317759765,
+       "dlaw_top": 0.2259738874017173,
+       "own_return": false,
+       "band": [
+        25.23755737112139,
+        42.651471957195156
+       ],
+       "placement": "b",
+       "F": [],
+       "conditions": [],
+       "delta_min": 4.884981308350689e-15,
+       "delta_top": 2.0872192862952943e-14,
+       "interaction": false,
+       "held": false,
+       "admitted": false,
+       "why": "own return"
+      },
+      {
+       "eps": 0.4,
+       "tau_hi": 75.4368825693162,
+       "t0": 0.9999999999999991,
+       "d_k": 1.937132732586455,
+       "nondeg": true,
+       "floor": true,
+       "parents": [
+        "y"
+       ],
+       "P_e": 0.4999999999999988,
+       "mass_pir": 0.49999999999999906,
+       "TV_empty": 7.355227538141662e-16,
+       "dlaw_max": 0.3735500607928839,
+       "dlaw_top": 0.1331673597663977,
+       "own_return": false,
+       "band": [
+        38.48820539250827,
+        75.4368825693162
+       ],
+       "placement": "a",
+       "F": [],
+       "conditions": [],
+       "delta_min": 1.0880185641326534e-14,
+       "delta_top": 2.0761170560490427e-14,
+       "interaction": false,
+       "held": false,
+       "admitted": false,
+       "why": "own return"
+      }
+     ],
+     "x+y+t": [
+      {
+       "eps": 0.02,
+       "tau_hi": 1.2595695701023233,
+       "t0": 1.0000000000000013,
+       "d_k": 3.856496538608751,
+       "nondeg": true,
+       "floor": true,
+       "parents": [],
+       "P_e": 0.49999999999999056,
+       "mass_pir": 0.49999999999999034,
+       "TV_empty": 0.0,
+       "dlaw_max": 0.0,
+       "dlaw_top": 0.0,
+       "own_return": true,
+       "band": [
+        1.0000000000000013,
+        1.2595695701023233
+       ],
+       "placement": "a",
+       "F": [],
+       "conditions": [],
+       "delta_min": 0.0,
+       "delta_top": 1.6431300764452317e-14,
+       "interaction": false,
+       "held": false,
+       "admitted": false,
+       "why": "interaction"
+      },
+      {
+       "eps": 0.05,
+       "tau_hi": 4.295069466200093,
+       "t0": 1.0000000000000013,
+       "d_k": 3.856496538608751,
+       "nondeg": true,
+       "floor": true,
+       "parents": [],
+       "P_e": 0.49999999999999056,
+       "mass_pir": 0.49999999999999034,
+       "TV_empty": 0.0,
+       "dlaw_max": 0.0,
+       "dlaw_top": 0.0,
+       "own_return": true,
+       "band": [
+        1.0000000000000013,
+        4.295069466200093
+       ],
+       "placement": "a",
+       "F": [],
+       "conditions": [],
+       "delta_min": -5.773159728050814e-15,
+       "delta_top": 2.220446049250313e-15,
+       "interaction": false,
+       "held": false,
+       "admitted": false,
+       "why": "interaction"
+      },
+      {
+       "eps": 0.1,
+       "tau_hi": 9.866061348892286,
+       "t0": 1.0000000000000013,
+       "d_k": 3.856496538608751,
+       "nondeg": true,
+       "floor": true,
+       "parents": [],
+       "P_e": 0.49999999999999056,
+       "mass_pir": 0.49999999999999034,
+       "TV_empty": 0.0,
+       "dlaw_max": 0.0,
+       "dlaw_top": 0.0,
+       "own_return": true,
+       "band": [
+        1.0000000000000013,
+        9.866061348892286
+       ],
+       "placement": "a",
+       "F": [],
+       "conditions": [],
+       "delta_min": -1.7763568394002505e-15,
+       "delta_top": 2.220446049250313e-15,
+       "interaction": false,
+       "held": false,
+       "admitted": false,
+       "why": "interaction"
+      },
+      {
+       "eps": 0.2,
+       "tau_hi": 23.473236178355613,
+       "t0": 1.0000000000000013,
+       "d_k": 3.856496538608751,
+       "nondeg": true,
+       "floor": true,
+       "parents": [],
+       "P_e": 0.49999999999999056,
+       "mass_pir": 0.49999999999999034,
+       "TV_empty": 0.0,
+       "dlaw_max": 0.0,
+       "dlaw_top": 0.0,
+       "own_return": true,
+       "band": [
+        1.0000000000000013,
+        23.473236178355613
+       ],
+       "placement": "a",
+       "F": [],
+       "conditions": [],
+       "delta_min": -8.881784197001252e-15,
+       "delta_top": 8.43769498715119e-15,
+       "interaction": false,
+       "held": false,
+       "admitted": false,
+       "why": "interaction"
+      },
+      {
+       "eps": 0.3,
+       "tau_hi": 42.651471957195156,
+       "t0": 1.0000000000000013,
+       "d_k": 3.856496538608751,
+       "nondeg": true,
+       "floor": true,
+       "parents": [],
+       "P_e": 0.49999999999999056,
+       "mass_pir": 0.49999999999999034,
+       "TV_empty": 0.0,
+       "dlaw_max": 0.0,
+       "dlaw_top": 0.0,
+       "own_return": true,
+       "band": [
+        1.0000000000000013,
+        42.651471957195156
+       ],
+       "placement": "a",
+       "F": [],
+       "conditions": [],
+       "delta_min": -3.1086244689504383e-15,
+       "delta_top": 2.19824158875781e-14,
+       "interaction": false,
+       "held": false,
+       "admitted": false,
+       "why": "interaction"
+      },
+      {
+       "eps": 0.4,
+       "tau_hi": 75.4368825693162,
+       "t0": 1.0000000000000013,
+       "d_k": 3.856496538608751,
+       "nondeg": true,
+       "floor": true,
+       "parents": [],
+       "P_e": 0.49999999999999056,
+       "mass_pir": 0.49999999999999034,
+       "TV_empty": 0.0,
+       "dlaw_max": 0.0,
+       "dlaw_top": 0.0,
+       "own_return": true,
+       "band": [
+        1.0000000000000013,
+        75.4368825693162
+       ],
+       "placement": "a",
+       "F": [],
+       "conditions": [],
+       "delta_min": 0.0,
+       "delta_top": 1.8540724511240114e-14,
+       "interaction": false,
+       "held": false,
+       "admitted": false,
+       "why": "interaction"
+      }
+     ]
+    },
+    "selected": {
+     "0.02": [
+      "x+y"
+     ],
+     "0.05": [
+      "x+y"
+     ],
+     "0.1": [
+      "x+y"
+     ],
+     "0.2": [
+      "x+y"
+     ],
+     "0.3": [
+      "x+y"
+     ],
+     "0.4": []
+    }
+   },
+   "0.01": {
+    "mass": [
+     0.49999999999998723,
+     0.5000000000000129
+    ],
+    "rows": {
+     "x": [
+      {
+       "eps": 0.02,
+       "tau_hi": 18.11003540013375,
+       "t0": 0.4999828689564198,
+       "d_k": 4.802448313381383,
+       "nondeg": true,
+       "floor": true,
+       "parents": [
+        "y"
+       ],
+       "P_e": 0.49999999999995126,
+       "mass_pir": 0.49999999999995126,
+       "TV_empty": 2.0469737016526324e-16,
+       "dlaw_max": 0.3918372870275637,
+       "dlaw_top": 0.391298333675254,
+       "own_return": false,
+       "band": [
+        13.456023062912898,
+        18.11003540013375
+       ],
+       "placement": "b",
+       "F": [],
+       "conditions": [],
+       "held": false,
+       "admitted": false,
+       "why": "own return"
+      },
+      {
+       "eps": 0.05,
+       "tau_hi": 47.88114710513129,
+       "t0": 0.4999828689564198,
+       "d_k": 4.802448313381383,
+       "nondeg": true,
+       "floor": true,
+       "parents": [
+        "y"
+       ],
+       "P_e": 0.49999999999995126,
+       "mass_pir": 0.49999999999995126,
+       "TV_empty": 2.0469737016526324e-16,
+       "dlaw_max": 0.39183419203943615,
+       "dlaw_top": 0.3792209039322807,
+       "own_return": false,
+       "band": [
+        25.392394603239257,
+        47.88114710513129
+       ],
+       "placement": "b",
+       "F": [],
+       "conditions": [],
+       "held": false,
+       "admitted": false,
+       "why": "own return"
+      },
+      {
+       "eps": 0.1,
+       "tau_hi": 102.2135341768047,
+       "t0": 0.4999828689564198,
+       "d_k": 4.802448313381383,
+       "nondeg": true,
+       "floor": true,
+       "parents": [
+        "y"
+       ],
+       "P_e": 0.49999999999995126,
+       "mass_pir": 0.49999999999995126,
+       "TV_empty": 2.0469737016526324e-16,
+       "dlaw_max": 0.39183719052541566,
+       "dlaw_top": 0.3528534856521175,
+       "own_return": false,
+       "band": [
+        47.683368050799174,
+        102.2135341768047
+       ],
+       "placement": "b",
+       "F": [],
+       "conditions": [],
+       "held": false,
+       "admitted": false,
+       "why": "own return"
+      },
+      {
+       "eps": 0.2,
+       "tau_hi": 234.91900934916256,
+       "t0": 0.4999828689564198,
+       "d_k": 4.802448313381383,
+       "nondeg": true,
+       "floor": true,
+       "parents": [
+        "y"
+       ],
+       "P_e": 0.49999999999995126,
+       "mass_pir": 0.49999999999995126,
+       "TV_empty": 2.0469737016526324e-16,
+       "dlaw_max": 0.39179346634548207,
+       "dlaw_top": 0.2921233121669111,
+       "own_return": false,
+       "band": [
+        113.29041731730449,
+        234.91900934916256
+       ],
+       "placement": "b",
+       "F": [],
+       "conditions": [],
+       "held": false,
+       "admitted": false,
+       "why": "own return"
+      },
+      {
+       "eps": 0.3,
+       "tau_hi": 421.95687159343527,
+       "t0": 0.4999828689564198,
+       "d_k": 4.802448313381383,
+       "nondeg": true,
+       "floor": true,
+       "parents": [
+        "y"
+       ],
+       "P_e": 0.49999999999995126,
+       "mass_pir": 0.49999999999995126,
+       "TV_empty": 2.0469737016526324e-16,
+       "dlaw_max": 0.3918361561070278,
+       "dlaw_top": 0.21986468914359736,
+       "own_return": false,
+       "band": [
+        249.67862224463622,
+        421.95687159343527
+       ],
+       "placement": "b",
+       "F": [],
+       "conditions": [],
+       "held": false,
+       "admitted": false,
+       "why": "own return"
+      },
+      {
+       "eps": 0.4,
+       "tau_hi": 741.7002090097744,
+       "t0": 0.4999828689564198,
+       "d_k": 4.802448313381383,
+       "nondeg": true,
+       "floor": true,
+       "parents": [
+        "y"
+       ],
+       "P_e": 0.49999999999995126,
+       "mass_pir": 0.49999999999995126,
+       "TV_empty": 2.0469737016526324e-16,
+       "dlaw_max": 0.3918198099564494,
+       "dlaw_top": 0.1298311657254706,
+       "own_return": false,
+       "band": [
+        529.7858635784104,
+        741.7002090097744
+       ],
+       "placement": "b",
+       "F": [],
+       "conditions": [],
+       "held": false,
+       "admitted": false,
+       "why": "own return"
+      }
+     ],
+     "x+y": [
+      {
+       "eps": 0.02,
+       "tau_hi": 18.11003540013375,
+       "t0": 0.558570874154482,
+       "d_k": 6.139006627672307,
+       "nondeg": true,
+       "floor": true,
+       "parents": [],
+       "P_e": 0.4999999999999185,
+       "mass_pir": 0.4999999999999186,
+       "TV_empty": 0.0,
+       "dlaw_max": 2.602362769721367e-13,
+       "dlaw_top": -1.6431300764452317e-14,
+       "own_return": true,
+       "band": [
+        0.558570874154482,
+        18.11003540013375
+       ],
+       "placement": "a",
+       "F": [],
+       "conditions": [],
+       "delta_min": 1.6563856769247023,
+       "delta_top": 2.1937230139166743,
+       "interaction": true,
+       "held": false,
+       "admitted": true,
+       "why": "admitted"
+      },
+      {
+       "eps": 0.05,
+       "tau_hi": 47.88114710513129,
+       "t0": 0.558570874154482,
+       "d_k": 6.139006627672307,
+       "nondeg": true,
+       "floor": true,
+       "parents": [],
+       "P_e": 0.4999999999999185,
+       "mass_pir": 0.4999999999999186,
+       "TV_empty": 0.0,
+       "dlaw_max": 2.9398705692074145e-13,
+       "dlaw_top": 9.769962616701378e-14,
+       "own_return": true,
+       "band": [
+        0.558570874154482,
+        47.88114710513129
+       ],
+       "placement": "a",
+       "F": [],
+       "conditions": [],
+       "delta_min": 1.6563856769247023,
+       "delta_top": 1.933004697224868,
+       "interaction": true,
+       "held": false,
+       "admitted": true,
+       "why": "admitted"
+      },
+      {
+       "eps": 0.1,
+       "tau_hi": 102.2135341768047,
+       "t0": 0.558570874154482,
+       "d_k": 6.139006627672307,
+       "nondeg": true,
+       "floor": true,
+       "parents": [],
+       "P_e": 0.4999999999999185,
+       "mass_pir": 0.4999999999999186,
+       "TV_empty": 0.0,
+       "dlaw_max": 1.4699352846037073e-13,
+       "dlaw_top": -2.4424906541753444e-14,
+       "own_return": true,
+       "band": [
+        0.558570874154482,
+        102.2135341768047
+       ],
+       "placement": "a",
+       "F": [],
+       "conditions": [],
+       "delta_min": 1.5244158641711154,
+       "delta_top": 1.5244158641711154,
+       "interaction": true,
+       "held": false,
+       "admitted": true,
+       "why": "admitted"
+      },
+      {
+       "eps": 0.2,
+       "tau_hi": 234.91900934916256,
+       "t0": 0.558570874154482,
+       "d_k": 6.139006627672307,
+       "nondeg": true,
+       "floor": true,
+       "parents": [],
+       "P_e": 0.4999999999999185,
+       "mass_pir": 0.4999999999999186,
+       "TV_empty": 0.0,
+       "dlaw_max": 2.0161650127192843e-13,
+       "dlaw_top": 2.6645352591003757e-14,
+       "own_return": true,
+       "band": [
+        0.558570874154482,
+        234.91900934916256
+       ],
+       "placement": "a",
+       "F": [],
+       "conditions": [],
+       "delta_min": 0.9131403411906169,
+       "delta_top": 0.9131403411906169,
+       "interaction": true,
+       "held": false,
+       "admitted": true,
+       "why": "admitted"
+      },
+      {
+       "eps": 0.3,
+       "tau_hi": 421.95687159343527,
+       "t0": 0.558570874154482,
+       "d_k": 6.139006627672307,
+       "nondeg": true,
+       "floor": true,
+       "parents": [],
+       "P_e": 0.4999999999999185,
+       "mass_pir": 0.4999999999999186,
+       "TV_empty": 0.0,
+       "dlaw_max": 2.55351295663786e-13,
+       "dlaw_top": 1.709743457922741e-13,
+       "own_return": true,
+       "band": [
+        0.558570874154482,
+        421.95687159343527
+       ],
+       "placement": "a",
+       "F": [],
+       "conditions": [],
+       "delta_min": 0.5107936021299606,
+       "delta_top": 0.5107936021299606,
+       "interaction": true,
+       "held": false,
+       "admitted": true,
+       "why": "admitted"
+      },
+      {
+       "eps": 0.4,
+       "tau_hi": 741.7002090097744,
+       "t0": 0.558570874154482,
+       "d_k": 6.139006627672307,
+       "nondeg": true,
+       "floor": true,
+       "parents": [],
+       "P_e": 0.4999999999999185,
+       "mass_pir": 0.4999999999999186,
+       "TV_empty": 0.0,
+       "dlaw_max": 1.6964207816272392e-13,
+       "dlaw_top": 7.382983113757291e-14,
+       "own_return": true,
+       "band": [
+        0.558570874154482,
+        741.7002090097744
+       ],
+       "placement": "a",
+       "F": [],
+       "conditions": [],
+       "delta_min": 0.22314353873457626,
+       "delta_top": 0.22314353873457626,
+       "interaction": false,
+       "held": false,
+       "admitted": false,
+       "why": "interaction"
+      }
+     ],
+     "x+t": [
+      {
+       "eps": 0.02,
+       "tau_hi": 18.11003540013375,
+       "t0": 1.0000000000000002,
+       "d_k": 4.109301132821451,
+       "nondeg": true,
+       "floor": true,
+       "parents": [
+        "y"
+       ],
+       "P_e": 0.49999999999995126,
+       "mass_pir": 0.49999999999995126,
+       "TV_empty": 2.0469737016526324e-16,
+       "dlaw_max": 0.3918372870275588,
+       "dlaw_top": 0.391298333675254,
+       "own_return": false,
+       "band": [
+        13.456023062912898,
+        18.11003540013375
+       ],
+       "placement": "b",
+       "F": [],
+       "conditions": [],
+       "delta_min": 0.0,
+       "delta_top": 0.0,
+       "interaction": false,
+       "held": false,
+       "admitted": false,
+       "why": "own return"
+      },
+      {
+       "eps": 0.05,
+       "tau_hi": 47.88114710513129,
+       "t0": 1.0000000000000002,
+       "d_k": 4.109301132821451,
+       "nondeg": true,
+       "floor": true,
+       "parents": [
+        "y"
+       ],
+       "P_e": 0.49999999999995126,
+       "mass_pir": 0.49999999999995126,
+       "TV_empty": 2.0469737016526324e-16,
+       "dlaw_max": 0.39183419203943615,
+       "dlaw_top": 0.3792209039322807,
+       "own_return": false,
+       "band": [
+        25.392394603239257,
+        47.88114710513129
+       ],
+       "placement": "b",
+       "F": [],
+       "conditions": [],
+       "delta_min": 0.0,
+       "delta_top": 0.0,
+       "interaction": false,
+       "held": false,
+       "admitted": false,
+       "why": "own return"
+      },
+      {
+       "eps": 0.1,
+       "tau_hi": 102.2135341768047,
+       "t0": 1.0000000000000002,
+       "d_k": 4.109301132821451,
+       "nondeg": true,
+       "floor": true,
+       "parents": [
+        "y"
+       ],
+       "P_e": 0.49999999999995126,
+       "mass_pir": 0.49999999999995126,
+       "TV_empty": 2.0469737016526324e-16,
+       "dlaw_max": 0.39183719052541566,
+       "dlaw_top": 0.3528534856521175,
+       "own_return": false,
+       "band": [
+        47.683368050799174,
+        102.2135341768047
+       ],
+       "placement": "b",
+       "F": [],
+       "conditions": [],
+       "delta_min": -8.881784197001252e-16,
+       "delta_top": 2.220446049250313e-15,
+       "interaction": false,
+       "held": false,
+       "admitted": false,
+       "why": "own return"
+      },
+      {
+       "eps": 0.2,
+       "tau_hi": 234.91900934916256,
+       "t0": 1.0000000000000002,
+       "d_k": 4.109301132821451,
+       "nondeg": true,
+       "floor": true,
+       "parents": [
+        "y"
+       ],
+       "P_e": 0.49999999999995126,
+       "mass_pir": 0.49999999999995126,
+       "TV_empty": 2.0469737016526324e-16,
+       "dlaw_max": 0.39179346634548207,
+       "dlaw_top": 0.2921233121669107,
+       "own_return": false,
+       "band": [
+        113.29041731730449,
+        234.91900934916256
+       ],
+       "placement": "b",
+       "F": [],
+       "conditions": [],
+       "delta_min": -6.661338147750939e-16,
+       "delta_top": 0.0,
+       "interaction": false,
+       "held": false,
+       "admitted": false,
+       "why": "own return"
+      },
+      {
+       "eps": 0.3,
+       "tau_hi": 421.95687159343527,
+       "t0": 1.0000000000000002,
+       "d_k": 4.109301132821451,
+       "nondeg": true,
+       "floor": true,
+       "parents": [
+        "y"
+       ],
+       "P_e": 0.49999999999995126,
+       "mass_pir": 0.49999999999995126,
+       "TV_empty": 2.0469737016526324e-16,
+       "dlaw_max": 0.3918361561070278,
+       "dlaw_top": 0.21986468914359647,
+       "own_return": false,
+       "band": [
+        249.67862224463622,
+        421.95687159343527
+       ],
+       "placement": "b",
+       "F": [],
+       "conditions": [],
+       "delta_min": -4.440892098500626e-16,
+       "delta_top": -4.440892098500626e-16,
+       "interaction": false,
+       "held": false,
+       "admitted": false,
+       "why": "own return"
+      },
+      {
+       "eps": 0.4,
+       "tau_hi": 741.7002090097744,
+       "t0": 1.0000000000000002,
+       "d_k": 4.109301132821451,
+       "nondeg": true,
+       "floor": true,
+       "parents": [
+        "y"
+       ],
+       "P_e": 0.49999999999995126,
+       "mass_pir": 0.49999999999995126,
+       "TV_empty": 2.0469737016526324e-16,
+       "dlaw_max": 0.3918198099564494,
+       "dlaw_top": 0.1298311657254706,
+       "own_return": false,
+       "band": [
+        529.7858635784104,
+        741.7002090097744
+       ],
+       "placement": "b",
+       "F": [],
+       "conditions": [],
+       "delta_min": -1.6653345369377348e-15,
+       "delta_top": -1.6653345369377348e-15,
+       "interaction": false,
+       "held": false,
+       "admitted": false,
+       "why": "own return"
+      }
+     ],
+     "x+y+t": [
+      {
+       "eps": 0.02,
+       "tau_hi": 18.11003540013375,
+       "t0": 1.0000000000000016,
+       "d_k": 6.134031523971554,
+       "nondeg": true,
+       "floor": true,
+       "parents": [],
+       "P_e": 0.49999999999998723,
+       "mass_pir": 0.49999999999998723,
+       "TV_empty": 0.0,
+       "dlaw_max": 0.0,
+       "dlaw_top": 0.0,
+       "own_return": true,
+       "band": [
+        1.0000000000000016,
+        18.11003540013375
+       ],
+       "placement": "a",
+       "F": [],
+       "conditions": [],
+       "delta_min": 0.0,
+       "delta_top": 0.0,
+       "interaction": false,
+       "held": false,
+       "admitted": false,
+       "why": "interaction"
+      },
+      {
+       "eps": 0.05,
+       "tau_hi": 47.88114710513129,
+       "t0": 1.0000000000000016,
+       "d_k": 6.134031523971554,
+       "nondeg": true,
+       "floor": true,
+       "parents": [],
+       "P_e": 0.49999999999998723,
+       "mass_pir": 0.49999999999998723,
+       "TV_empty": 0.0,
+       "dlaw_max": 0.0,
+       "dlaw_top": 0.0,
+       "own_return": true,
+       "band": [
+        1.0000000000000016,
+        47.88114710513129
+       ],
+       "placement": "a",
+       "F": [],
+       "conditions": [],
+       "delta_min": -7.105427357601002e-15,
+       "delta_top": 0.0,
+       "interaction": false,
+       "held": false,
+       "admitted": false,
+       "why": "interaction"
+      },
+      {
+       "eps": 0.1,
+       "tau_hi": 102.2135341768047,
+       "t0": 1.0000000000000016,
+       "d_k": 6.134031523971554,
+       "nondeg": true,
+       "floor": true,
+       "parents": [],
+       "P_e": 0.49999999999998723,
+       "mass_pir": 0.49999999999998723,
+       "TV_empty": 0.0,
+       "dlaw_max": 0.0,
+       "dlaw_top": 0.0,
+       "own_return": true,
+       "band": [
+        1.0000000000000016,
+        102.2135341768047
+       ],
+       "placement": "a",
+       "F": [],
+       "conditions": [],
+       "delta_min": -2.220446049250313e-15,
+       "delta_top": 0.0,
+       "interaction": false,
+       "held": false,
+       "admitted": false,
+       "why": "interaction"
+      },
+      {
+       "eps": 0.2,
+       "tau_hi": 234.91900934916256,
+       "t0": 1.0000000000000016,
+       "d_k": 6.134031523971554,
+       "nondeg": true,
+       "floor": true,
+       "parents": [],
+       "P_e": 0.49999999999998723,
+       "mass_pir": 0.49999999999998723,
+       "TV_empty": 0.0,
+       "dlaw_max": 0.0,
+       "dlaw_top": 0.0,
+       "own_return": true,
+       "band": [
+        1.0000000000000016,
+        234.91900934916256
+       ],
+       "placement": "a",
+       "F": [],
+       "conditions": [],
+       "delta_min": -6.661338147750939e-16,
+       "delta_top": 0.0,
+       "interaction": false,
+       "held": false,
+       "admitted": false,
+       "why": "interaction"
+      },
+      {
+       "eps": 0.3,
+       "tau_hi": 421.95687159343527,
+       "t0": 1.0000000000000016,
+       "d_k": 6.134031523971554,
+       "nondeg": true,
+       "floor": true,
+       "parents": [],
+       "P_e": 0.49999999999998723,
+       "mass_pir": 0.49999999999998723,
+       "TV_empty": 0.0,
+       "dlaw_max": 0.0,
+       "dlaw_top": 0.0,
+       "own_return": true,
+       "band": [
+        1.0000000000000016,
+        421.95687159343527
+       ],
+       "placement": "a",
+       "F": [],
+       "conditions": [],
+       "delta_min": -6.661338147750939e-16,
+       "delta_top": -4.440892098500626e-16,
+       "interaction": false,
+       "held": false,
+       "admitted": false,
+       "why": "interaction"
+      },
+      {
+       "eps": 0.4,
+       "tau_hi": 741.7002090097744,
+       "t0": 1.0000000000000016,
+       "d_k": 6.134031523971554,
+       "nondeg": true,
+       "floor": true,
+       "parents": [],
+       "P_e": 0.49999999999998723,
+       "mass_pir": 0.49999999999998723,
+       "TV_empty": 0.0,
+       "dlaw_max": 0.0,
+       "dlaw_top": 0.0,
+       "own_return": true,
+       "band": [
+        1.0000000000000016,
+        741.7002090097744
+       ],
+       "placement": "a",
+       "F": [],
+       "conditions": [],
+       "delta_min": -2.220446049250313e-15,
+       "delta_top": -2.220446049250313e-15,
+       "interaction": false,
+       "held": false,
+       "admitted": false,
+       "why": "interaction"
+      }
+     ]
+    },
+    "selected": {
+     "0.02": [
+      "x+y"
+     ],
+     "0.05": [
+      "x+y"
+     ],
+     "0.1": [
+      "x+y"
+     ],
+     "0.2": [
+      "x+y"
+     ],
+     "0.3": [
+      "x+y"
+     ],
+     "0.4": []
+    }
+   },
+   "0.001": {
+    "mass": [
+     0.4999999999985049,
+     0.500000000001495
+    ],
+    "rows": {
+     "x": [
+      {
+       "eps": 0.02,
+       "tau_hi": 187.10963697600178,
+       "t0": 0.4999998266202293,
+       "d_k": 7.091576404838816,
+       "nondeg": true,
+       "floor": true,
+       "parents": [
+        "y"
+       ],
+       "P_e": 0.499999999999997,
+       "mass_pir": 0.4999999999999987,
+       "TV_empty": 3.390191773144924e-15,
+       "dlaw_max": 0.4007466406528186,
+       "dlaw_top": 0.3949452868746368,
+       "own_return": false,
+       "band": [
+        88.16366368669914,
+        187.10963697600178
+       ],
+       "placement": "b",
+       "F": [],
+       "conditions": [],
+       "held": false,
+       "admitted": false,
+       "why": "own return"
+      },
+      {
+       "eps": 0.05,
+       "tau_hi": 484.0701784050684,
+       "t0": 0.4999998266202293,
+       "d_k": 7.091576404838816,
+       "nondeg": true,
+       "floor": true,
+       "parents": [
+        "y"
+       ],
+       "P_e": 0.499999999999997,
+       "mass_pir": 0.4999999999999987,
+       "TV_empty": 3.390191773144924e-15,
+       "dlaw_max": 0.4007466335172296,
+       "dlaw_top": 0.37965597124848527,
+       "own_return": false,
+       "band": [
+        191.56300717399364,
+        484.0701784050684
+       ],
+       "placement": "b",
+       "F": [],
+       "conditions": [],
+       "held": false,
+       "admitted": false,
+       "why": "own return"
+      },
+      {
+       "eps": 0.1,
+       "tau_hi": 1026.0242458842138,
+       "t0": 0.4999998266202293,
+       "d_k": 7.091576404838816,
+       "nondeg": true,
+       "floor": true,
+       "parents": [
+        "y"
+       ],
+       "P_e": 0.499999999999997,
+       "mass_pir": 0.4999999999999987,
+       "TV_empty": 3.390191773144924e-15,
+       "dlaw_max": 0.40074649306910715,
+       "dlaw_top": 0.3523281824369846,
+       "own_return": false,
+       "band": [
+        435.1344390719196,
+        1026.0242458842138
+       ],
+       "placement": "b",
+       "F": [],
+       "conditions": [],
+       "held": false,
+       "admitted": false,
+       "why": "own return"
+      },
+      {
+       "eps": 0.2,
+       "tau_hi": 2349.7332879986106,
+       "t0": 0.4999998266202293,
+       "d_k": 7.091576404838816,
+       "nondeg": true,
+       "floor": true,
+       "parents": [
+        "y"
+       ],
+       "P_e": 0.499999999999997,
+       "mass_pir": 0.4999999999999987,
+       "TV_empty": 3.390191773144924e-15,
+       "dlaw_max": 0.40074132538221097,
+       "dlaw_top": 0.29134168021023377,
+       "own_return": false,
+       "band": [
+        1133.1661304005645,
+        2349.7332879986106
+       ],
+       "placement": "b",
+       "F": [],
+       "conditions": [],
+       "held": false,
+       "admitted": false,
+       "why": "own return"
+      },
+      {
+       "eps": 0.3,
+       "tau_hi": 4215.3963975920215,
+       "t0": 0.4999998266202293,
+       "d_k": 7.091576404838816,
+       "nondeg": true,
+       "floor": true,
+       "parents": [
+        "y"
+       ],
+       "P_e": 0.499999999999997,
+       "mass_pir": 0.4999999999999987,
+       "TV_empty": 3.390191773144924e-15,
+       "dlaw_max": 0.40072853614646675,
+       "dlaw_top": 0.21923011999280673,
+       "own_return": false,
+       "band": [
+        2494.3173950248647,
+        4215.3963975920215
+       ],
+       "placement": "b",
+       "F": [],
+       "conditions": [],
+       "held": false,
+       "admitted": false,
+       "why": "own return"
+      },
+      {
+       "eps": 0.4,
+       "tau_hi": 7404.768549280974,
+       "t0": 0.4999998266202293,
+       "d_k": 7.091576404838816,
+       "nondeg": true,
+       "floor": true,
+       "parents": [
+        "y"
+       ],
+       "P_e": 0.499999999999997,
+       "mass_pir": 0.4999999999999987,
+       "TV_empty": 3.390191773144924e-15,
+       "dlaw_max": 0.4007370198505784,
+       "dlaw_top": 0.12948383114232076,
+       "own_return": false,
+       "band": [
+        5289.120392343553,
+        7404.768549280974
+       ],
+       "placement": "b",
+       "F": [],
+       "conditions": [],
+       "held": false,
+       "admitted": false,
+       "why": "own return"
+      }
+     ],
+     "x+y": [
+      {
+       "eps": 0.02,
+       "tau_hi": 187.10963697600178,
+       "t0": 0.5538498194352899,
+       "d_k": 8.434592029448348,
+       "nondeg": true,
+       "floor": true,
+       "parents": [],
+       "P_e": 0.49999999999850486,
+       "mass_pir": 0.4999999999985049,
+       "TV_empty": 0.0,
+       "dlaw_max": 0.0,
+       "dlaw_top": 0.0,
+       "own_return": true,
+       "band": [
+        0.5538498194352899,
+        187.10963697600178
+       ],
+       "placement": "a",
+       "F": [],
+       "conditions": [],
+       "delta_min": 1.6630161936388719,
+       "delta_top": 2.232818865733826,
+       "interaction": true,
+       "held": false,
+       "admitted": true,
+       "why": "admitted"
+      },
+      {
+       "eps": 0.05,
+       "tau_hi": 484.0701784050684,
+       "t0": 0.5538498194352899,
+       "d_k": 8.434592029448348,
+       "nondeg": true,
+       "floor": true,
+       "parents": [],
+       "P_e": 0.49999999999850486,
+       "mass_pir": 0.4999999999985049,
+       "TV_empty": 0.0,
+       "dlaw_max": 0.0,
+       "dlaw_top": 0.0,
+       "own_return": true,
+       "band": [
+        0.5538498194352899,
+        484.0701784050684
+       ],
+       "placement": "a",
+       "F": [],
+       "conditions": [],
+       "delta_min": 1.6630161936388719,
+       "delta_top": 1.947571500407494,
+       "interaction": true,
+       "held": false,
+       "admitted": true,
+       "why": "admitted"
+      },
+      {
+       "eps": 0.1,
+       "tau_hi": 1026.0242458842138,
+       "t0": 0.5538498194352899,
+       "d_k": 8.434592029448348,
+       "nondeg": true,
+       "floor": true,
+       "parents": [],
+       "P_e": 0.49999999999850486,
+       "mass_pir": 0.4999999999985049,
+       "TV_empty": 0.0,
+       "dlaw_max": 0.0,
+       "dlaw_top": 0.0,
+       "own_return": true,
+       "band": [
+        0.5538498194352899,
+        1026.0242458842138
+       ],
+       "placement": "a",
+       "F": [],
+       "conditions": [],
+       "delta_min": 1.528994319178547,
+       "delta_top": 1.528994319178547,
+       "interaction": true,
+       "held": false,
+       "admitted": true,
+       "why": "admitted"
+      },
+      {
+       "eps": 0.2,
+       "tau_hi": 2349.7332879986106,
+       "t0": 0.5538498194352899,
+       "d_k": 8.434592029448348,
+       "nondeg": true,
+       "floor": true,
+       "parents": [],
+       "P_e": 0.49999999999850486,
+       "mass_pir": 0.4999999999985049,
+       "TV_empty": 0.0,
+       "dlaw_max": 0.0,
+       "dlaw_top": 0.0,
+       "own_return": true,
+       "band": [
+        0.5538498194352899,
+        2349.7332879986106
+       ],
+       "placement": "a",
+       "F": [],
+       "conditions": [],
+       "delta_min": 0.9134442319352618,
+       "delta_top": 0.9134442319352618,
+       "interaction": true,
+       "held": false,
+       "admitted": true,
+       "why": "admitted"
+      },
+      {
+       "eps": 0.3,
+       "tau_hi": 4215.3963975920215,
+       "t0": 0.5538498194352899,
+       "d_k": 8.434592029448348,
+       "nondeg": true,
+       "floor": true,
+       "parents": [],
+       "P_e": 0.49999999999850486,
+       "mass_pir": 0.4999999999985049,
+       "TV_empty": 0.0,
+       "dlaw_max": 0.0,
+       "dlaw_top": 0.0,
+       "own_return": true,
+       "band": [
+        0.5538498194352899,
+        4215.3963975920215
+       ],
+       "placement": "a",
+       "F": [],
+       "conditions": [],
+       "delta_min": 0.5107985867186922,
+       "delta_top": 0.5107985867186922,
+       "interaction": true,
+       "held": false,
+       "admitted": true,
+       "why": "admitted"
+      },
+      {
+       "eps": 0.4,
+       "tau_hi": 7404.768549280974,
+       "t0": 0.5538498194352899,
+       "d_k": 8.434592029448348,
+       "nondeg": true,
+       "floor": true,
+       "parents": [],
+       "P_e": 0.49999999999850486,
+       "mass_pir": 0.4999999999985049,
+       "TV_empty": 0.0,
+       "dlaw_max": 0.0,
+       "dlaw_top": 0.0,
+       "own_return": true,
+       "band": [
+        0.5538498194352899,
+        7404.768549280974
+       ],
+       "placement": "a",
+       "F": [],
+       "conditions": [],
+       "delta_min": 0.2231435418586203,
+       "delta_top": 0.2231435418586203,
+       "interaction": false,
+       "held": false,
+       "admitted": false,
+       "why": "interaction"
+      }
+     ],
+     "x+t": [
+      {
+       "eps": 0.02,
+       "tau_hi": 187.10963697600178,
+       "t0": 1.0,
+       "d_k": 6.398429224278814,
+       "nondeg": true,
+       "floor": true,
+       "parents": [
+        "y"
+       ],
+       "P_e": 0.499999999999997,
+       "mass_pir": 0.4999999999999987,
+       "TV_empty": 3.390191773144924e-15,
+       "dlaw_max": 0.4007466406528186,
+       "dlaw_top": 0.3949452868746368,
+       "own_return": false,
+       "band": [
+        88.16366368669914,
+        187.10963697600178
+       ],
+       "placement": "b",
+       "F": [],
+       "conditions": [],
+       "delta_min": 0.0,
+       "delta_top": 0.0,
+       "interaction": false,
+       "held": false,
+       "admitted": false,
+       "why": "own return"
+      },
+      {
+       "eps": 0.05,
+       "tau_hi": 484.0701784050684,
+       "t0": 1.0,
+       "d_k": 6.398429224278814,
+       "nondeg": true,
+       "floor": true,
+       "parents": [
+        "y"
+       ],
+       "P_e": 0.499999999999997,
+       "mass_pir": 0.4999999999999987,
+       "TV_empty": 3.390191773144924e-15,
+       "dlaw_max": 0.4007466335172296,
+       "dlaw_top": 0.37965597124848527,
+       "own_return": false,
+       "band": [
+        191.56300717399364,
+        484.0701784050684
+       ],
+       "placement": "b",
+       "F": [],
+       "conditions": [],
+       "delta_min": 0.0,
+       "delta_top": 0.0,
+       "interaction": false,
+       "held": false,
+       "admitted": false,
+       "why": "own return"
+      },
+      {
+       "eps": 0.1,
+       "tau_hi": 1026.0242458842138,
+       "t0": 1.0,
+       "d_k": 6.398429224278814,
+       "nondeg": true,
+       "floor": true,
+       "parents": [
+        "y"
+       ],
+       "P_e": 0.499999999999997,
+       "mass_pir": 0.4999999999999987,
+       "TV_empty": 3.390191773144924e-15,
+       "dlaw_max": 0.40074649306910715,
+       "dlaw_top": 0.3523281824369846,
+       "own_return": false,
+       "band": [
+        435.1344390719196,
+        1026.0242458842138
+       ],
+       "placement": "b",
+       "F": [],
+       "conditions": [],
+       "delta_min": 0.0,
+       "delta_top": 0.0,
+       "interaction": false,
+       "held": false,
+       "admitted": false,
+       "why": "own return"
+      },
+      {
+       "eps": 0.2,
+       "tau_hi": 2349.7332879986106,
+       "t0": 1.0,
+       "d_k": 6.398429224278814,
+       "nondeg": true,
+       "floor": true,
+       "parents": [
+        "y"
+       ],
+       "P_e": 0.499999999999997,
+       "mass_pir": 0.4999999999999987,
+       "TV_empty": 3.390191773144924e-15,
+       "dlaw_max": 0.40074132538221097,
+       "dlaw_top": 0.29134168021023377,
+       "own_return": false,
+       "band": [
+        1133.1661304005645,
+        2349.7332879986106
+       ],
+       "placement": "b",
+       "F": [],
+       "conditions": [],
+       "delta_min": 0.0,
+       "delta_top": 0.0,
+       "interaction": false,
+       "held": false,
+       "admitted": false,
+       "why": "own return"
+      },
+      {
+       "eps": 0.3,
+       "tau_hi": 4215.3963975920215,
+       "t0": 1.0,
+       "d_k": 6.398429224278814,
+       "nondeg": true,
+       "floor": true,
+       "parents": [
+        "y"
+       ],
+       "P_e": 0.499999999999997,
+       "mass_pir": 0.4999999999999987,
+       "TV_empty": 3.390191773144924e-15,
+       "dlaw_max": 0.40072853614646675,
+       "dlaw_top": 0.21923011999280673,
+       "own_return": false,
+       "band": [
+        2494.3173950248647,
+        4215.3963975920215
+       ],
+       "placement": "b",
+       "F": [],
+       "conditions": [],
+       "delta_min": 0.0,
+       "delta_top": 0.0,
+       "interaction": false,
+       "held": false,
+       "admitted": false,
+       "why": "own return"
+      },
+      {
+       "eps": 0.4,
+       "tau_hi": 7404.768549280974,
+       "t0": 1.0,
+       "d_k": 6.398429224278814,
+       "nondeg": true,
+       "floor": true,
+       "parents": [
+        "y"
+       ],
+       "P_e": 0.499999999999997,
+       "mass_pir": 0.4999999999999987,
+       "TV_empty": 3.390191773144924e-15,
+       "dlaw_max": 0.4007370198505784,
+       "dlaw_top": 0.12948383114232098,
+       "own_return": false,
+       "band": [
+        5289.120392343553,
+        7404.768549280974
+       ],
+       "placement": "b",
+       "F": [],
+       "conditions": [],
+       "delta_min": 0.0,
+       "delta_top": 0.0,
+       "interaction": false,
+       "held": false,
+       "admitted": false,
+       "why": "own return"
+      }
+     ],
+     "x+y+t": [
+      {
+       "eps": 0.02,
+       "tau_hi": 187.10963697600178,
+       "t0": 1.0000000000000029,
+       "d_k": 8.434092279343055,
+       "nondeg": true,
+       "floor": true,
+       "parents": [],
+       "P_e": 0.49999999999850486,
+       "mass_pir": 0.4999999999985049,
+       "TV_empty": 0.0,
+       "dlaw_max": 0.0,
+       "dlaw_top": 0.0,
+       "own_return": true,
+       "band": [
+        1.0000000000000029,
+        187.10963697600178
+       ],
+       "placement": "a",
+       "F": [],
+       "conditions": [],
+       "delta_min": 0.0,
+       "delta_top": 0.0,
+       "interaction": false,
+       "held": false,
+       "admitted": false,
+       "why": "interaction"
+      },
+      {
+       "eps": 0.05,
+       "tau_hi": 484.0701784050684,
+       "t0": 1.0000000000000029,
+       "d_k": 8.434092279343055,
+       "nondeg": true,
+       "floor": true,
+       "parents": [],
+       "P_e": 0.49999999999850486,
+       "mass_pir": 0.4999999999985049,
+       "TV_empty": 0.0,
+       "dlaw_max": 0.0,
+       "dlaw_top": 0.0,
+       "own_return": true,
+       "band": [
+        1.0000000000000029,
+        484.0701784050684
+       ],
+       "placement": "a",
+       "F": [],
+       "conditions": [],
+       "delta_min": 0.0,
+       "delta_top": 0.0,
+       "interaction": false,
+       "held": false,
+       "admitted": false,
+       "why": "interaction"
+      },
+      {
+       "eps": 0.1,
+       "tau_hi": 1026.0242458842138,
+       "t0": 1.0000000000000029,
+       "d_k": 8.434092279343055,
+       "nondeg": true,
+       "floor": true,
+       "parents": [],
+       "P_e": 0.49999999999850486,
+       "mass_pir": 0.4999999999985049,
+       "TV_empty": 0.0,
+       "dlaw_max": 0.0,
+       "dlaw_top": 0.0,
+       "own_return": true,
+       "band": [
+        1.0000000000000029,
+        1026.0242458842138
+       ],
+       "placement": "a",
+       "F": [],
+       "conditions": [],
+       "delta_min": 0.0,
+       "delta_top": 0.0,
+       "interaction": false,
+       "held": false,
+       "admitted": false,
+       "why": "interaction"
+      },
+      {
+       "eps": 0.2,
+       "tau_hi": 2349.7332879986106,
+       "t0": 1.0000000000000029,
+       "d_k": 8.434092279343055,
+       "nondeg": true,
+       "floor": true,
+       "parents": [],
+       "P_e": 0.49999999999850486,
+       "mass_pir": 0.4999999999985049,
+       "TV_empty": 0.0,
+       "dlaw_max": 0.0,
+       "dlaw_top": 0.0,
+       "own_return": true,
+       "band": [
+        1.0000000000000029,
+        2349.7332879986106
+       ],
+       "placement": "a",
+       "F": [],
+       "conditions": [],
+       "delta_min": 0.0,
+       "delta_top": 0.0,
+       "interaction": false,
+       "held": false,
+       "admitted": false,
+       "why": "interaction"
+      },
+      {
+       "eps": 0.3,
+       "tau_hi": 4215.3963975920215,
+       "t0": 1.0000000000000029,
+       "d_k": 8.434092279343055,
+       "nondeg": true,
+       "floor": true,
+       "parents": [],
+       "P_e": 0.49999999999850486,
+       "mass_pir": 0.4999999999985049,
+       "TV_empty": 0.0,
+       "dlaw_max": 0.0,
+       "dlaw_top": 0.0,
+       "own_return": true,
+       "band": [
+        1.0000000000000029,
+        4215.3963975920215
+       ],
+       "placement": "a",
+       "F": [],
+       "conditions": [],
+       "delta_min": 0.0,
+       "delta_top": 0.0,
+       "interaction": false,
+       "held": false,
+       "admitted": false,
+       "why": "interaction"
+      },
+      {
+       "eps": 0.4,
+       "tau_hi": 7404.768549280974,
+       "t0": 1.0000000000000029,
+       "d_k": 8.434092279343055,
+       "nondeg": true,
+       "floor": true,
+       "parents": [],
+       "P_e": 0.49999999999850486,
+       "mass_pir": 0.4999999999985049,
+       "TV_empty": 0.0,
+       "dlaw_max": 0.0,
+       "dlaw_top": 0.0,
+       "own_return": true,
+       "band": [
+        1.0000000000000029,
+        7404.768549280974
+       ],
+       "placement": "a",
+       "F": [],
+       "conditions": [],
+       "delta_min": 0.0,
+       "delta_top": 0.0,
+       "interaction": false,
+       "held": false,
+       "admitted": false,
+       "why": "interaction"
+      }
+     ]
+    },
+    "selected": {
+     "0.02": [
+      "x+y"
+     ],
+     "0.05": [
+      "x+y"
+     ],
+     "0.1": [
+      "x+y"
+     ],
+     "0.2": [
+      "x+y"
+     ],
+     "0.3": [
+      "x+y"
+     ],
+     "0.4": []
+    }
+   },
+   "0.0001": {
+    "mass": [
+     0.49999999999370054,
+     0.5000000000062995
+    ],
+    "rows": {
+     "x": [
+      {
+       "eps": 0.02,
+       "tau_hi": 1877.139862491678,
+       "t0": 0.49999999826412034,
+       "d_k": 9.392811924454179,
+       "nondeg": true,
+       "floor": true,
+       "parents": [
+        "y"
+       ],
+       "P_e": 0.49999999999358824,
+       "mass_pir": 0.4999999999935882,
+       "TV_empty": 2.8829782799336817e-15,
+       "dlaw_max": 0.4039307246033932,
+       "dlaw_top": 0.39530632481537165,
+       "own_return": false,
+       "band": [
+        697.3942964310021,
+        1877.139862491678
+       ],
+       "placement": "b",
+       "F": [],
+       "conditions": [],
+       "held": false,
+       "admitted": false,
+       "why": "own return"
+      },
+      {
+       "eps": 0.05,
+       "tau_hi": 4845.995174327741,
+       "t0": 0.49999999826412034,
+       "d_k": 9.392811924454179,
+       "nondeg": true,
+       "floor": true,
+       "parents": [
+        "y"
+       ],
+       "P_e": 0.49999999999358824,
+       "mass_pir": 0.4999999999935882,
+       "TV_empty": 2.8829782799336817e-15,
+       "dlaw_max": 0.4039305673536795,
+       "dlaw_top": 0.3796982859190581,
+       "own_return": false,
+       "band": [
+        1826.4046152574376,
+        4845.995174327741
+       ],
+       "placement": "b",
+       "F": [],
+       "conditions": [],
+       "held": false,
+       "admitted": false,
+       "why": "own return"
+      },
+      {
+       "eps": 0.1,
+       "tau_hi": 10264.166908973113,
+       "t0": 0.49999999826412034,
+       "d_k": 9.392811924454179,
+       "nondeg": true,
+       "floor": true,
+       "parents": [
+        "y"
+       ],
+       "P_e": 0.49999999999358824,
+       "mass_pir": 0.4999999999935882,
+       "TV_empty": 2.8829782799336817e-15,
+       "dlaw_max": 0.4039306272513983,
+       "dlaw_top": 0.35227503049938647,
+       "own_return": false,
+       "band": [
+        4353.008740673164,
+        10264.166908973113
+       ],
+       "placement": "b",
+       "F": [],
+       "conditions": [],
+       "held": false,
+       "admitted": false,
+       "why": "own return"
+      },
+      {
+       "eps": 0.2,
+       "tau_hi": 23497.913728455052,
+       "t0": 0.49999999826412034,
+       "d_k": 9.392811924454179,
+       "nondeg": true,
+       "floor": true,
+       "parents": [
+        "y"
+       ],
+       "P_e": 0.49999999999358824,
+       "mass_pir": 0.4999999999935882,
+       "TV_empty": 2.8829782799336817e-15,
+       "dlaw_max": 0.40393072396303964,
+       "dlaw_top": 0.291263159617533,
+       "own_return": false,
+       "band": [
+        11331.941419972538,
+        23497.913728455052
+       ],
+       "placement": "b",
+       "F": [],
+       "conditions": [],
+       "held": false,
+       "admitted": false,
+       "why": "own return"
+      },
+      {
+       "eps": 0.3,
+       "tau_hi": 42149.83228427883,
+       "t0": 0.49999999826412034,
+       "d_k": 9.392811924454179,
+       "nondeg": true,
+       "floor": true,
+       "parents": [
+        "y"
+       ],
+       "P_e": 0.49999999999358824,
+       "mass_pir": 0.4999999999935882,
+       "TV_empty": 2.8829782799336817e-15,
+       "dlaw_max": 0.403925586350085,
+       "dlaw_top": 0.21916642144448029,
+       "own_return": false,
+       "band": [
+        24940.729162295163,
+        42149.83228427883
+       ],
+       "placement": "b",
+       "F": [],
+       "conditions": [],
+       "held": false,
+       "admitted": false,
+       "why": "own return"
+      },
+      {
+       "eps": 0.4,
+       "tau_hi": 74035.49765360005,
+       "t0": 0.49999999826412034,
+       "d_k": 9.392811924454179,
+       "nondeg": true,
+       "floor": true,
+       "parents": [
+        "y"
+       ],
+       "P_e": 0.49999999999358824,
+       "mass_pir": 0.4999999999935882,
+       "TV_empty": 2.8829782799336817e-15,
+       "dlaw_max": 0.4039157717748356,
+       "dlaw_top": 0.12944895744231588,
+       "own_return": false,
+       "band": [
+        52882.49832400004,
+        74035.49765360005
+       ],
+       "placement": "b",
+       "F": [],
+       "conditions": [],
+       "held": false,
+       "admitted": false,
+       "why": "own return"
+      }
+     ],
+     "x+y": [
+      {
+       "eps": 0.02,
+       "tau_hi": 1877.139862491678,
+       "t0": 0.5533335328030569,
+       "d_k": 10.73647474458422,
+       "nondeg": true,
+       "floor": true,
+       "parents": [],
+       "P_e": 0.4999999999937005,
+       "mass_pir": 0.49999999999370054,
+       "TV_empty": 0.0,
+       "dlaw_max": 0.0,
+       "dlaw_top": 0.0,
+       "own_return": true,
+       "band": [
+        0.5533335328030569,
+        1877.139862491678
+       ],
+       "placement": "a",
+       "F": [],
+       "conditions": [],
+       "delta_min": 1.6636398752906754,
+       "delta_top": 2.2366974766327816,
+       "interaction": true,
+       "held": false,
+       "admitted": true,
+       "why": "admitted"
+      },
+      {
+       "eps": 0.05,
+       "tau_hi": 4845.995174327741,
+       "t0": 0.5533335328030569,
+       "d_k": 10.73647474458422,
+       "nondeg": true,
+       "floor": true,
+       "parents": [],
+       "P_e": 0.4999999999937005,
+       "mass_pir": 0.49999999999370054,
+       "TV_empty": 0.0,
+       "dlaw_max": 0.0,
+       "dlaw_top": 0.0,
+       "own_return": true,
+       "band": [
+        0.5533335328030569,
+        4845.995174327741
+       ],
+       "placement": "a",
+       "F": [],
+       "conditions": [],
+       "delta_min": 1.6636398752906754,
+       "delta_top": 1.9490198622355117,
+       "interaction": true,
+       "held": false,
+       "admitted": true,
+       "why": "admitted"
+      },
+      {
+       "eps": 0.1,
+       "tau_hi": 10264.166908973113,
+       "t0": 0.5533335328030569,
+       "d_k": 10.73647474458422,
+       "nondeg": true,
+       "floor": true,
+       "parents": [],
+       "P_e": 0.4999999999937005,
+       "mass_pir": 0.49999999999370054,
+       "TV_empty": 0.0,
+       "dlaw_max": 0.0,
+       "dlaw_top": 0.0,
+       "own_return": true,
+       "band": [
+        0.5533335328030569,
+        10264.166908973113
+       ],
+       "placement": "a",
+       "F": [],
+       "conditions": [],
+       "delta_min": 1.5294452397427498,
+       "delta_top": 1.5294452397427498,
+       "interaction": true,
+       "held": false,
+       "admitted": true,
+       "why": "admitted"
+      },
+      {
+       "eps": 0.2,
+       "tau_hi": 23497.913728455052,
+       "t0": 0.5533335328030569,
+       "d_k": 10.73647474458422,
+       "nondeg": true,
+       "floor": true,
+       "parents": [],
+       "P_e": 0.4999999999937005,
+       "mass_pir": 0.49999999999370054,
+       "TV_empty": 0.0,
+       "dlaw_max": 0.0,
+       "dlaw_top": 0.0,
+       "own_return": true,
+       "band": [
+        0.5533335328030569,
+        23497.913728455052
+       ],
+       "placement": "a",
+       "F": [],
+       "conditions": [],
+       "delta_min": 0.9134733416681529,
+       "delta_top": 0.9134733416681529,
+       "interaction": true,
+       "held": false,
+       "admitted": true,
+       "why": "admitted"
+      },
+      {
+       "eps": 0.3,
+       "tau_hi": 42149.83228427883,
+       "t0": 0.5533335328030569,
+       "d_k": 10.73647474458422,
+       "nondeg": true,
+       "floor": true,
+       "parents": [],
+       "P_e": 0.4999999999937005,
+       "mass_pir": 0.49999999999370054,
+       "TV_empty": 0.0,
+       "dlaw_max": 0.0,
+       "dlaw_top": 0.0,
+       "own_return": true,
+       "band": [
+        0.5533335328030569,
+        42149.83228427883
+       ],
+       "placement": "a",
+       "F": [],
+       "conditions": [],
+       "delta_min": 0.5107990457809033,
+       "delta_top": 0.5107990457809033,
+       "interaction": true,
+       "held": false,
+       "admitted": true,
+       "why": "admitted"
+      },
+      {
+       "eps": 0.4,
+       "tau_hi": 74035.49765360005,
+       "t0": 0.5533335328030569,
+       "d_k": 10.73647474458422,
+       "nondeg": true,
+       "floor": true,
+       "parents": [],
+       "P_e": 0.4999999999937005,
+       "mass_pir": 0.49999999999370054,
+       "TV_empty": 0.0,
+       "dlaw_max": 0.0,
+       "dlaw_top": 0.0,
+       "own_return": true,
+       "band": [
+        0.5533335328030569,
+        74035.49765360005
+       ],
+       "placement": "a",
+       "F": [],
+       "conditions": [],
+       "delta_min": 0.2231435421686937,
+       "delta_top": 0.2231435421686937,
+       "interaction": false,
+       "held": false,
+       "admitted": false,
+       "why": "interaction"
+      }
+     ],
+     "x+t": [
+      {
+       "eps": 0.02,
+       "tau_hi": 1877.139862491678,
+       "t0": 1.0000000000000007,
+       "d_k": 8.6996647438952,
+       "nondeg": true,
+       "floor": true,
+       "parents": [
+        "y"
+       ],
+       "P_e": 0.49999999999358824,
+       "mass_pir": 0.4999999999935882,
+       "TV_empty": 2.8829782799336817e-15,
+       "dlaw_max": 0.4039307094423288,
+       "dlaw_top": 0.39530632481537165,
+       "own_return": false,
+       "band": [
+        697.4097975676289,
+        1877.139862491678
+       ],
+       "placement": "b",
+       "F": [],
+       "conditions": [],
+       "delta_min": 0.0,
+       "delta_top": 0.0,
+       "interaction": false,
+       "held": false,
+       "admitted": false,
+       "why": "own return"
+      },
+      {
+       "eps": 0.05,
+       "tau_hi": 4845.995174327741,
+       "t0": 1.0000000000000007,
+       "d_k": 8.6996647438952,
+       "nondeg": true,
+       "floor": true,
+       "parents": [
+        "y"
+       ],
+       "P_e": 0.49999999999358824,
+       "mass_pir": 0.4999999999935882,
+       "TV_empty": 2.8829782799336817e-15,
+       "dlaw_max": 0.4039305673536795,
+       "dlaw_top": 0.3796982859190581,
+       "own_return": false,
+       "band": [
+        1826.4046152574376,
+        4845.995174327741
+       ],
+       "placement": "b",
+       "F": [],
+       "conditions": [],
+       "delta_min": 0.0,
+       "delta_top": 0.0,
+       "interaction": false,
+       "held": false,
+       "admitted": false,
+       "why": "own return"
+      },
+      {
+       "eps": 0.1,
+       "tau_hi": 10264.166908973113,
+       "t0": 1.0000000000000007,
+       "d_k": 8.6996647438952,
+       "nondeg": true,
+       "floor": true,
+       "parents": [
+        "y"
+       ],
+       "P_e": 0.49999999999358824,
+       "mass_pir": 0.4999999999935882,
+       "TV_empty": 2.8829782799336817e-15,
+       "dlaw_max": 0.4039306272513983,
+       "dlaw_top": 0.35227503049938647,
+       "own_return": false,
+       "band": [
+        4353.008740673164,
+        10264.166908973113
+       ],
+       "placement": "b",
+       "F": [],
+       "conditions": [],
+       "delta_min": 0.0,
+       "delta_top": 0.0,
+       "interaction": false,
+       "held": false,
+       "admitted": false,
+       "why": "own return"
+      },
+      {
+       "eps": 0.2,
+       "tau_hi": 23497.913728455052,
+       "t0": 1.0000000000000007,
+       "d_k": 8.6996647438952,
+       "nondeg": true,
+       "floor": true,
+       "parents": [
+        "y"
+       ],
+       "P_e": 0.49999999999358824,
+       "mass_pir": 0.4999999999935882,
+       "TV_empty": 2.8829782799336817e-15,
+       "dlaw_max": 0.40393072396303964,
+       "dlaw_top": 0.291263159617533,
+       "own_return": false,
+       "band": [
+        11331.941419972538,
+        23497.913728455052
+       ],
+       "placement": "b",
+       "F": [],
+       "conditions": [],
+       "delta_min": 0.0,
+       "delta_top": 0.0,
+       "interaction": false,
+       "held": false,
+       "admitted": false,
+       "why": "own return"
+      },
+      {
+       "eps": 0.3,
+       "tau_hi": 42149.83228427883,
+       "t0": 1.0000000000000007,
+       "d_k": 8.6996647438952,
+       "nondeg": true,
+       "floor": true,
+       "parents": [
+        "y"
+       ],
+       "P_e": 0.49999999999358824,
+       "mass_pir": 0.4999999999935882,
+       "TV_empty": 2.8829782799336817e-15,
+       "dlaw_max": 0.403925586350085,
+       "dlaw_top": 0.21916642144448029,
+       "own_return": false,
+       "band": [
+        24940.729162295163,
+        42149.83228427883
+       ],
+       "placement": "b",
+       "F": [],
+       "conditions": [],
+       "delta_min": 0.0,
+       "delta_top": 0.0,
+       "interaction": false,
+       "held": false,
+       "admitted": false,
+       "why": "own return"
+      },
+      {
+       "eps": 0.4,
+       "tau_hi": 74035.49765360005,
+       "t0": 1.0000000000000007,
+       "d_k": 8.6996647438952,
+       "nondeg": true,
+       "floor": true,
+       "parents": [
+        "y"
+       ],
+       "P_e": 0.49999999999358824,
+       "mass_pir": 0.4999999999935882,
+       "TV_empty": 2.8829782799336817e-15,
+       "dlaw_max": 0.4039157717748356,
+       "dlaw_top": 0.12944895744231588,
+       "own_return": false,
+       "band": [
+        52882.49832400004,
+        74035.49765360005
+       ],
+       "placement": "b",
+       "F": [],
+       "conditions": [],
+       "delta_min": -2.220446049250313e-16,
+       "delta_top": 5.551115123125783e-16,
+       "interaction": false,
+       "held": false,
+       "admitted": false,
+       "why": "own return"
+      }
+     ],
+     "x+y+t": [
+      {
+       "eps": 0.02,
+       "tau_hi": 1877.139862491678,
+       "t0": 1.000000000000001,
+       "d_k": 10.736424747067982,
+       "nondeg": true,
+       "floor": true,
+       "parents": [],
+       "P_e": 0.4999999999937005,
+       "mass_pir": 0.49999999999370054,
+       "TV_empty": 0.0,
+       "dlaw_max": 0.0,
+       "dlaw_top": 0.0,
+       "own_return": true,
+       "band": [
+        1.000000000000001,
+        1877.139862491678
+       ],
+       "placement": "a",
+       "F": [],
+       "conditions": [],
+       "delta_min": 0.0,
+       "delta_top": 0.0,
+       "interaction": false,
+       "held": false,
+       "admitted": false,
+       "why": "interaction"
+      },
+      {
+       "eps": 0.05,
+       "tau_hi": 4845.995174327741,
+       "t0": 1.000000000000001,
+       "d_k": 10.736424747067982,
+       "nondeg": true,
+       "floor": true,
+       "parents": [],
+       "P_e": 0.4999999999937005,
+       "mass_pir": 0.49999999999370054,
+       "TV_empty": 0.0,
+       "dlaw_max": 0.0,
+       "dlaw_top": 0.0,
+       "own_return": true,
+       "band": [
+        1.000000000000001,
+        4845.995174327741
+       ],
+       "placement": "a",
+       "F": [],
+       "conditions": [],
+       "delta_min": 0.0,
+       "delta_top": 0.0,
+       "interaction": false,
+       "held": false,
+       "admitted": false,
+       "why": "interaction"
+      },
+      {
+       "eps": 0.1,
+       "tau_hi": 10264.166908973113,
+       "t0": 1.000000000000001,
+       "d_k": 10.736424747067982,
+       "nondeg": true,
+       "floor": true,
+       "parents": [],
+       "P_e": 0.4999999999937005,
+       "mass_pir": 0.49999999999370054,
+       "TV_empty": 0.0,
+       "dlaw_max": 0.0,
+       "dlaw_top": 0.0,
+       "own_return": true,
+       "band": [
+        1.000000000000001,
+        10264.166908973113
+       ],
+       "placement": "a",
+       "F": [],
+       "conditions": [],
+       "delta_min": -1.3322676295501878e-15,
+       "delta_top": -1.3322676295501878e-15,
+       "interaction": false,
+       "held": false,
+       "admitted": false,
+       "why": "interaction"
+      },
+      {
+       "eps": 0.2,
+       "tau_hi": 23497.913728455052,
+       "t0": 1.000000000000001,
+       "d_k": 10.736424747067982,
+       "nondeg": true,
+       "floor": true,
+       "parents": [],
+       "P_e": 0.4999999999937005,
+       "mass_pir": 0.49999999999370054,
+       "TV_empty": 0.0,
+       "dlaw_max": 0.0,
+       "dlaw_top": 0.0,
+       "own_return": true,
+       "band": [
+        1.000000000000001,
+        23497.913728455052
+       ],
+       "placement": "a",
+       "F": [],
+       "conditions": [],
+       "delta_min": 0.0,
+       "delta_top": 0.0,
+       "interaction": false,
+       "held": false,
+       "admitted": false,
+       "why": "interaction"
+      },
+      {
+       "eps": 0.3,
+       "tau_hi": 42149.83228427883,
+       "t0": 1.000000000000001,
+       "d_k": 10.736424747067982,
+       "nondeg": true,
+       "floor": true,
+       "parents": [],
+       "P_e": 0.4999999999937005,
+       "mass_pir": 0.49999999999370054,
+       "TV_empty": 0.0,
+       "dlaw_max": 0.0,
+       "dlaw_top": 0.0,
+       "own_return": true,
+       "band": [
+        1.000000000000001,
+        42149.83228427883
+       ],
+       "placement": "a",
+       "F": [],
+       "conditions": [],
+       "delta_min": -7.771561172376096e-15,
+       "delta_top": 0.0,
+       "interaction": false,
+       "held": false,
+       "admitted": false,
+       "why": "interaction"
+      },
+      {
+       "eps": 0.4,
+       "tau_hi": 74035.49765360005,
+       "t0": 1.000000000000001,
+       "d_k": 10.736424747067982,
+       "nondeg": true,
+       "floor": true,
+       "parents": [],
+       "P_e": 0.4999999999937005,
+       "mass_pir": 0.49999999999370054,
+       "TV_empty": 0.0,
+       "dlaw_max": 0.0,
+       "dlaw_top": 0.0,
+       "own_return": true,
+       "band": [
+        1.000000000000001,
+        74035.49765360005
+       ],
+       "placement": "a",
+       "F": [],
+       "conditions": [],
+       "delta_min": -2.220446049250313e-16,
+       "delta_top": 3.3306690738754696e-16,
+       "interaction": false,
+       "held": false,
+       "admitted": false,
+       "why": "interaction"
+      }
+     ]
+    },
+    "selected": {
+     "0.02": [
+      "x+y"
+     ],
+     "0.05": [
+      "x+y"
+     ],
+     "0.1": [
+      "x+y"
+     ],
+     "0.2": [
+      "x+y"
+     ],
+     "0.3": [
+      "x+y"
+     ],
+     "0.4": []
+    }
+   }
+  }
+ }
+}

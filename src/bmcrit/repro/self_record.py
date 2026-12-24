@@ -11,9 +11,11 @@ herce()        Section 4.1 and Appendix E.2: the reanalysis of Herce Castanon et
 import os, math, time, json
 import numpy as np
 
+from . import rows_edges, rows_fidelity
 from .common import Claims, load_json, stored_units, selections
 from ..paths import outputs
 from .. import regress
+from . import rows_criterion_b
 
 EPS3 = [0.01, 0.05, 0.1]
 WORLD = {'both_reg': 'two copies of the rule', 'reg_rev': 'reversed second setter'}
@@ -123,6 +125,8 @@ def two_setters(log=print, quick=False):
                 all(x['why'] in ('tau_hi < t0', 'no candidate range', 'no placement at tau_hi') for r in both for x in rows[r])
             C.add('reversed setter: one-setter regions fail own return; two-setter regions have empty bands', 'Appendix B.7',
                   'as stated' if ok else 'differs', 'as stated', ok, 'stored')
+    from . import rows_self_record_rows as more; more.two_setters(C, quick)
+    rows_criterion_b.two_setters(C, quick)
     return C
 
 
@@ -132,6 +136,7 @@ def _r(rs): return ', '.join('{' + ', '.join({'Sg': 'Sigma', 'Sg2': 'Sigma2'}.ge
 def herce(log=print, quick=False):
     from ..herce import fetch, analysis
     C = Claims('self-record: Herce Castanon reanalysis')
+    from . import rows_self_record_rows as more; more.herce(C, quick)   # from the stored run: needs no data
     dest = fetch.default_dest(); src = None
     if fetch.verified(dest): src = 'OSF (cached in %s)' % os.path.relpath(dest)
     elif quick:                                          # the quick run uses no network
@@ -239,6 +244,8 @@ def regulator_conditions(log=print, quick=False):
         got = selections(U, list(sel))
         C.add('%s: selection' % arm.replace('design_', '').replace('noisy', 'noisy-only world').replace('clear', 'clear-only world'),
               'Appendix B.5', {str(k): v for k, v in got.items()}, {str(k): v for k, v in sel.items()}, got == sel, 'stored')
+    from . import rows_self_record_rows as more; more.regulator_conditions(C, quick)
+    rows_edges.need_bars(C, quick)
     return C
 
 
@@ -285,6 +292,9 @@ def ports(log=print, quick=False):
     C.add('every rule: least lower edge of a region holding the rule\'s variable', 'self-record Appendix C.4', float('%.6g' % lo), 'at least 210', lo >= 210, 'stored')
     C.add('every rule: largest band top of a region holding the rule\'s variable', 'self-record Appendix C.4', float('%.5g' % hi),
           'at most 121', hi <= 121, 'stored')
+    rows_fidelity.ports(C, quick)
+    from . import rows_self_record_rows as more; more.ports(C, quick)
+    rows_criterion_b.ports(C, quick)
     return C
 
 
@@ -330,6 +340,7 @@ def active_inference(log=print, quick=False):
         C.add('s = %s: posterior-belief distance at gamma = 0.5 / 1 / 2' % s0, 'Table F.2', ' / '.join('%.3f' % x for x in got), ' / '.join(post),
               [round(x, 3) for x in got] == [float(x) for x in post], 'stored')
         C.num('s = %s: posterior-belief ratio, gamma = 2 over 0.5' % s0, 'Table F.2', got[2] / got[0], ratio, 'stored')
+    from . import rows_self_record_rows as more; more.active_inference(C, quick)
     return C
 
 
@@ -382,4 +393,6 @@ def designs(log=print, quick=False):
     C.num('scale range assumed: the low end of the example data\'s fitted ranges (noise units)', 'Appendix E.2', min(rng), '5',
           'stored fit of the example data', tol=0.2)
     log('  designs (%.0f s)' % (time.time() - t))
+    from . import rows_self_record_rows as more; more.designs(C, quick)
+    rows_edges.similarity_band(C, quick)
     return C

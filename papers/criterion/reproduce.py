@@ -2,8 +2,9 @@
 import sys
 from bmcrit.check import main
 
-CHECKS = ['textbook', 'holders', 'designed', 'grain', 'toggle', 'two_objects', 'disjointness', 'regulator', 'two_setters',
-          'redundancy', 'ports', 'blankets', 'numerics', 'figures', 'clauses', 'settling', 'pcca', 'port_clocks']
+CHECKS = ['parameters', 'textbook', 'holders', 'designed', 'grain', 'toggle', 'two_objects', 'disjointness', 'regulator', 'two_setters',
+          'redundancy', 'ports', 'blankets', 'numerics', 'figures', 'clauses', 'settling', 'pcca', 'port_clocks',
+          'conserved']
 
 if __name__ == '__main__':
     args = sys.argv[1:]

@@ -10,9 +10,10 @@ value, and PASS, DIFF (a known difference, explained), SKIP or FAIL.
 Exit status 0 when no claim fails. SKIP marks a claim not checked in this run (the reason is printed)."""
 import sys, json, time, io, contextlib, inspect
 
-from .repro import criterion, self_record, models, account, supplements
+from .repro import parameters, criterion, self_record, models, account, supplements, rows_conserved
 
 SLICES = {
+    'parameters': ('Both papers: every declared model and method parameter', parameters.parameters),
     'textbook': ('Criterion paper, Table 4: textbook cases', criterion.textbook),
     'regulator': ('Criterion paper, Section 8.7 and Appendix E: the regulator among 64 regions', criterion.regulator),
     'two_setters': ('Self-record paper, Appendix B.7: two self-records on one gain', self_record.two_setters),
@@ -38,6 +39,7 @@ SLICES = {
     'settling': ('Criterion paper, Sections 8.7 and 10: the lower edge against measured settling', supplements.settling),
     'pcca': ('Criterion paper, Section 9: the two-group PCCA+ split', supplements.pcca),
     'port_clocks': ('Both papers: the published rules with their clocks sped up', supplements.port_clocks),
+    'conserved': ('Criterion paper, Appendix F: exactly conserved labels', rows_conserved.conserved),
 }
 
 

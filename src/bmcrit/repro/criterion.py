@@ -11,9 +11,11 @@ regulator()  Section 8.7 and Appendix E: the selection among the 64 regions cont
 import math, time
 import numpy as np
 
+from . import rows_edges
 from .common import Claims, load_json, stored_units, selections
 from ..paths import outputs
 from .. import regress
+from . import rows_criterion_b
 
 GRID5 = [0.01, 0.02, 0.05, 0.1, 0.2]
 
@@ -133,6 +135,8 @@ def _table4(C, evs, quick):
         C.add('agreement with expected answers, %s' % case, 'Table 4', '%d of %d' % (a, n), '%d of %d' % (AGREE[case], n),
               a == AGREE[case], how(case))
     C.add('total agreement', 'Section 8.2; Table 4', '%d of 110' % tot, '88 of 110', tot == 88, 'stored' if quick else 'recomputed')
+    rows_edges.textbook(C, quick)
+    from . import rows_criterion_a; rows_criterion_a.textbook(C, quick, evs)
     return C
 
 
@@ -270,6 +274,7 @@ def regulator(log=print, quick=False):
     C.num('error-size variant {B, R, Y, Sigma, W}: interaction gap at eps = 0.05', 'Appendix E.3', w5['delta'][0], '0.0513', 'stored')
     w4 = {r['eps']: r for r in U['regfull_err_lo_B+R+Y+D']['rows']['CR2']}[0.05]
     C.num('error-size variant {B, R, Y, W}: interaction fails by', 'Appendix E.3', math.log(1.05) - w4['delta'][0], '0.0095', 'stored')
+    rows_criterion_b.regulator(C, quick)
     return C
 
 

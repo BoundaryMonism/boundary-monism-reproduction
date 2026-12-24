@@ -19,7 +19,7 @@ papers as well. It currently backs two papers and one position essay:
 The package `bmcrit` holds the criterion's engine and every model the papers use: the textbook cases, the regulator
 and its variants, the regulator with two self-records, the redundancy model, the published learning rules ported into
 the regulator, and the reanalysis of Herce Castañón et al.'s public data. Each paper folder has a README listing every
-number, table and figure in that paper and how to reproduce it. The Account's folder lists the statements in the essay
+number, table and figure in that paper, the check that compares it, and the output that holds it. The Account's folder lists the statements in the essay
 that rest on computations here.
 
 ## Install
@@ -54,7 +54,8 @@ recomputed value that differs from the stored one beyond 1e-9 while every verdic
 
 | Check | Paper | Recomputed from the code | Read from the stored outputs |
 |---|---|---|---|
-| `textbook` | criterion, Table 4, Section 8.2 | the barrier and Hasselmann chains propagated and evaluated; the slaving chains evaluated from their stored propagations, with one direct propagation | the agreement scoring inputs |
+| `parameters` | both papers, every declared parameter | the rates of the built chains and the constants in the code | |
+| `textbook` | criterion, Table 4, Section 8.2 | the barrier and Hasselmann chains propagated and evaluated; the slaving chains evaluated from their stored propagations, with one direct propagation | the agreement scoring inputs; the verdicts at doubled grid resolution (full: the six small cases recomputed) |
 | `regulator` | criterion, Section 8.7, Appendix E | two regions and every region holding I or C up to 1,500 projected states | the selection among all 64 regions in three variants, Table E1 |
 | `holders` | criterion, Sections 3 to 7, Table C1, Figure 2 | all thirteen holder cases in 80-digit arithmetic, with Figure 2's curves and the 120-digit check | the flame's per-value own-return loss |
 | `designed` | criterion, Table 2, Figure 3b | every designed row with its admission interval | |
@@ -64,13 +65,14 @@ recomputed value that differs from the stored one beyond 1e-9 while every verdic
 | `disjointness` | criterion, Section 8.6, Figure 6 | the free spins under every declaration; the slowest-bit triangle at the grid tolerances | the selections and overlaps over all arms |
 | `redundancy` | criterion, Section 8.7 (two integral controllers) | two regions (quick: one) | the selections and own-return failures |
 | `blankets` | criterion, Section 9, Appendix E.5 | the flow-dependence partitions and conditional informations of the regulator and its error-size variant | |
-| `numerics` | criterion, Section 3.2, Appendix D | floor sensitivity and every closure curve's statistics; the holder and designed curves and ratios from their chains (full run) | Table D2, the lower-edge controls, the span cap, the second engine's counts |
+| `numerics` | criterion, Section 3.2, Appendix D | floor sensitivity and every closure curve's statistics; the holder and designed curves and ratios from their chains (full run) | Table D2, the lower-edge controls, the span cap; the second engine's verdicts (quick: three cells afresh) and the lower edge from the full propagator |
 | `subject_toy` | (the per-value evaluation) | the minimal subject model's stationary law | the per-value re-decisions |
 | `figures` | both papers, every figure | all eleven figures, their plotted content compared with the published figures' (pixel-identical with the matplotlib build that drew them) | |
 | `clauses` | criterion, Section 10 (one clause removed at a time) | eight rows (full: every row but the toggle's, the regulator's and eight of the two objects') | the selections of all 41 rows with each clause removed |
 | `settling` | criterion, Sections 8.7 and 10 (measured settling) | three regions (full: every region but six of large chains and the toggle switch's two-value arrays; `BMCRIT_FULL=1` adds the six) | the settling measures of every region and the selections read with them |
 | `pcca` | criterion, Section 9 (PCCA+ splits) | the splits of the tilted ball and one slaving chain (full: both slaving chains and the criterion on the ball's split) | the selections of the slaving chains |
 | `port_clocks` | criterion, Sections 1 and 8.8; self-record, Section 4.3, Appendix C.4 | the control arm at 256 (full: a memory arm, one of its regions and the arm with the largest rates) | lower edges, band tops and regions of every arm |
+| `conserved` | criterion, Appendix F | the computed cases of exactly conserved labels (quick: two), the asymmetric switch and the breaking rates | the cross-check against the package's engine |
 | `two_setters` | self-record, Appendix B.7 | the two working laws behind the failing candidate; direction for every candidate; four regions | the selection |
 | `regulator_conditions` | self-record, Section 3.1, 3.3, Appendix B | the working law at lambda = 1; the window of opposed demands | the loop conditions of the regulator and every control |
 | `ports` | criterion Table 5, Section 8.8; self-record Table 2 | one region | the selections, time broken and empty bands under every rule |
@@ -104,6 +106,8 @@ src/bmcrit/              the package
   dense/                 the criterion on small dense chains; the designed and holder cases
   textbook/              the textbook cases and their evaluation
   spins/                 the criterion on small spin chains with declared parts
+  conserved/             exactly conserved labels and their nearly conserved limit
+  second/                a second implementation of the criterion, written from the paper's specification alone
   grain/                 the ferromagnetic grain
   disjoint/              the disjointness constructions
   toggle/                the genetic toggle switch

@@ -2,7 +2,7 @@
 import sys
 from bmcrit.check import main
 
-CHECKS = ['regulator_conditions', 'regulator', 'two_setters', 'ports', 'herce', 'designs', 'active_inference', 'figures', 'port_clocks']
+CHECKS = ['parameters', 'regulator_conditions', 'regulator', 'two_setters', 'ports', 'herce', 'designs', 'active_inference', 'figures', 'port_clocks']
 
 if __name__ == '__main__':
     args = sys.argv[1:]

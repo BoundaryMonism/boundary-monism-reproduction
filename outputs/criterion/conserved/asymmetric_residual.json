@@ -1,0 +1,302 @@
+{
+ "asymmetric": {
+  "w_star": [
+   0.75,
+   0.25
+  ],
+  "kappa": [
+   1.0,
+   3.0
+  ],
+  "direct": [
+   {
+    "eps": 0.05,
+    "nondeg": true,
+    "floor": true,
+    "own_return": true,
+    "parents": [],
+    "P_e": 0.25,
+    "mass_pir": 0.25,
+    "t0": 0.5,
+    "placement": "b",
+    "conditions": [],
+    "band": true,
+    "cut_flux": {
+     "x|h": 0.18750000000000006
+    },
+    "flux_threshold": 0.013125000000000001,
+    "interaction": true,
+    "held": false,
+    "admitted": true,
+    "why": "admitted",
+    "top_gap": 2.7080502011022105
+   },
+   {
+    "eps": 0.2,
+    "nondeg": true,
+    "floor": true,
+    "own_return": true,
+    "parents": [],
+    "P_e": 0.25,
+    "mass_pir": 0.25,
+    "t0": 0.5,
+    "placement": "b",
+    "conditions": [],
+    "band": true,
+    "cut_flux": {
+     "x|h": 0.18750000000000006
+    },
+    "flux_threshold": 0.06,
+    "interaction": true,
+    "held": false,
+    "admitted": true,
+    "why": "admitted",
+    "top_gap": 1.3217558399823197
+   }
+  ],
+  "leaky": {
+   "0.01": {
+    "mass": [
+     0.7499999999999961,
+     0.25000000000000383
+    ],
+    "rows": [
+     {
+      "eps": 0.05,
+      "tau_hi": 1.7916986198938187,
+      "t0": 1.7646855815831515,
+      "d_k": 2.68407582812864,
+      "nondeg": true,
+      "floor": true,
+      "parents": [],
+      "P_e": 0.2500000000000039,
+      "mass_pir": 0.25000000000000383,
+      "TV_empty": 0.0,
+      "dlaw_max": 0.0,
+      "dlaw_top": 0.0,
+      "own_return": true,
+      "band": [
+       1.7646855815831515,
+       1.7916986198938187
+      ],
+      "placement": "b",
+      "F": [],
+      "conditions": [],
+      "delta_min": 2.352593063026986,
+      "delta_top": 2.352593063026986,
+      "interaction": true,
+      "held": false,
+      "admitted": true,
+      "why": "admitted"
+     },
+     {
+      "eps": 0.2,
+      "tau_hi": 7.862557122970319,
+      "t0": 1.7646855815831515,
+      "d_k": 2.68407582812864,
+      "nondeg": true,
+      "floor": true,
+      "parents": [],
+      "P_e": 0.2500000000000039,
+      "mass_pir": 0.25000000000000383,
+      "TV_empty": 0.0,
+      "dlaw_max": 0.0,
+      "dlaw_top": 0.0,
+      "own_return": true,
+      "band": [
+       1.7646855815831515,
+       7.862557122970319
+      ],
+      "placement": "b",
+      "F": [],
+      "conditions": [],
+      "delta_min": 1.313188912284468,
+      "delta_top": 1.313188912284468,
+      "interaction": true,
+      "held": false,
+      "admitted": true,
+      "why": "admitted"
+     }
+    ]
+   },
+   "0.001": {
+    "mass": [
+     0.750000000000003,
+     0.24999999999999706
+    ],
+    "rows": [
+     {
+      "eps": 0.05,
+      "tau_hi": 17.259217634170692,
+      "t0": 1.712929968333119,
+      "d_k": 4.986660921122889,
+      "nondeg": true,
+      "floor": true,
+      "parents": [],
+      "P_e": 0.249999999999997,
+      "mass_pir": 0.24999999999999706,
+      "TV_empty": 0.0,
+      "dlaw_max": 0.0,
+      "dlaw_top": 0.0,
+      "own_return": true,
+      "band": [
+       1.712929968333119,
+       17.259217634170692
+      ],
+      "placement": "b",
+      "F": [],
+      "conditions": [],
+      "delta_min": 2.7080154932795035,
+      "delta_top": 2.7080154932795035,
+      "interaction": true,
+      "held": false,
+      "admitted": true,
+      "why": "admitted"
+     },
+     {
+      "eps": 0.2,
+      "tau_hi": 77.5497323459806,
+      "t0": 1.712929968333119,
+      "d_k": 4.986660921122889,
+      "nondeg": true,
+      "floor": true,
+      "parents": [],
+      "P_e": 0.249999999999997,
+      "mass_pir": 0.24999999999999706,
+      "TV_empty": 0.0,
+      "dlaw_max": 0.0,
+      "dlaw_top": 0.0,
+      "own_return": true,
+      "band": [
+       1.712929968333119,
+       77.5497323459806
+      ],
+      "placement": "b",
+      "F": [],
+      "conditions": [],
+      "delta_min": 1.321755839982365,
+      "delta_top": 1.321755839982365,
+      "interaction": true,
+      "held": false,
+      "admitted": true,
+      "why": "admitted"
+     }
+    ]
+   },
+   "0.0001": {
+    "mass": [
+     0.749999999999887,
+     0.250000000000113
+    ],
+    "rows": [
+     {
+      "eps": 0.05,
+      "tau_hi": 172.48327871771093,
+      "t0": 1.707689573227055,
+      "d_k": 7.289246014116933,
+      "nondeg": true,
+      "floor": true,
+      "parents": [],
+      "P_e": 0.250000000000113,
+      "mass_pir": 0.250000000000113,
+      "TV_empty": 0.0,
+      "dlaw_max": 0.0,
+      "dlaw_top": 0.0,
+      "own_return": true,
+      "band": [
+       1.707689573227055,
+       172.48327871771093
+      ],
+      "placement": "b",
+      "F": [],
+      "conditions": [],
+      "delta_min": 2.7080502011031076,
+      "delta_top": 2.7080502011031076,
+      "interaction": true,
+      "held": false,
+      "admitted": true,
+      "why": "admitted"
+     },
+     {
+      "eps": 0.2,
+      "tau_hi": 775.3884207593908,
+      "t0": 1.707689573227055,
+      "d_k": 7.289246014116933,
+      "nondeg": true,
+      "floor": true,
+      "parents": [],
+      "P_e": 0.250000000000113,
+      "mass_pir": 0.250000000000113,
+      "TV_empty": 0.0,
+      "dlaw_max": 0.0,
+      "dlaw_top": 0.0,
+      "own_return": true,
+      "band": [
+       1.707689573227055,
+       775.3884207593908
+      ],
+      "placement": "b",
+      "F": [],
+      "conditions": [],
+      "delta_min": 1.3217558399861258,
+      "delta_top": 1.3217558399861258,
+      "interaction": true,
+      "held": false,
+      "admitted": true,
+      "why": "admitted"
+     }
+    ]
+   }
+  }
+ },
+ "residual": {
+  "guard_neutral": {
+   "kappa": [
+    0.5,
+    0.5000000000000001
+   ],
+   "kappa_replaced": [
+    0.5,
+    0.5
+   ],
+   "gap_replaced": 0.0,
+   "kappa_cut": [
+    0.5000000000000001,
+    0.5000000000000001
+   ],
+   "gap_cut": 2.2204460492503128e-16
+  },
+  "guard_shielded": {
+   "kappa": [
+    0.12742587601078165,
+    0.1274258760107817
+   ],
+   "kappa_replaced": [
+    0.1533783783783784,
+    0.1533783783783784
+   ],
+   "gap_replaced": 0.18537309878615615,
+   "kappa_cut": [
+    0.20744609164420497,
+    0.20744609164420497
+   ],
+   "gap_cut": 0.48733667569280814
+  },
+  "stuck_door": {
+   "kappa": [
+    0.10869565217391303,
+    0.1086956521739131
+   ],
+   "kappa_replaced": [
+    0.16304347826086965,
+    0.1630434782608696
+   ],
+   "gap_replaced": 0.4054651081081651,
+   "kappa_cut": [
+    1.249999166623247,
+    1.2499991666232466
+   ],
+   "gap_cut": 2.44234636866758
+  }
+ }
+}

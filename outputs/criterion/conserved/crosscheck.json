@@ -1,0 +1,407 @@
+{
+ "rows": [
+  {
+   "case": "interlock d=1e-3",
+   "region": "x",
+   "eps": 0.05,
+   "engine": "own return",
+   "dense": "own return",
+   "engine_band": null,
+   "dense_band": [
+    16.20826278222665,
+    152.91293578815043
+   ],
+   "engine_dlaw": [
+    2.3025850929938967,
+    5.317338386471895
+   ],
+   "dense_dlaw_max": 5.317338386471541,
+   "engine_delta": null,
+   "dense_delta_min": null
+  },
+  {
+   "case": "interlock d=1e-3",
+   "region": "x",
+   "eps": 0.2,
+   "engine": "own return",
+   "dense": "own return",
+   "engine_band": null,
+   "dense_band": [
+    11.206133162977515,
+    742.376879831728
+   ],
+   "engine_dlaw": [
+    0.9162907318740102,
+    5.316984465371544
+   ],
+   "dense_dlaw_max": 5.316984465370814,
+   "engine_delta": null,
+   "dense_delta_min": null
+  },
+  {
+   "case": "interlock d=1e-3",
+   "region": "x",
+   "eps": 0.4,
+   "engine": "own return",
+   "dense": "own return",
+   "engine_band": null,
+   "dense_band": [
+    7.672787013418096,
+    2339.536092064405
+   ],
+   "engine_dlaw": [
+    0.22314355131366748,
+    5.3156953014415755
+   ],
+   "dense_dlaw_max": 5.315695301440812,
+   "engine_delta": null,
+   "dense_delta_min": null
+  },
+  {
+   "case": "interlock d=1e-3",
+   "region": "x+y",
+   "eps": 0.05,
+   "engine": "admitted",
+   "dense": "admitted",
+   "engine_band": [
+    1.0284758013809296,
+    152.91293578815043
+   ],
+   "dense_band": [
+    1.02847580138093,
+    152.91293578815043
+   ],
+   "engine_dlaw": [
+    -1.0835776720341528e-13,
+    4.618527782440651e-13
+   ],
+   "dense_dlaw_max": 0.0,
+   "engine_delta": [
+    2.302585092994208,
+    6.5051569053619644
+   ],
+   "dense_delta_min": 2.302585092994064
+  },
+  {
+   "case": "interlock d=1e-3",
+   "region": "x+y",
+   "eps": 0.2,
+   "engine": "admitted",
+   "dense": "admitted",
+   "engine_band": [
+    1.0284758013809296,
+    742.376879831728
+   ],
+   "dense_band": [
+    1.02847580138093,
+    742.376879831728
+   ],
+   "engine_dlaw": [
+    -9.947598300641403e-14,
+    4.511946372076636e-13
+   ],
+   "dense_dlaw_max": 0.0,
+   "engine_delta": [
+    0.9162907318741608,
+    6.5051569053619644
+   ],
+   "dense_delta_min": 0.9162907318738055
+  },
+  {
+   "case": "interlock d=1e-3",
+   "region": "x+y",
+   "eps": 0.4,
+   "engine": "interaction",
+   "dense": "interaction",
+   "engine_band": [
+    1.0284758013809296,
+    2339.536092064405
+   ],
+   "dense_band": [
+    1.02847580138093,
+    2339.536092064405
+   ],
+   "engine_dlaw": [
+    -8.43769498715119e-14,
+    4.227729277772596e-13
+   ],
+   "dense_dlaw_max": 0.0,
+   "engine_delta": [
+    0.22314355131383923,
+    6.5051569053619644
+   ],
+   "dense_delta_min": 0.2231435513137482
+  },
+  {
+   "case": "follower d=1e-3",
+   "region": "x",
+   "eps": 0.05,
+   "engine": "no placement at tau_hi",
+   "dense": "no placement at tau_hi",
+   "engine_band": null,
+   "dense_band": null,
+   "engine_dlaw": [
+    0.0,
+    0.0
+   ],
+   "dense_dlaw_max": 0.0,
+   "engine_delta": null,
+   "dense_delta_min": null
+  },
+  {
+   "case": "follower d=1e-3",
+   "region": "x",
+   "eps": 0.2,
+   "engine": "no placement at tau_hi",
+   "dense": "no placement at tau_hi",
+   "engine_band": null,
+   "dense_band": null,
+   "engine_dlaw": [
+    0.0,
+    0.0
+   ],
+   "dense_dlaw_max": 0.0,
+   "engine_delta": null,
+   "dense_delta_min": null
+  },
+  {
+   "case": "follower d=1e-3",
+   "region": "x",
+   "eps": 0.4,
+   "engine": "held",
+   "dense": "held",
+   "engine_band": [
+    804.7244562510216,
+    804.7244562510216
+   ],
+   "dense_band": [
+    804.7244562510216,
+    804.7244562510216
+   ],
+   "engine_dlaw": [
+    0.0,
+    0.0
+   ],
+   "dense_dlaw_max": 0.0,
+   "engine_delta": null,
+   "dense_delta_min": null
+  },
+  {
+   "case": "follower d=1e-3",
+   "region": "x+h",
+   "eps": 0.05,
+   "engine": "admitted",
+   "dense": "admitted",
+   "engine_band": [
+    1.707098465384479,
+    52.68575786267073
+   ],
+   "dense_band": [
+    1.707098465384479,
+    52.68575786267073
+   ],
+   "engine_dlaw": [
+    0.0,
+    0.0
+   ],
+   "dense_dlaw_max": 0.0,
+   "engine_delta": [
+    2.3025850929939753,
+    5.305974146224734
+   ],
+   "dense_delta_min": 2.302585092994214
+  },
+  {
+   "case": "follower d=1e-3",
+   "region": "x+h",
+   "eps": 0.2,
+   "engine": "admitted",
+   "dense": "admitted",
+   "engine_band": [
+    1.707098465384479,
+    255.41831191678295
+   ],
+   "dense_band": [
+    1.707098465384479,
+    255.41831191678295
+   ],
+   "engine_dlaw": [
+    0.0,
+    0.0
+   ],
+   "dense_dlaw_max": 0.0,
+   "engine_delta": [
+    0.9162907318741725,
+    5.305974146224734
+   ],
+   "dense_delta_min": 0.9162907318744101
+  },
+  {
+   "case": "follower d=1e-3",
+   "region": "x+h",
+   "eps": 0.4,
+   "engine": "interaction",
+   "dense": "interaction",
+   "engine_band": [
+    1.707098465384479,
+    804.7244562510216
+   ],
+   "dense_band": [
+    1.707098465384479,
+    804.7244562510216
+   ],
+   "engine_dlaw": [
+    0.0,
+    0.0
+   ],
+   "dense_dlaw_max": 0.0,
+   "engine_delta": [
+    0.22314355131431862,
+    5.305974146224734
+   ],
+   "dense_delta_min": 0.22314355131443908
+  },
+  {
+   "case": "guard_shielded d=1e-3",
+   "region": "x",
+   "eps": 0.05,
+   "engine": "own return",
+   "dense": "own return",
+   "engine_band": [
+    0.49999999594066163,
+    413.5163667732084
+   ],
+   "dense_band": [
+    0.49999999594066163,
+    413.5163667732084
+   ],
+   "engine_dlaw": [
+    0.17335996649612184,
+    0.187557819798295
+   ],
+   "dense_dlaw_max": 0.1875578197928469,
+   "engine_delta": null,
+   "dense_delta_min": null
+  },
+  {
+   "case": "guard_shielded d=1e-3",
+   "region": "x",
+   "eps": 0.2,
+   "engine": "own return",
+   "dense": "own return",
+   "engine_band": [
+    0.49999999594066163,
+    2004.876024117416
+   ],
+   "dense_band": [
+    0.49999999594066163,
+    2004.876024117416
+   ],
+   "engine_dlaw": [
+    0.13808183984376554,
+    0.18755128345865835
+   ],
+   "dense_dlaw_max": 0.18755128345705252,
+   "engine_delta": null,
+   "dense_delta_min": null
+  },
+  {
+   "case": "guard_shielded d=1e-3",
+   "region": "x",
+   "eps": 0.4,
+   "engine": "admitted",
+   "dense": "admitted",
+   "engine_band": [
+    0.49999999594066163,
+    6316.682984298055
+   ],
+   "dense_band": [
+    0.49999999594066163,
+    6316.682984298055
+   ],
+   "engine_dlaw": [
+    0.0674812906304082,
+    0.18753699615544406
+   ],
+   "dense_dlaw_max": 0.18753699615111508,
+   "engine_delta": null,
+   "dense_delta_min": null
+  },
+  {
+   "case": "guard_shielded d=1e-3",
+   "region": "x+g",
+   "eps": 0.05,
+   "engine": "admitted",
+   "dense": "admitted",
+   "engine_band": [
+    0.5013920874041289,
+    413.5163667732084
+   ],
+   "dense_band": [
+    0.5013920874041289,
+    413.5163667732084
+   ],
+   "engine_dlaw": [
+    0.0,
+    0.0
+   ],
+   "dense_dlaw_max": 0.0,
+   "engine_delta": [
+    0.4550441465844228,
+    0.48737855162242916
+   ],
+   "dense_delta_min": 0.4550441465857258
+  },
+  {
+   "case": "guard_shielded d=1e-3",
+   "region": "x+g",
+   "eps": 0.2,
+   "engine": "admitted",
+   "dense": "admitted",
+   "engine_band": [
+    0.5013920874041289,
+    2004.876024117416
+   ],
+   "dense_band": [
+    0.5013920874041289,
+    2004.876024117416
+   ],
+   "engine_dlaw": [
+    0.0,
+    0.0
+   ],
+   "dense_dlaw_max": 0.0,
+   "engine_delta": [
+    0.3447645794722414,
+    0.48737855162242916
+   ],
+   "dense_delta_min": 0.344764579478114
+  },
+  {
+   "case": "guard_shielded d=1e-3",
+   "region": "x+g",
+   "eps": 0.4,
+   "engine": "interaction",
+   "dense": "interaction",
+   "engine_band": [
+    0.5013920874041289,
+    6316.682984298055
+   ],
+   "dense_band": [
+    0.5013920874041289,
+    6316.682984298055
+   ],
+   "engine_dlaw": [
+    0.0,
+    0.0
+   ],
+   "dense_dlaw_max": 0.0,
+   "engine_delta": [
+    0.14757008273166083,
+    0.48737855162242916
+   ],
+   "dense_delta_min": 0.14757008272933891
+  }
+ ],
+ "agree": true
+}
