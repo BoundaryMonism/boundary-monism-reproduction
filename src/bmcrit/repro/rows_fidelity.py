@@ -8,7 +8,9 @@ def ports(C, quick):
     where = 'criterion, Appendix E.6; self-record, Appendix C.2'
     st = {(n, L): load_json('criterion', 'ports', 'fidelity', '%s_%d.json' % (n, L)) for n, L in F.RUNS}
     if not quick:
-        new = F.rule_side('hgf', 7); r = regress.compare({'a': new}, {'a': st['hgf', 7]['sim_rule']}, keys=('a',))
+        old = st['hgf', 7]['sim_rule']; new = F.rule_side('hgf', 7)
+        new = {c: {k: new[c][k] for k in old[c]} for c in old}        # sim.summarize reports two more fields than the stored run
+        r = regress.compare({'a': new}, {'a': old}, keys=('a',))
         C.add('the filter simulated afresh equals the stored run (%d values)' % r['n'], where + ' (source run)', 'max rel diff %.1e' % r['max_rel'],
               '< 1e-9', r['pass'], 'recomputed')
     got = {k: F.passes(F.judge(v['exact'], v['sim_rule'])) for k, v in st.items()}
